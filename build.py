@@ -98,7 +98,7 @@ S = {
     figcap="Treinta y cinco segundos: tres fotos se convierten en un PDF, con marca de agua, compartido.",
     f1h="Privacidad desde el principio", f1p="Tus documentos permanecen en tu dispositivo y, con la sincronización de Unlimited, en tu iCloud. Puedes bloquear Amano con Face&nbsp;ID.",
     f2h="Renovado a tiempo", f2p="Al guardar un documento, comprueba la fecha de caducidad que sugiere Amano y activa un recordatorio para pasaportes, permisos y pólizas.",
-    f3h="Fírmalo desde el móvil", f3p="Dibuja o escribe tu firma, colócala en la página y envía una copia firmada. El original no cambia.",
+    f3h="Fírmalo desde el móvil", f3p="Haz tu firma, colócala en la página y envía una copia firmada. El original no cambia.",
     f4h="Marca de agua en cada copia", f4p="Añade el destinatario y el propósito a una copia. El original no cambia.",
     f5h="Varios archivos, un solo PDF", f5p="Fotos y PDF se convierten en un único documento ordenado: contratos, recibos, papeles del cole, listos para compartir.",
     f6h="Comparte seguro desde el móvil", f6p="Revisa cada página y cada archivo antes de que salga de tu iPhone. Las carpetas familiares reúnen el papeleo compartido.",
@@ -109,7 +109,7 @@ S = {
     videolabel="Amano convirtiendo tres fotos en un PDF con marca de agua y compartiéndolo",
     shotsh2="Un vistazo por dentro",
     shotsalt=["Pantalla de renovaciones avisando de un pasaporte a punto de caducar", "Colocando una firma en la página de un documento", "Una carpeta familiar compartida con documentos de viaje"],
-    shotcaps=["Confirma la fecha que detecta Amano. Activa un recordatorio para renovar.", "Dibuja o escribe tu firma, colócala en la página y comparte una copia limpia.", "Comparte una carpeta con tu familia. Tus archivos privados, por separado."],
+    shotcaps=["Confirma la fecha que detecta Amano. Activa un recordatorio para renovar.", "Haz tu firma, colócala en la página y comparte una copia limpia.", "Comparte una carpeta con tu familia. Tus archivos privados, por separado."],
     faqh2="Preguntas, respondidas",
     faq=[
         ("¿Cómo funciona la prueba gratuita?", "Las personas nuevas pueden probar todas las funciones durante siete días, sin límites de documentos ni carpetas. Después pueden desbloquear el acceso completo para siempre con un solo pago. No hay suscripción ni cobro automático."),
@@ -300,7 +300,7 @@ STORY = {
     "es": [
         ("renewals", "Renueva con meses de margen.", "Pon un aviso meses antes de que caduquen el DNI, el carnet o el pasaporte, cuando todavía estás a tiempo."),
         ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como «Solo para el banco», y revísala antes de enviarla. El original no cambia."),
-        ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Dibuja o escribe tu firma una vez, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
+        ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Haz tu firma, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
         ("scan-review", "Del papel a un PDF limpio.", "Escanea un documento o impórtalo desde Archivos y Fotos. Amano sugiere un nombre y la fecha de caducidad; tú los confirmas antes de guardar."),
         ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
         ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano: tus documentos se cifran en tu dispositivo. Puedes bloquear Amano con Face&nbsp;ID. Activa la copia en tu propio iCloud si quieres tenerlos en tu próximo iPhone."),
