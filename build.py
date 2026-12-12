@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""Generate the Amano landing pages: English root + six localized folders.
+"""Generate the Amano landing pages: English root + six localized folders,
+plus sitemap.xml (with each page's lastmod), robots.txt and llms.txt.
 
 One template, one strings table. Copy follows the approved App Store
 metadata voice (docs/localization/app-store-metadata.json in the app repo).
 Run `python3 build.py` after editing, then commit the generated files.
 """
+import datetime
 import pathlib
+import subprocess
 
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://getamano.app/"
@@ -635,11 +638,56 @@ for key, (folder, _, _, _, _) in LOCALES.items():
     urls.append(BASE + folder)
     print("wrote", dest.relative_to(ROOT))
 
-for extra in ["privacy/", "terms/", "support/", "support/sync-two-devices/"]:
+# Hand-edited pages: (path, llms.txt title, what it answers).
+EXTRAS = [
+    ("support/", "Support", "the trial and purchase, Restore Purchases, finding documents, watermarks and signatures"),
+    ("support/sync-two-devices/", "Sync between iPhone and iPad",
+     "setting up iCloud sync, what happens when both devices have documents, and what to do when documents don't appear"),
+    ("privacy/", "Privacy Policy", "what stays on the device and what Apple, PostHog and GitHub process"),
+    ("terms/", "Terms of Use", "the trial, the one-time purchase, refunds and your responsibilities"),
+]
+for extra, _, _ in EXTRAS:
     urls.append(BASE + extra)
+
+def lastmod(url):
+    """The day a page last changed: today while it has uncommitted changes,
+    otherwise the day of the last commit that touched it."""
+    rel = url[len(BASE):] + "index.html"
+    git = lambda *args: subprocess.run(["git", *args, "--", rel], cwd=ROOT, capture_output=True,
+                                       text=True, check=True).stdout.strip()
+    if git("status", "--porcelain"):
+        return datetime.date.today().isoformat()
+    return git("log", "-1", "--format=%cs") or datetime.date.today().isoformat()
+
 sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-sitemap += "".join(f"  <url><loc>{u}</loc></url>\n" for u in urls)
+sitemap += "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod(u)}</lastmod></url>\n" for u in urls)
 sitemap += "</urlset>\n"
 (ROOT / "sitemap.xml").write_text(sitemap)
 (ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
-print("wrote sitemap.xml, robots.txt")
+
+# For assistants (llmstxt.org). The description stays factual until the
+# store positioning is approved; the App Store link is counted as web-llms.
+llms = [
+    "# Amano",
+    "",
+    "> Amano is an iPhone and iPad app for storing personal documents, finding them through on-device text",
+    "> recognition, and choosing what to share.",
+    "",
+    "- Documents are encrypted on the device. Sync through the person's own iCloud is optional. There is no Amano",
+    "  account, and no Amano server receives documents.",
+    "- New customers get seven days of full access, with no automatic charge. One purchase then unlocks Amano",
+    "  permanently; there is no subscription. Without a purchase, saved documents stay viewable and exportable.",
+    "- Developer: Daniel Garcia, Madrid. Contact: dani@getamano.app",
+    "",
+    "## Pages",
+    "",
+    *(f"- [Amano ({LANG_NAMES[key]})]({BASE}{folder}): what the app does, the trial and the one-time purchase, and "
+      f"common questions" for key, (folder, _, _, _, _) in LOCALES.items()),
+    *(f"- [{title}]({BASE}{path}): {what}" for path, title, what in EXTRAS),
+    "",
+    "## App",
+    "",
+    f"- [Amano on the App Store](https://apps.apple.com/app/id{APP_ID}?pt={PROVIDER_TOKEN}&ct=web-llms&mt=8)",
+]
+(ROOT / "llms.txt").write_text("\n".join(llms) + "\n")
+print("wrote sitemap.xml, robots.txt, llms.txt")

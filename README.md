@@ -7,9 +7,15 @@ Published by GitHub Pages from `main` at the repository root.
 
 ## Editing
 
-`build.py` generates the seven localized home pages, `sitemap.xml` and
-`robots.txt` from its `S` and `STORY` dictionaries. Privacy, Terms and Support
-pages are edited directly.
+`build.py` generates the seven localized home pages, `sitemap.xml`,
+`robots.txt` and `llms.txt` from its `S` and `STORY` dictionaries. Privacy,
+Terms, Support and `404.html` are edited directly; a new hand-edited page also
+goes in `build.py`'s `EXTRAS`, so the sitemap and `llms.txt` list it.
+
+Each sitemap `lastmod` comes from git: today for a page with uncommitted
+changes, otherwise the day of the last commit that touched it. Build and commit
+on the same day. GitHub Pages publishes the whole repository, so anything
+committed here is public.
 **Do not edit the generated HTML by hand** — the next build overwrites it.
 Change the copy in `build.py`, then:
 
