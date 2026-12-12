@@ -19,7 +19,7 @@ Desde el 2 de abril de 2025, el DNI dura según la edad que tengas cuando te lo 
 - **De 30 a 69 años:** 10 años.
 - **Desde los 70:** «más de diez años», con una fecha escrita en el DNI.
 
-Antes, a partir de los 70 el DNI era permanente. Los DNI expedidos con las normas anteriores «seguirán siendo válidos y eficaces» con la validez que tenían.
+Antes, a partir de los 70 el DNI era «permanente». Los DNI expedidos con las normas anteriores «seguirán siendo válidos y eficaces» con la validez que tenían.
 
 **Cuándo renovarlo.** Se puede renovar «dentro de los últimos 180 días de su vigencia», y hay que ir en persona. La tasa está «actualmente fijada en 12 euros». Es gratis si cambian tus datos con el DNI en vigor, o si eres familia numerosa.
 
@@ -31,13 +31,13 @@ Antes, a partir de los 70 el DNI era permanente. Los DNI expedidos con las norma
 - **De 5 a 29 años:** 5 años.
 - **Desde los 30:** 10 años.
 
-Esa validez es «improrrogable». Según la Policía, puedes pedir uno nuevo cuando al tuyo le quedan menos de doce meses. Si el país al que viajas exige más de seis meses de validez, pueden darte uno nuevo antes, de forma excepcional. La tasa es de 30 euros, y es gratis para familias numerosas.
+Esa validez es «improrrogable». Según la Policía, puedes pedir uno nuevo cuando al tuyo le quedan menos de doce meses. Si el país al que viajas exige seis meses de validez o más, pueden darte uno nuevo antes, de forma excepcional, si lo justificas. La tasa es de 30 euros, y es gratis para familias numerosas.
 
 ## El carnet de conducir
 
 El carnet B dura **10 años hasta los 65** y **5 años a partir de esa edad**. Puede durar menos si tienes una enfermedad que pueda agravarse, y un carnet caducado «no autoriza a su titular a conducir».
 
-**Cuándo renovarlo.** Se puede pedir la renovación con una antelación máxima de **tres meses**, y la nueva vigencia cuenta desde la fecha en que caducaba el anterior, así que no pierdes nada por adelantarte. No hay examen: solo un reconocimiento médico en un centro autorizado, cuyo informe vale 90 días hábiles. La tasa de la DGT es de 24,58 euros, y es gratis para mayores de 70 años. El centro cobra el reconocimiento aparte.
+**Cuándo renovarlo.** Se puede pedir la renovación con una antelación máxima de **tres meses**, y la nueva vigencia cuenta desde la fecha en que caducaba el anterior, así que no pierdes nada por adelantarte. No hay examen: solo un reconocimiento médico en un centro autorizado, cuyo informe vale 90 días hábiles. La tasa de la DGT es de 24,58 euros, y es gratis para mayores de 70 años. En el propio centro de reconocimiento puedes obtener el informe, pagar la tasa, hacerte la foto y firmar la solicitud.
 
 **El carnet en el móvil.** El permiso digital de la app oficial miDGT «tiene validez a efectos de tráfico y circulación en España». Fuera de España, lleva la tarjeta.
 
@@ -45,14 +45,14 @@ El carnet B dura **10 años hasta los 65** y **5 años a partir de esa edad**. P
 
 Cada comunidad decide. La norma estatal prevé una fecha de caducidad solo «para determinados colectivos», y la tarjeta virtual vale lo mismo que la física.
 
-- **Comunidad de Madrid:** las tarjetas «no tienen caducidad, desde el 1 de enero de 2017». La versión digital está en la app Tarjeta Sanitaria Virtual, para mayores de 16 años.
+- **Comunidad de Madrid:** las tarjetas «no tienen caducidad, desde el 1 de enero de 2017», y las anteriores siguen siendo válidas aunque la fecha impresa ya haya pasado. La versión digital está en la app Tarjeta Sanitaria Virtual, para mayores de 16 años.
 - **Cataluña:** la tarjeta no tiene fecha de caducidad, salvo las que se emiten para un periodo concreto. La digital está en La Meva Salut.
-- **Andalucía:** «tiene carácter permanente y no tiene fecha de caducidad». Desde el 26 de marzo de 2026 hay tarjeta virtual en la App Salud Andalucía.
+- **Andalucía:** «tiene carácter permanente y no tiene fecha de caducidad». Desde el 26 de marzo de 2026 hay tarjeta virtual en la App Salud Andalucía, si antes has tenido al menos una vez la tarjeta física.
 - **Comunitat Valenciana:** la tarjeta SIP sí lleva fecha de caducidad, y «a partir de esta fecha la tarjeta sanitaria no es válida». La virtual está en la app GVA+Salut.
 
 En el resto de comunidades, mira tu tarjeta: si lleva fecha de caducidad, es la que cuenta.
 
-**La tarjeta sanitaria europea**, la que sirve para viajar por Europa, sí caduca: según la Seguridad Social, dura «con carácter general, hasta dos años desde la fecha de su emisión», y algunos colectivos, como los jubilados, la tienen por más tiempo. Se puede renovar gratis desde 60 días antes de que caduque.
+**La tarjeta sanitaria europea**, la que sirve para viajar por Europa, sí caduca: según la Seguridad Social, vale «con carácter general, de hasta dos años desde la fecha de su emisión», y para algunos colectivos, como los jubilados, hasta 5 años. Se puede renovar gratis desde 60 días antes de que caduque.
 
 ## Cómo no pasarte de fecha con Amano
 
@@ -65,8 +65,8 @@ Amano no consulta ninguna base de datos oficial: la fecha la pones tú, o la con
 
 Qué aviso elegir para cada uno:
 
-- **DNI:** 6 meses antes, cuando se abre el plazo de 180 días para renovarlo.
-- **Pasaporte:** 6 meses antes, sobre todo si viajas a países que piden más de seis meses de validez.
+- **DNI:** 6 meses antes, justo antes de que se abra el plazo de 180 días para renovarlo.
+- **Pasaporte:** 6 meses antes, sobre todo si viajas a países que piden seis meses de validez o más.
 - **Carnet de conducir:** 3 meses antes, cuando ya puedes pedir la renovación.
 - **Tarjeta sanitaria europea:** 1 mes antes, dentro del plazo de 60 días para renovarla.
 
@@ -76,7 +76,7 @@ Si el documento ya estaba en Amano, ábrelo, toca **Editar**, añade la fecha, a
 
 Consultadas el 12 de diciembre de 2026.
 
-- BOE: [Real Decreto 255/2025, del Documento Nacional de Identidad](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601), artículos 7, 8 y 13, y disposición transitoria primera.
+- BOE: [Real Decreto 255/2025, del Documento Nacional de Identidad](https://www.boe.es/buscar/act.php?id=BOE-A-2025-6601), artículos 7, 8 y 13, y disposición transitoria primera; y el anterior [Real Decreto 1553/2005](https://www.boe.es/buscar/act.php?id=BOE-A-2005-21163), artículo 6, derogado desde el 2 de abril de 2025.
 - Policía Nacional: [renovación del DNI](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_420), [tasas del DNI](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_480), [validez del pasaporte](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1085) y [tasas del pasaporte](https://www.dnielectronico.es/PortalDNIe/PRF1_Cons02.action?pag=REF_1086).
 - La Moncloa: [el nuevo DNI digital](https://www.lamoncloa.gob.es/serviciosdeprensa/notasprensa/interior/paginas/2025/nuevo-dni-digital.aspx), 2 de abril de 2025.
 - BOE: [Real Decreto 896/2003, del pasaporte](https://www.boe.es/buscar/act.php?id=BOE-A-2003-13978), artículo 5.
@@ -85,6 +85,6 @@ Consultadas el 12 de diciembre de 2026.
 - BOE: [Real Decreto 183/2004, de la tarjeta sanitaria individual](https://www.boe.es/buscar/act.php?id=BOE-A-2004-2591), artículos 2 y 3.
 - Comunidad de Madrid: [tarjeta sanitaria individual](https://www.comunidad.madrid/hospital/atencionprimaria/ciudadanos/tarjeta-sanitaria-individual) y [Tarjeta Sanitaria Virtual](https://www.comunidad.madrid/servicios/salud/tarjeta-sanitaria-virtual).
 - CatSalut: [la targeta sanitària individual](https://catsalut.gencat.cat/ca/coneix-catsalut/acces-sistema-salut/la-tsi/targeta-sanitaria-individual/) y [la TSI digital](https://catsalut.gencat.cat/ca/coneix-catsalut/acces-sistema-salut/la-tsi/tsi-digital/).
-- Servicio Andaluz de Salud: [tarjeta sanitaria de Andalucía](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ciudadania/tarjeta-sanitaria-de-andalucia).
+- Servicio Andaluz de Salud: [tarjeta sanitaria de Andalucía](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ciudadania/tarjeta-sanitaria-de-andalucia). Junta de Andalucía: [tarjeta sanitaria y tarjeta virtual](https://www.juntadeandalucia.es/temas/salud/servicios/tarjeta.html).
 - Generalitat Valenciana: [tarjeta sanitaria individual](https://www.san.gva.es/es/web/tarjeta-sanitaria/tarjeta-sanitaria-individual) y [Tarjeta SIP Virtual](https://www.san.gva.es/es/web/tarjeta-sanitaria/app-sip-virtual-tsv).
 - Seguridad Social: [cómo obtener la tarjeta sanitaria europea](https://revista.seg-social.es/-/como-obtener-la-tarjeta-sanitaria-europea), 2 de febrero de 2026.
