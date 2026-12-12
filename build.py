@@ -288,53 +288,60 @@ APPLE_SVG = '<svg width="20" height="24" viewBox="0 0 20 24" fill="currentColor"
 STORY = {
     # Each persona's order, as in the store's screenshots: the household in
     # Spain, people who sign and send PDFs everywhere else (12 Dec 2026). The
-    # "signature" scene's image shows a watermarked copy, so its copy says so.
+    # sign headings are the store's; the stills are 1.7.1's (amano-aso).
     "en": [
-        ("signature", "Share a copy that says what it’s for.", "Mark the copy with who it’s for, or sign it, and check it before you send it. Your original never changes."),
+        ("signature", "Sign it on your phone. Send it back.", "Draw or type your signature once, place it on the page and share a signed copy. Your signature stays on your device, and your original never changes."),
         ("scan-review", "Scan paper into a clean PDF.", "Scan a document or import it from Files and Photos. Amano suggests a name and expiry date; you check them before saving."),
-        ("settings-icloud", "Encrypted on your iPhone. No account.", "No Amano servers: your documents are encrypted on your device. Turn on backup in your own iCloud if you want them on your next device."),
+        ("share", "Share a copy that says what it’s for.", "Mark the copy with who it’s for, like “For client review only”, and check it before you send it. Your original never changes."),
+        ("private", "Encrypted on your iPhone. No account.", "No Amano servers: your documents are encrypted on your device. You can lock Amano with Face&nbsp;ID. Turn on backup in your own iCloud if you want them on your next device."),
         ("extraction", "Find the detail without digging.", "Copy the information you need without retyping it. Check against the original. Available on supported iPhones with Apple Intelligence ready."),
         ("renewals", "Renew with months to spare.", "Set a reminder months before a passport, ID or policy expires, while there is still time to act."),
     ],
     "es": [
         ("renewals", "Renueva con meses de margen.", "Pon un aviso meses antes de que caduquen el DNI, el carnet o el pasaporte, cuando todavía estás a tiempo."),
-        ("signature", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como «Solo para el banco», o fírmala, y revísala antes de enviarla. El original no cambia."),
+        ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como «Solo para el banco», y revísala antes de enviarla. El original no cambia."),
+        ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Dibuja o escribe tu firma una vez, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
         ("scan-review", "Del papel a un PDF limpio.", "Escanea un documento o impórtalo desde Archivos y Fotos. Amano sugiere un nombre y la fecha de caducidad; tú los confirmas antes de guardar."),
         ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
-        ("settings-icloud", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano: tus documentos se cifran en tu dispositivo. Activa la copia en tu propio iCloud si quieres tenerlos en tu próximo iPhone."),
+        ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano: tus documentos se cifran en tu dispositivo. Puedes bloquear Amano con Face&nbsp;ID. Activa la copia en tu propio iCloud si quieres tenerlos en tu próximo iPhone."),
     ],
     "fr": [
-        ("signature", "Partage une copie qui dit à quoi elle sert.", "Indique sur la copie à qui elle est destinée, ou signe-la, et vérifie-la avant de l’envoyer. L’original ne change pas."),
+        ("signature", "Signe sur ton iPhone. Et renvoie-le.", "Dessine ou tape ta signature une fois, place-la sur la page et partage une copie signée. Ta signature reste sur ton appareil et l’original ne change pas."),
         ("scan-review", "Du papier à un PDF net.", "Scanne un document ou importe-le depuis Fichiers et Photos. Amano suggère un nom et une date d’échéance ; tu les vérifies avant d’enregistrer."),
-        ("settings-icloud", "Chiffré sur ton iPhone. Sans compte.", "Aucun serveur Amano : tes documents sont chiffrés sur ton appareil. Active la sauvegarde dans ton propre iCloud pour les retrouver sur ton prochain appareil."),
+        ("share", "Partage une copie qui dit à quoi elle sert.", "Indique sur la copie à qui elle est destinée, comme « Pour relecture client », et vérifie-la avant de l’envoyer. L’original ne change pas."),
+        ("private", "Chiffré sur ton iPhone. Sans compte.", "Aucun serveur Amano : tes documents sont chiffrés sur ton appareil. Tu peux verrouiller Amano avec Face&nbsp;ID. Active la sauvegarde dans ton propre iCloud pour les retrouver sur ton prochain appareil."),
         ("extraction", "Trouve l’information sans fouiller.", "Copie les détails sans les retaper. Vérifie-les sur l’original. Nécessite un iPhone compatible avec Apple Intelligence prêt à l’emploi."),
         ("renewals", "Renouvelle avec des mois d’avance.", "Active un rappel des mois avant l’expiration de ton passeport, de ta CNI ou d’un contrat, quand il est encore temps d’agir."),
     ],
     "de": [
-        ("signature", "Teile eine Kopie, die sagt, wofür sie ist.", "Vermerke auf der Kopie, für wen sie ist, oder unterschreibe sie, und prüfe sie vor dem Senden. Das Original bleibt unverändert."),
+        ("signature", "Am iPhone unterschreiben. Und zurückschicken.", "Zeichne oder tippe deine Unterschrift einmal, platziere sie auf der Seite und teile eine unterschriebene Kopie. Deine Unterschrift bleibt auf deinem Gerät, das Original bleibt unverändert."),
         ("scan-review", "Aus Papier wird ein sauberes PDF.", "Scanne ein Dokument oder importiere es aus Dateien und Fotos. Amano schlägt Name und Ablaufdatum vor; du prüfst beides vor dem Speichern."),
-        ("settings-icloud", "Auf dem iPhone verschlüsselt. Kein Konto.", "Keine Amano-Server: Deine Dokumente werden auf deinem Gerät verschlüsselt. Aktiviere das Backup in deiner eigenen iCloud für dein nächstes Gerät."),
+        ("share", "Teile eine Kopie, die sagt, wofür sie ist.", "Vermerke auf der Kopie, für wen sie ist, etwa „Nur zur Kundenprüfung“, und prüfe sie vor dem Senden. Das Original bleibt unverändert."),
+        ("private", "Auf dem iPhone verschlüsselt. Kein Konto.", "Keine Amano-Server: Deine Dokumente werden auf deinem Gerät verschlüsselt. Du kannst Amano mit Face&nbsp;ID sperren. Aktiviere das Backup in deiner eigenen iCloud für dein nächstes Gerät."),
         ("extraction", "Details finden, ohne zu suchen.", "Kopiere wichtige Angaben statt sie abzutippen. Vergleiche sie mit dem Original. Erfordert ein unterstütztes iPhone mit einsatzbereiter Apple Intelligence."),
         ("renewals", "Verlängern mit Monaten Puffer.", "Stelle Monate vorher eine Erinnerung für Reisepass, Ausweis oder Police ein, solange noch Zeit zum Handeln ist."),
     ],
     "it": [
-        ("signature", "Condividi una copia che dice a cosa serve.", "Scrivi sulla copia a chi è destinata, o firmala, e controllala prima di inviarla. L’originale non cambia."),
+        ("signature", "Firmalo sull’iPhone. E rimandalo.", "Disegna o digita la tua firma una volta, posizionala sulla pagina e condividi una copia firmata. La firma resta sul tuo dispositivo e l’originale non cambia."),
         ("scan-review", "Dalla carta a un PDF pulito.", "Scansiona un documento o importalo da File e Foto. Amano suggerisce nome e scadenza; controllali prima di salvare."),
-        ("settings-icloud", "Cifrato sul tuo iPhone. Nessun account.", "Nessun server Amano: i tuoi documenti sono cifrati sul dispositivo. Attiva il backup nel tuo iCloud per ritrovarli sul prossimo dispositivo."),
+        ("share", "Condividi una copia che dice a cosa serve.", "Scrivi sulla copia a chi è destinata, come «Solo per revisione cliente», e controllala prima di inviarla. L’originale non cambia."),
+        ("private", "Cifrato sul tuo iPhone. Nessun account.", "Nessun server Amano: i tuoi documenti sono cifrati sul dispositivo. Puoi bloccare Amano con Face&nbsp;ID. Attiva il backup nel tuo iCloud per ritrovarli sul prossimo dispositivo."),
         ("extraction", "Trova il dato senza cercare.", "Copia le informazioni senza riscriverle. Verificale sull’originale. Richiede un iPhone compatibile con Apple Intelligence pronto all’uso."),
         ("renewals", "Rinnova con mesi di anticipo.", "Imposta un promemoria mesi prima della scadenza di passaporto, patente o polizza, quando sei ancora in tempo."),
     ],
     "pt": [
-        ("signature", "Partilhe uma cópia que diz para que serve.", "Marque na cópia a quem se destina, ou assine-a, e reveja-a antes de enviar. O original não muda."),
+        ("signature", "Assine no iPhone. E envie de volta.", "Desenhe ou escreva a sua assinatura uma vez, coloque-a na página e partilhe uma cópia assinada. A assinatura fica no seu dispositivo e o original não muda."),
         ("scan-review", "Do papel a um PDF limpo.", "Digitalize um documento ou importe-o de Ficheiros e Fotografias. O Amano sugere nome e validade; confirme-os antes de guardar."),
-        ("settings-icloud", "Encriptado no seu iPhone. Sem conta.", "Sem servidores Amano: os seus documentos são encriptados no dispositivo. Ative a cópia no seu próprio iCloud para os ter no próximo dispositivo."),
+        ("share", "Partilhe uma cópia que diz para que serve.", "Marque na cópia a quem se destina, como «Só para revisão do cliente», e reveja-a antes de enviar. O original não muda."),
+        ("private", "Encriptado no seu iPhone. Sem conta.", "Sem servidores Amano: os seus documentos são encriptados no dispositivo. Pode bloquear o Amano com o Face&nbsp;ID. Ative a cópia no seu próprio iCloud para os ter no próximo dispositivo."),
         ("extraction", "Encontre o dado sem procurar.", "Copie as informações sem voltar a escrevê-las. Confirme-as no original. Requer um iPhone compatível com Apple Intelligence pronto a usar."),
         ("renewals", "Renove com meses de antecedência.", "Ative um lembrete meses antes de o passaporte, a carta ou a apólice caducarem, enquanto ainda há tempo."),
     ],
     "tr": [
-        ("signature", "Ne için olduğunu yazan bir kopya paylaşın.", "Kopyaya kimin için olduğunu yazın ya da imzalayın, göndermeden önce kontrol edin. Orijinal hiç değişmez."),
+        ("signature", "iPhone’unuzda imzalayın. Geri gönderin.", "İmzanızı bir kez çizin veya yazın, sayfaya yerleştirin ve imzalı bir kopya paylaşın. İmzanız cihazınızda kalır, orijinal hiç değişmez."),
         ("scan-review", "Kâğıttan temiz bir PDF’e.", "Bir belgeyi tarayın veya içe aktarın. Amano ad ve son geçerlilik tarihi önerir; kaydetmeden önce siz onaylarsınız."),
-        ("settings-icloud", "iPhone’unuzda şifreli. Hesap yok.", "Amano sunucusu yok: belgeleriniz cihazınızda şifrelenir. Sonraki cihazınızda kullanmak için kendi iCloud’unuza yedeklemeyi açın."),
+        ("share", "Ne için olduğunu yazan bir kopya paylaşın.", "Kopyaya kimin için olduğunu yazın ve göndermeden önce kontrol edin. Orijinal hiç değişmez."),
+        ("private", "iPhone’unuzda şifreli. Hesap yok.", "Amano sunucusu yok: belgeleriniz cihazınızda şifrelenir. Amano’yu Face&nbsp;ID ile kilitleyebilirsiniz. Sonraki cihazınızda kullanmak için kendi iCloud’unuza yedeklemeyi açın."),
         ("extraction", "Bilgiyi yeniden yazmadan bulun.", "Bilgileri yeniden yazmadan kopyalayın. Orijinaliyle karşılaştırın. Kullanıma hazır Apple Intelligence bulunan uyumlu bir iPhone gerekir."),
         ("renewals", "Aylar önceden haberiniz olur.", "Pasaport, ehliyet veya poliçeniz için aylar önceden bir hatırlatma ayarlayın."),
     ],
@@ -529,7 +536,7 @@ def page(key):
     store = (f"https://apps.apple.com/{storefront}app/id{APP_ID}"
              f"?pt={PROVIDER_TOKEN}&amp;ct=web-{key}&amp;mt=8")
     chapters = "".join(
-        f'<div class="chapter"><div class="art"><img src="{root}assets/phones/{key}/{scene}.webp?v=a3cd617" '
+        f'<div class="chapter"><div class="art"><img src="{root}assets/phones/{key}/{scene}.webp?v=2026-12-12" '
         f'alt="{heading}" loading="lazy" width="900" height="1200"></div>'
         f'<div><span class="eyebrow">0{number}</span><h2>{heading}</h2><p>{body}</p></div></div>'
         for number, (scene, heading, body) in enumerate(STORY[key], 1))
@@ -594,7 +601,7 @@ def page(key):
       </div>
     </div>
     <div class="hero-visual">
-      <img src="{root}assets/phones/{key}/folders.webp?v=a3cd617" alt="{s['heroalt']}" width="900" height="1200" fetchpriority="high">
+      <img src="{root}assets/phones/{key}/folders.webp?v=2026-12-12" alt="{s['heroalt']}" width="900" height="1200" fetchpriority="high">
     </div>
   </section>
   <section class="chapters">
