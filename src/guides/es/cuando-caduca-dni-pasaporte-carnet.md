@@ -55,7 +55,7 @@ En el resto de comunidades:
 - **No caduca:** Asturias («Las tarjetas sanitarias emitidas en el Principado de Asturias no tienen caducidad»), Galicia (desde febrero de 2011), Navarra («no caduca; por lo tanto, no es necesario renovarla»), Extremadura (aunque lleve una fecha impresa) y La Rioja (aunque figure una fecha en la tarjeta).
 - **País Vasco:** la tarjeta lleva fecha, pero «sigue siendo válida aunque esté caducada».
 - **Castilla y León:** «con carácter general su tarjeta sanitaria no requiere renovación».
-- **Illes Balears:** dura 4 años. La renovación es gratis desde 2016, y se puede pedir por internet con certificado digital, DNI electrónico o Cl@ve.
+- **Illes Balears:** dura 4 años. La renovación es gratis desde 2016, y se puede pedir por internet con certificado digital, DNI electrónico o Cl@ve permanente.
 - **Castilla-La Mancha:** según una orden de 2011, dura 4 años y el servicio de salud la renueva de oficio. Si ya ha caducado, se renueva en tu centro de salud.
 - **Cantabria:** se renueva sola y te llega por correo, si estás afiliado a la Seguridad Social, eres pensionista o beneficiario y no ha habido cambios importantes en tus datos.
 - **Aragón, Canarias, Región de Murcia, Ceuta y Melilla:** sus páginas no lo aclaran. Mira tu tarjeta: si lleva fecha de caducidad, es la que cuenta.
