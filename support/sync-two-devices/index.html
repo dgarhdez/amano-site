@@ -23,18 +23,18 @@
     <p><a href="../">Back to Support</a></p>
     <article>
       <h1>Sync Amano between your iPhone and iPad</h1>
-      <p class="intro">Keep your private documents on both devices with Amano Unlimited and your own iCloud account.</p>
-      <p class="meta">Updated 21 September 2026 · Amano 1.3.5 · Button names below are in English.</p>
+      <p class="intro">Keep your private documents on both devices with your own iCloud account. Sync is included during your 7-day trial and with Amano Unlimited.</p>
+      <p class="meta">Updated 12 December 2026 · Amano 1.7 · Button names below are in English.</p>
 
       <h2>Before you start</h2>
       <ul>
         <li>Update Amano on both devices and connect them to the internet.</li>
         <li>Use the same Apple Account for iCloud on both devices. Private-vault sync is not a way to share with another person's account.</li>
-        <li>Check that Amano has Unlimited access on both devices, under <strong>Settings → Your plan</strong>.</li>
+        <li>Check <strong>Settings → Your plan</strong> on both devices. Sync works during your trial and with Unlimited.</li>
         <li>Turn on iCloud Passwords &amp; Keychain on both devices. Amano uses it to make the vault's encryption key available on your other device. In system Settings, tap your name, then <strong>iCloud → Passwords</strong> (or <strong>Passwords &amp; Keychain</strong>), then enable <strong>Sync This [Device]</strong>. See <a href="https://support.apple.com/109016">Apple's Keychain setup instructions</a> if the labels differ.</li>
         <li>Keep enough free device and iCloud storage, and keep independent copies of important originals.</li>
       </ul>
-      <p><strong>Already have different documents on both devices?</strong> Read <a href="#different-copies">Different copies of your vault</a> before starting. Sync is not an automatic merge of two separate collections.</p>
+      <p><strong>Already have documents on both devices?</strong> Read <a href="#different-copies">When both devices have documents</a> before starting.</p>
 
       <h2>1. Sync the device with your documents first</h2>
       <ol>
@@ -54,21 +54,22 @@
       </ol>
       <p><strong>Restore Purchases restores Unlimited access, not document files.</strong> Your first device must have successfully synced its vault, and the second device must be able to access both that iCloud account and the encryption key.</p>
 
-      <h2 id="different-copies">Different copies of your vault</h2>
-      <p>If both devices contain independent changes, Amano may show <strong>iCloud (needs attention)</strong> and <strong>Choose which copy to keep</strong>. Compare <strong>This device</strong> and <strong>iCloud copy</strong>, including their document counts and last-edited dates.</p>
-      <p>This chooses the vault to use everywhere; it does not combine the two collections. Before confirming, keep separate copies of any unique documents you need. Amano retains the unchosen copy on the device as a recovery snapshot, but do not rely on that as your only backup.</p>
-      <p>If you are unsure which copy is right, tap <strong>Cancel</strong> and contact us. Do not delete either copy to try to force a merge.</p>
+      <h2 id="different-copies">When both devices have documents</h2>
+      <p>Once both devices use the same vault, sync combines the changes made on each one, document by document. If the same document was edited on both devices, Amano keeps the newer edit.</p>
+      <p>A second device that started its own vault before sync, with its own encryption key, is different: syncing it replaces that vault with the one in iCloud. Amano keeps the replaced vault on the device as a recovery snapshot, but do not rely on that as your only copy. Before turning on sync there, share or export any documents that exist only on that device, then add them again after the sync.</p>
+      <p>If you are unsure which device holds which documents, contact us before syncing. Do not delete either copy to try to force a result.</p>
 
       <h2>If documents do not appear</h2>
       <ul>
         <li><strong>Unlimited is missing:</strong> restore purchase access first. If it still fails, check your internet connection and the App Store account used for the purchase.</li>
         <li><strong>The iCloud copy cannot be unlocked:</strong> enable iCloud Passwords &amp; Keychain on both devices and complete any Apple approval prompts. Sync the original device again, then retry on the second device. Key delivery may take time.</li>
         <li><strong>iCloud is not connected or sync fails:</strong> check the iCloud account, available storage and internet connection. Confirm Amano is allowed to use iCloud in system Settings. Return to Amano and tap Sync now.</li>
-        <li><strong>Some documents are missing:</strong> check Recently Deleted (and Archived, in versions before 1.3.5), and inspect the sync status on the device where you last edited them. “Last checked” records an attempt, not proof of a successful transfer.</li>
+        <li><strong>Some documents are missing:</strong> check <strong>Recently deleted</strong>, and inspect the sync status on the device where you last edited them. “Last checked” records an attempt, not proof of a successful transfer.</li>
       </ul>
       <p>Keep Amano installed and keep both devices' copies while troubleshooting. <strong>Delete my iCloud copy</strong> is a removal command, not a repair step. Manual iCloud backups are separate from sync; restoring one requires an empty vault. Do not empty your vault just to try it.</p>
 
       <h2>Using Amano after setup</h2>
+      <p>Saving does not wait for iCloud: Amano backs each document up in the background. Documents saved from the share sheet go to iCloud the next time you open Amano.</p>
       <p>Amano keeps a local encrypted vault for offline access. Offline changes cannot reach the other device until you reconnect and sync. To reduce conflicts when switching devices, sync the device you just edited first, then sync the device you are about to use.</p>
       <p>This guide covers your private document vault, not every device setting. To send someone a document, share an exported copy from Amano. Personal iCloud sync does not share your vault with another Apple Account.</p>
 

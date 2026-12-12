@@ -26,13 +26,13 @@ LOCALES = {
 S = {
 "en": dict(
     title="Amano — Private Document Vault",
-    desc="Amano is a private vault for the documents that matter — scanned, organized, renewed on time, and shared only on your terms. On your iPhone and in your iCloud. Nowhere else.",
+    desc="Amano is a private vault for the documents that matter — scanned, organized, renewed on time, and shared only on your terms. On your iPhone or iPad and in your iCloud. Nowhere else.",
     getapp="Get the app",
     h1="What matters, <em>close at hand.</em>",
     lede="Your documents, ready when you need them. Scan once, find them quickly, and keep expiry dates, copies and family paperwork in one place.",
     ctanote="Try every feature free for 7 days. Then pay <strong>€7.99</strong> once (price may vary by country) to unlock it for life. Check your price in the app. No subscription or automatic charge.",
     figcap="Thirty-five seconds: three photos become one PDF, watermarked, shared.",
-    f1h="Private by design", f1p="No Amano account needed. Keep your documents on your iPhone, protect access with Face&nbsp;ID, and enable personal iCloud backup if you want it.",
+    f1h="Private by design", f1p="No Amano account needed. Keep your documents on your iPhone or iPad, protect access with Face&nbsp;ID, and enable personal iCloud backup if you want it.",
     f2h="Keep track of renewal dates", f2p="Amano looks for expiry dates when you save a document. Check the suggested date and set a reminder for your passport, permit or policy.",
     f3h="Sign it on your phone", f3p="Draw or type your signature, place it on the page, and send a signed copy. The original stays untouched.",
     f4h="Watermark every copy", f4p="Mark a copy with its recipient and purpose: “For the gym”, “Rental only”. Your original stays unchanged.",
@@ -52,7 +52,7 @@ S = {
         ("What happens when my trial ends?", "You can still view your saved documents and export plain copies, without signatures or watermarks added by Amano. You can also copy details already extracted from your documents. A one-time purchase unlocks adding documents and using the full set of features again."),
         ("Can I buy before the trial ends?", "Yes. You can unlock Amano at any time during your trial. Pay once for permanent full access, with no subscription."),
         ("What if I already had Amano?", "Customers who first downloaded Amano before the seven-day-trial release keep full access forever, at no extra cost. This includes existing free customers. Existing purchases remain valid."),
-        ("Where are my documents stored?", "On your iPhone, encrypted — and, if you turn on sync, in your own iCloud."),
+        ("Where are my documents stored?", "On your iPhone or iPad, encrypted — and, if you turn on sync, in your own iCloud."),
         ("What happens if I lose my phone?", "With iCloud sync on (part of Unlimited), your vault is waiting on your next iPhone. Without it, documents live only on the device — that is the trade-off of fully local storage."),
         ("What does the one-time purchase unlock?", "Permanent full access: unlimited documents and private folders, watermarked or signed copies, renewal reminders, personal iCloud backup, document kits and Home Screen widgets. Smart extraction is included on supported devices with Apple Intelligence enabled and its on-device model ready. The app shows your local price before you buy."),
         ("Do I need to create an account?", "No. Amano works the moment you open it. There is nothing to sign up for."),
@@ -81,10 +81,10 @@ S = {
 ),
 "es": dict(
     title="Amano — DNI y documentos",
-    desc="Tu DNI, pasaporte, carnet y los papeles de casa: escaneados, organizados, renovados a tiempo y compartidos solo en tus términos. En tu iPhone y en tu iCloud. En ningún otro sitio.",
+    desc="Tu DNI, pasaporte, carnet y los papeles de casa: escaneados, organizados, renovados a tiempo y compartidos solo en tus términos. En tu iPhone o iPad y en tu iCloud. En ningún otro sitio.",
     getapp="Descargar la app",
     h1="Lo importante, <em>a mano.</em>",
-    lede="Tu DNI, pasaporte, carnet y los papeles de casa: escaneados, organizados, renovados a tiempo y compartidos solo en tus términos. En tu iPhone y en tu iCloud. En ningún otro sitio.",
+    lede="Tu DNI, pasaporte, carnet y los papeles de casa: escaneados, organizados, renovados a tiempo y compartidos solo en tus términos. En tu iPhone o iPad y en tu iCloud. En ningún otro sitio.",
     ctanote="Prueba todas las funciones gratis durante 7 días. Después, desbloquea Amano para siempre con un pago de <strong>7,99 €</strong> (el precio puede variar según el país). Consulta tu precio en la app. Sin suscripción ni cobro automático.",
     figcap="Treinta y cinco segundos: tres fotos se convierten en un PDF, con marca de agua, compartido.",
     f1h="Privacidad desde el principio", f1p="Tus documentos permanecen en tu dispositivo y, con la sincronización de Unlimited, en tu iCloud. Face&nbsp;ID protege el acceso.",
@@ -106,7 +106,7 @@ S = {
         ("¿Cómo funciona la prueba gratuita?", "Las personas nuevas pueden probar todas las funciones durante siete días, sin límites de documentos ni carpetas. Después pueden desbloquear el acceso completo para siempre con un solo pago. No hay suscripción ni cobro automático."),
         ("¿Qué pasa cuando termina la prueba?", "Puedes seguir viendo tus documentos guardados y exportarlos como copias simples. Los detalles ya extraídos siguen disponibles para copiar. Para añadir documentos y usar todas las funciones necesitas desbloquear Amano con un solo pago."),
         ("¿Puedo comprar antes de que termine la prueba?", "Sí. Puedes desbloquear Amano en cualquier momento durante la prueba. El acceso completo empieza inmediatamente y el pago es único."),
-        ("¿Dónde se guardan mis documentos?", "En tu iPhone, cifrados; y si activas la sincronización, en tu propio iCloud."),
+        ("¿Dónde se guardan mis documentos?", "En tu iPhone o iPad, cifrados; y si activas la sincronización, en tu propio iCloud."),
         ("¿Qué pasa si pierdo el móvil?", "Con la sincronización de iCloud activada (parte de Unlimited), tu espacio te espera en tu siguiente iPhone. Sin ella, los documentos viven solo en el dispositivo: es la contrapartida del almacenamiento totalmente local."),
         ("¿Qué incluye exactamente el pago único?", "Acceso completo para siempre: documentos y carpetas privadas ilimitados, copias con firma o marca de agua, recordatorios de caducidad, copia personal en iCloud, kits y widgets. La extracción inteligente requiere un iPhone compatible. Sin suscripción."),
         ("¿Necesito crear una cuenta?", "No. Amano funciona desde el momento en que lo abres. No hay nada que registrar."),
@@ -114,10 +114,10 @@ S = {
 ),
 "fr": dict(
     title="Amano — Permis et documents",
-    desc="Ton permis, ta CNI, ton passeport et les papiers de la maison : scannés, organisés, renouvelés à temps et partagés uniquement selon tes conditions. Sur ton iPhone et dans ton iCloud. Nulle part ailleurs.",
+    desc="Ton permis, ta CNI, ton passeport et les papiers de la maison : scannés, organisés, renouvelés à temps et partagés uniquement selon tes conditions. Sur ton iPhone ou iPad et dans ton iCloud. Nulle part ailleurs.",
     getapp="Obtenir l’app",
     h1="L’essentiel, <em>à portée de main.</em>",
-    lede="Ton permis, ta CNI, ton passeport et les papiers de la maison : scannés, organisés, renouvelés à temps et partagés uniquement selon tes conditions. Sur ton iPhone et dans ton iCloud. Nulle part ailleurs.",
+    lede="Ton permis, ta CNI, ton passeport et les papiers de la maison : scannés, organisés, renouvelés à temps et partagés uniquement selon tes conditions. Sur ton iPhone ou iPad et dans ton iCloud. Nulle part ailleurs.",
     ctanote="Essaie toutes les fonctions gratuitement pendant 7 jours. Ensuite, débloque tout à vie avec un seul paiement de <strong>7,99 €</strong> (le prix peut varier selon le pays). Vérifie ton prix dans l’app. Aucun abonnement ni prélèvement automatique.",
     figcap="Trente-cinq secondes : trois photos deviennent un PDF, filigrané, partagé.",
     f1h="Privé dès la conception", f1p="Tes documents restent sur ton appareil et, avec la synchronisation Unlimited, dans ton iCloud. Face&nbsp;ID protège l’accès.",
@@ -138,7 +138,7 @@ S = {
     faq=[
         ("Comment fonctionne l’essai gratuit ?", "Les nouveaux utilisateurs peuvent essayer toutes les fonctions pendant sept jours, sans limite de documents ni de dossiers. Ensuite, un seul paiement débloque l’accès complet à vie. Aucun abonnement ni prélèvement automatique."),
         ("Que se passe-t-il à la fin de l’essai ?", "Tu peux continuer à consulter tes documents enregistrés et les exporter en copies simples. Les informations déjà extraites restent copiables. Pour ajouter des documents et utiliser toutes les fonctions, il faut débloquer Amano avec un seul paiement."),
-        ("Où mes documents sont-ils stockés ?", "Sur ton iPhone, chiffrés — et, si tu actives la synchronisation, dans ton propre iCloud."),
+        ("Où mes documents sont-ils stockés ?", "Sur ton iPhone ou iPad, chiffrés — et, si tu actives la synchronisation, dans ton propre iCloud."),
         ("Que se passe-t-il si je perds mon téléphone ?", "Avec la synchronisation iCloud activée (incluse dans Unlimited), ton espace t’attend sur ton prochain iPhone. Sans elle, les documents ne vivent que sur l’appareil — c’est la contrepartie d’un stockage entièrement local."),
         ("Que comprend exactement le paiement unique ?", "Accès complet à vie : documents et dossiers privés illimités, copies signées ou filigranées, rappels d’échéance, sauvegarde personnelle iCloud, kits et widgets. L’extraction intelligente nécessite un iPhone compatible. Aucun abonnement."),
         ("Dois-je créer un compte ?", "Non. Amano fonctionne dès l’ouverture. Il n’y a rien à créer."),
@@ -146,10 +146,10 @@ S = {
 ),
 "de": dict(
     title="Amano — Ausweis &amp; Dokumente",
-    desc="Dein Ausweis, Pass, Führerschein und die Unterlagen von zu Hause: gescannt, geordnet, rechtzeitig verlängert und nur zu deinen Bedingungen geteilt. Auf deinem iPhone und in deiner iCloud. Nirgendwo sonst.",
+    desc="Dein Ausweis, Pass, Führerschein und die Unterlagen von zu Hause: gescannt, geordnet, rechtzeitig verlängert und nur zu deinen Bedingungen geteilt. Auf deinem iPhone oder iPad und in deiner iCloud. Nirgendwo sonst.",
     getapp="App laden",
     h1="Alles Wichtige, <em>griffbereit.</em>",
-    lede="Dein Ausweis, Pass, Führerschein und die Unterlagen von zu Hause: gescannt, geordnet, rechtzeitig verlängert und nur zu deinen Bedingungen geteilt. Auf deinem iPhone und in deiner iCloud. Nirgendwo sonst.",
+    lede="Dein Ausweis, Pass, Führerschein und die Unterlagen von zu Hause: gescannt, geordnet, rechtzeitig verlängert und nur zu deinen Bedingungen geteilt. Auf deinem iPhone oder iPad und in deiner iCloud. Nirgendwo sonst.",
     ctanote="Teste alle Funktionen 7 Tage kostenlos. Danach schaltest du alles für einmalig <strong>7,99 €</strong> dauerhaft frei (der Preis kann je nach Land variieren). Prüfe deinen Preis in der App. Kein Abo und keine automatische Abbuchung.",
     figcap="Fünfunddreißig Sekunden: Drei Fotos werden ein PDF, mit Wasserzeichen, geteilt.",
     f1h="Privat von Grund auf", f1p="Deine Dokumente bleiben auf deinem Gerät und mit Unlimited-Synchronisierung in deiner iCloud. Face&nbsp;ID schützt den Zugriff.",
@@ -170,7 +170,7 @@ S = {
     faq=[
         ("Wie funktioniert die kostenlose Testphase?", "Neue Nutzer können sieben Tage lang alle Funktionen ohne Dokument- oder Ordnerlimit testen. Danach schaltet eine einmalige Zahlung den vollständigen Zugang dauerhaft frei. Kein Abo und keine automatische Abbuchung."),
         ("Was passiert nach der Testphase?", "Du kannst deine gespeicherten Dokumente weiterhin ansehen und als einfache Kopien exportieren. Bereits extrahierte Details bleiben kopierbar. Für neue Dokumente und alle Funktionen brauchst du die dauerhafte Freischaltung mit einer einmaligen Zahlung."),
-        ("Wo werden meine Dokumente gespeichert?", "Auf deinem iPhone, verschlüsselt — und wenn du die Synchronisierung einschaltest, in deiner eigenen iCloud."),
+        ("Wo werden meine Dokumente gespeichert?", "Auf deinem iPhone oder iPad, verschlüsselt — und wenn du die Synchronisierung einschaltest, in deiner eigenen iCloud."),
         ("Was passiert, wenn ich mein iPhone verliere?", "Mit iCloud-Synchronisierung (Teil von Unlimited) wartet dein Bereich auf deinem nächsten iPhone. Ohne sie leben die Dokumente nur auf dem Gerät — das ist der Preis rein lokaler Speicherung."),
         ("Was genau enthält der Einmalkauf?", "Dauerhafter Vollzugriff: unbegrenzte Dokumente und private Ordner, Kopien mit Unterschrift oder Wasserzeichen, Ablauferinnerungen, persönliches iCloud-Backup, Kits und Widgets. Intelligente Texterkennung erfordert ein unterstütztes iPhone. Kein Abo."),
         ("Brauche ich ein Konto?", "Nein. Amano funktioniert ab dem ersten Öffnen. Es gibt nichts zu registrieren."),
@@ -178,10 +178,10 @@ S = {
 ),
 "it": dict(
     title="Amano — CIE e documenti",
-    desc="La tua CIE, la patente, il passaporto e le carte di casa: scansionati, organizzati, rinnovati in tempo e condivisi solo alle tue condizioni. Sul tuo iPhone e nel tuo iCloud. Da nessun’altra parte.",
+    desc="La tua CIE, la patente, il passaporto e le carte di casa: scansionati, organizzati, rinnovati in tempo e condivisi solo alle tue condizioni. Sul tuo iPhone o iPad e nel tuo iCloud. Da nessun’altra parte.",
     getapp="Scarica l’app",
     h1="Ciò che conta, <em>a portata di mano.</em>",
-    lede="La tua CIE, la patente, il passaporto e le carte di casa: scansionati, organizzati, rinnovati in tempo e condivisi solo alle tue condizioni. Sul tuo iPhone e nel tuo iCloud. Da nessun’altra parte.",
+    lede="La tua CIE, la patente, il passaporto e le carte di casa: scansionati, organizzati, rinnovati in tempo e condivisi solo alle tue condizioni. Sul tuo iPhone o iPad e nel tuo iCloud. Da nessun’altra parte.",
     ctanote="Prova tutte le funzioni gratis per 7 giorni. Poi sblocca tutto per sempre con un unico pagamento di <strong>7,99 €</strong> (il prezzo può variare in base al Paese). Controlla il tuo prezzo nell’app. Nessun abbonamento né addebito automatico.",
     figcap="Trentacinque secondi: tre foto diventano un PDF, con filigrana, condiviso.",
     f1h="Privato fin dall’inizio", f1p="I documenti restano sul dispositivo e, con la sincronizzazione Unlimited, nel tuo iCloud. Face&nbsp;ID protegge l’accesso.",
@@ -202,7 +202,7 @@ S = {
     faq=[
         ("Come funziona la prova gratuita?", "I nuovi utenti possono provare tutte le funzioni per sette giorni, senza limiti di documenti o cartelle. Poi un unico pagamento sblocca l’accesso completo per sempre. Nessun abbonamento né addebito automatico."),
         ("Cosa succede quando finisce la prova?", "Puoi continuare a vedere i documenti salvati ed esportarli come copie semplici. I dettagli già estratti restano copiabili. Per aggiungere documenti e usare tutte le funzioni devi sbloccare Amano con un unico pagamento."),
-        ("Dove sono conservati i miei documenti?", "Sul tuo iPhone, cifrati — e, se attivi la sincronizzazione, nel tuo iCloud."),
+        ("Dove sono conservati i miei documenti?", "Sul tuo iPhone o iPad, cifrati — e, se attivi la sincronizzazione, nel tuo iCloud."),
         ("Cosa succede se perdo il telefono?", "Con la sincronizzazione iCloud attiva (parte di Unlimited), il tuo archivio ti aspetta sul prossimo iPhone. Senza, i documenti vivono solo sul dispositivo: è il compromesso dell’archiviazione interamente locale."),
         ("Cosa include esattamente il pagamento unico?", "Accesso completo per sempre: documenti e cartelle private illimitati, copie firmate o con filigrana, promemoria, backup personale iCloud, kit e widget. L’estrazione intelligente richiede un iPhone compatibile. Nessun abbonamento."),
         ("Devo creare un account?", "No. Amano funziona appena lo apri. Non c’è nulla da registrare."),
@@ -210,10 +210,10 @@ S = {
 ),
 "pt": dict(
     title="Amano — CC e documentos",
-    desc="O seu CC, a carta de condução, o passaporte e os papéis de casa: digitalizados, organizados, renovados a tempo e partilhados apenas nos seus termos. No seu iPhone e no seu iCloud. Em mais lado nenhum.",
+    desc="O seu CC, a carta de condução, o passaporte e os papéis de casa: digitalizados, organizados, renovados a tempo e partilhados apenas nos seus termos. No seu iPhone ou iPad e no seu iCloud. Em mais lado nenhum.",
     getapp="Obter a app",
     h1="O que importa, <em>à mão.</em>",
-    lede="O seu CC, a carta de condução, o passaporte e os papéis de casa: digitalizados, organizados, renovados a tempo e partilhados apenas nos seus termos. No seu iPhone e no seu iCloud. Em mais lado nenhum.",
+    lede="O seu CC, a carta de condução, o passaporte e os papéis de casa: digitalizados, organizados, renovados a tempo e partilhados apenas nos seus termos. No seu iPhone ou iPad e no seu iCloud. Em mais lado nenhum.",
     ctanote="Experimente todas as funcionalidades gratuitamente durante 7 dias. Depois, desbloqueie tudo para sempre com um único pagamento de <strong>7,99 €</strong> (o preço pode variar consoante o país). Consulte o seu preço na app. Sem subscrição nem cobrança automática.",
     figcap="Trinta e cinco segundos: três fotos tornam-se um PDF, com marca de água, partilhado.",
     f1h="Privado por conceção", f1p="Os documentos ficam no dispositivo e, com a sincronização Unlimited, no seu iCloud. O Face&nbsp;ID protege o acesso.",
@@ -234,7 +234,7 @@ S = {
     faq=[
         ("Como funciona o teste gratuito?", "Os novos utilizadores podem experimentar todas as funcionalidades durante sete dias, sem limites de documentos ou pastas. Depois, um único pagamento desbloqueia o acesso completo para sempre. Sem subscrição nem cobrança automática."),
         ("O que acontece quando termina o teste?", "Pode continuar a ver os documentos guardados e exportá-los como cópias simples. Os detalhes já extraídos continuam disponíveis para copiar. Para adicionar documentos e usar todas as funcionalidades, precisa de desbloquear o Amano com um único pagamento."),
-        ("Onde ficam guardados os meus documentos?", "No seu iPhone, cifrados — e, se ativar a sincronização, no seu próprio iCloud."),
+        ("Onde ficam guardados os meus documentos?", "No seu iPhone ou iPad, cifrados — e, se ativar a sincronização, no seu próprio iCloud."),
         ("O que acontece se perder o telemóvel?", "Com a sincronização iCloud ativa (parte do Unlimited), o seu espaço espera por si no próximo iPhone. Sem ela, os documentos vivem apenas no dispositivo — é a contrapartida do armazenamento totalmente local."),
         ("O que inclui exatamente o pagamento único?", "Acesso completo para sempre: documentos e pastas privadas ilimitados, cópias assinadas ou com marca de água, lembretes, cópia pessoal no iCloud, kits e widgets. A extração inteligente requer um iPhone compatível. Sem subscrição."),
         ("Preciso de criar uma conta?", "Não. O Amano funciona assim que o abre. Não há nada para registar."),
@@ -242,10 +242,10 @@ S = {
 ),
 "tr": dict(
     title="Amano — Ehliyet ve Belgeler",
-    desc="Ehliyetiniz, pasaportunuz, kimliğiniz ve evin evrakları: taranır, düzenlenir, zamanında yenilenir ve yalnızca sizin koşullarınızla paylaşılır. iPhone’unuzda ve iCloud’unuzda. Başka hiçbir yerde.",
+    desc="Ehliyetiniz, pasaportunuz, kimliğiniz ve evin evrakları: taranır, düzenlenir, zamanında yenilenir ve yalnızca sizin koşullarınızla paylaşılır. iPhone veya iPad’inizde ve iCloud’unuzda. Başka hiçbir yerde.",
     getapp="Uygulamayı edin",
     h1="Önemli olan her şey, <em>elinizin altında.</em>",
-    lede="Ehliyetiniz, pasaportunuz, kimliğiniz ve evin evrakları: taranır, düzenlenir, zamanında yenilenir ve yalnızca sizin koşullarınızla paylaşılır. iPhone’unuzda ve iCloud’unuzda. Başka hiçbir yerde.",
+    lede="Ehliyetiniz, pasaportunuz, kimliğiniz ve evin evrakları: taranır, düzenlenir, zamanında yenilenir ve yalnızca sizin koşullarınızla paylaşılır. iPhone veya iPad’inizde ve iCloud’unuzda. Başka hiçbir yerde.",
     ctanote="Tüm özellikleri 7 gün ücretsiz deneyin. Ardından tek seferlik <strong>7,99 €</strong> ödeyerek ömür boyu erişimin kilidini açın (fiyat ülkeye göre değişebilir). Size özel fiyatı uygulamada görün. Abonelik veya otomatik ücret yok.",
     figcap="Otuz beş saniye: üç fotoğraf tek bir PDF olur, filigran eklenir, paylaşılır.",
     f1h="Tasarımdan özel", f1p="Belgeleriniz cihazınızda ve Unlimited eşitlemesi ile kendi iCloud’unuzda kalır. Face&nbsp;ID erişimi korur.",
@@ -266,7 +266,7 @@ S = {
     faq=[
         ("Ücretsiz deneme nasıl çalışır?", "Yeni kullanıcılar yedi gün boyunca tüm özellikleri belge veya klasör sınırı olmadan deneyebilir. Sonrasında tek seferlik ödeme tam erişimi sonsuza kadar açar. Abonelik ve otomatik ücret yok."),
         ("Deneme süresi bitince ne olur?", "Kaydettiğiniz belgeleri görmeye ve basit kopyalar olarak dışa aktarmaya devam edebilirsiniz. Daha önce çıkarılmış bilgiler kopyalanabilir. Yeni belge eklemek ve tüm özellikleri kullanmak için Amano’yu tek seferlik ödeme ile açmanız gerekir."),
-        ("Belgelerim nerede saklanıyor?", "iPhone’unuzda, şifrelenmiş olarak — ve eşitlemeyi açarsanız kendi iCloud’unuzda."),
+        ("Belgelerim nerede saklanıyor?", "iPhone veya iPad’inizde, şifrelenmiş olarak — ve eşitlemeyi açarsanız kendi iCloud’unuzda."),
         ("Telefonumu kaybedersem ne olur?", "iCloud eşitleme açıksa (Unlimited’ın parçası), kasanız bir sonraki iPhone’unuzda sizi bekler. Kapalıysa belgeler yalnızca cihazda yaşar — tamamen yerel saklamanın bedeli budur."),
         ("Tek ödeme tam olarak neleri içeriyor?", "Ömür boyu tam erişim: sınırsız belge ve özel klasör, imzalı veya filigranlı kopyalar, son geçerlilik hatırlatmaları, kişisel iCloud yedeklemesi, kitler ve araç takımları. Akıllı bilgi çıkarma uyumlu iPhone gerektirir. Abonelik yok."),
         ("Hesap açmam gerekiyor mu?", "Hayır. Amano açtığınız anda çalışır. Kaydolacak bir şey yok."),
@@ -531,6 +531,10 @@ def page(key):
         "pt": ("Sete dias, todas as funcionalidades.", "Experimente o Amano sem limites de documentos ou pastas. Os documentos guardados continuam acessíveis após o teste. Sem cobrança automática.", "7,99 €", "Um único pagamento para acesso vitalício. O preço pode variar consoante o país; consulte-o na app antes da compra."),
         "tr": ("Yedi gün, tüm özellikler.", "Amano’yu belge veya klasör sınırı olmadan deneyin. Kayıtlı belgelerinizi deneme sonrasında da görebilirsiniz. Otomatik ücret yok.", "€7.99", "Ömür boyu erişim için tek ödeme. Fiyat ülkeye göre değişebilir; satın almadan önce uygulamada kontrol edin."),
     }[key]
+    device = {
+        "en": "iPhone &amp; iPad", "es": "iPhone e iPad", "fr": "iPhone et iPad", "de": "iPhone und iPad",
+        "it": "iPhone e iPad", "pt": "iPhone e iPad", "tr": "iPhone ve iPad",
+    }[key]
     steps = {
         "en": ("7-day trial", "Amano forever"), "es": ("Prueba de 7 días", "Amano para siempre"),
         "fr": ("Essai de 7 jours", "Amano à vie"), "de": ("7 Tage testen", "Amano für immer"),
@@ -569,7 +573,7 @@ def page(key):
   </header>
   <section class="hero">
     <div>
-      <span class="eyebrow">Amano · iPhone</span>
+      <span class="eyebrow">Amano · {device}</span>
       <h1>{s['h1']}</h1>
       <p class="lede">{s['lede']}</p>
       <div class="cta-row">
