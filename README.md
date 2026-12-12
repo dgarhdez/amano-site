@@ -19,9 +19,10 @@ on the same day. GitHub Pages publishes the whole repository, so anything
 committed here is public.
 ## Guides
 
-Each guide is one Markdown file in `src/guides/<lang>/`, published at
-`/<lang>/guias/<slug>/` (Spanish) with a hub at `/<lang>/guias/`, linked from
-that language's home page. The header at the top of the file sets the title,
+Each guide is one Markdown file in `src/guides/<lang>/`, published under
+that language's hub (`/guides/<slug>/` in English, `/es/guias/<slug>/` in
+Spanish; `GUIDE_TEXT` in `build.py` sets the folder), linked from that
+language's home page. The header at the top of the file sets the title,
 the description, the search it answers, the dates, the "checked" line shown
 under the title and the related guides; the comment above `GUIDE_TEXT` in
 `build.py` lists the Markdown it understands. A guide's sitemap `lastmod` is

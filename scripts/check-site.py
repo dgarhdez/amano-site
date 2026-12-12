@@ -6,8 +6,9 @@ no page; a missing title, description or canonical; JSON-LD that doesn't
 parse; hreflang that isn't reciprocal; a broken internal link; an image
 without width, height or alt, or a guide image over 300 KB; a store link
 without its campaign, or a tagged review link. Guides also need their
-"checked" line, a related guide, no price words in the title, a headline
-equal to the H1 and a sitemap lastmod equal to their dateModified.
+"checked" line, a related guide once their hub has two, no price words in
+the title, a headline equal to the H1 and a sitemap lastmod equal to their
+dateModified.
 """
 import html.parser
 import json
@@ -115,8 +116,10 @@ def main():
                 errors.append(f"{where}: sitemap lastmod {sitemap[url]} isn't dateModified {article.get('dateModified')}")
             if not page.find("p", **{"class": "checked"}):
                 errors.append(f"{where}: no checked line")
+            hub = url.rstrip("/").rsplit("/", 1)[0] + "/"
+            siblings = [u for u in pages if u.startswith(hub) and u not in (hub, url)]
             related = [i for i, (t, a) in enumerate(page.tags) if t == "nav" and a.get("class") == "related"]
-            if not related or not any(t == "a" for t, _ in page.tags[related[0]:]):
+            if siblings and (not related or not any(t == "a" for t, _ in page.tags[related[0]:])):
                 errors.append(f"{where}: no related guide")
 
     for url, page in parsed.items():

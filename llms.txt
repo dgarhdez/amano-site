@@ -28,6 +28,10 @@
 - [Copia del DNI para alquilar un piso: qué enviar y cómo marcarla](https://getamano.app/es/guias/copia-dni-alquiler/): Cuándo mandar la copia del DNI o del NIE para alquilar, a quién, qué escribir en la marca de agua y cómo hacerlo desde el iPhone sin tocar el original.
 - [Cómo unir fotos y PDF en un solo PDF en el iPhone](https://getamano.app/es/guias/unir-fotos-pdf-iphone/): Junta el DNI por las dos caras, varias fotos o fotos y PDF en un único PDF desde el iPhone, con la app Vista Previa de Apple o con Amano, sin subirlos a ninguna web.
 
+## Guides (English)
+
+- [How to sign a PDF on your iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone for free with Apple's Preview app, or with Amano when you want a signed copy that says what it's for while your original stays unchanged. No account needed.
+
 ## App
 
 - [Amano on the App Store](https://apps.apple.com/app/id6809212902?pt=128749840&ct=web-llms&mt=8)

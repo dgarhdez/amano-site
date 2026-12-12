@@ -645,10 +645,11 @@ def page(key):
 # search it answers), published, updated, checked (shown under the title: what
 # was really checked) and related (slugs). The body takes ## and ### headings,
 # paragraphs, - and 1. lists, > notes, **bold** and [links](/path/). Blocks are
-# separated by blank lines; the first paragraph answers the search.
+# separated by blank lines; the first paragraph answers the search. Every
+# guide lists at least one related guide once its language has two.
 GUIDE_TEXT = {
     "es": dict(
-        folder="es/guias/", nav="Guías", title="Guías de Amano",
+        folder="es/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
         desc="Guías prácticas para tus documentos en el iPhone: copias del DNI con marca de agua y un solo PDF a partir de fotos.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
@@ -657,6 +658,17 @@ GUIDE_TEXT = {
         months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
                 "octubre", "noviembre", "diciembre"],
         date="{d} de {m} de {y}",
+    ),
+    "en": dict(
+        folder="guides/", nav="Guides", title="Guides for your documents",
+        h1="Guides for your documents",
+        desc="Practical guides for your documents on iPhone: signing PDFs without a subscription, scanning paper and sharing safe copies.",
+        updated="Updated", related="Related guides", home="Amano", crumbs="Breadcrumb",
+        card="Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.",
+        trial="Try every feature for 7 days, with no automatic charge.",
+        months=["January", "February", "March", "April", "May", "June", "July", "August", "September",
+                "October", "November", "December"],
+        date="{d} {m} {y}",
     ),
 }
 
@@ -839,6 +851,8 @@ def guide_page(lang, g, guides):
                "author": organization, "publisher": organization}
     crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (t["nav"], hub), (g["title"], url)])
     related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
+    if related:
+        related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{t["related"]}</h2><ul>{related}</ul></nav>'
     return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld]) + f"""  <main id="main">
     {crumbs}
     <article>
@@ -852,7 +866,7 @@ def guide_page(lang, g, guides):
       <p>{t['card']} {t['trial']}</p>
       <a class="store" href="{guide_store(lang)}"><img src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="144" height="48"></a>
     </aside>
-    <nav class="related" aria-labelledby="related"><h2 id="related">{t['related']}</h2><ul>{related}</ul></nav>
+    {related}
   </main>
 """ + guide_foot(lang)
 
@@ -887,7 +901,8 @@ for lang, t in GUIDE_TEXT.items():
     ordered = sorted(guides.values(), key=lambda g: (g["published"], g["title"]))
     for g in ordered:
         missing = [slug for slug in g["related"] if slug not in guides]
-        if missing or not g["related"]:
+        # A language's only guide has nothing to relate to yet.
+        if missing or (not g["related"] and len(guides) > 1):
             sys.exit(f"{g['slug']}: related guides missing: {missing or 'none listed'}")
         dest = ROOT / t["folder"] / g["slug"] / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
