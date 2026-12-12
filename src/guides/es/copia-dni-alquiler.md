@@ -5,7 +5,7 @@ query: copia del DNI para alquilar piso
 published: 2026-12-12
 updated: 2026-12-12
 checked: Pasos de Amano comprobados en la versión 1.7 · Fuentes consultadas el 12 de diciembre de 2026
-related: unir-fotos-pdf-iphone renovar-tie
+related: unir-fotos-pdf-iphone
 ---
 
 El contrato debe recoger tu identidad, pero la AEPD recuerda que en general no hace falta una copia del DNI para contratar. Si te la piden, mándala cuando vayas a firmar, a la persona o agencia con la que firmas, con una marca de agua que diga para qué es.
