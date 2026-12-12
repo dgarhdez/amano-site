@@ -23,6 +23,12 @@
 - [Privacy Policy](https://getamano.app/privacy/): what stays on the device and what Apple, PostHog and GitHub process
 - [Terms of Use](https://getamano.app/terms/): the trial, the one-time purchase, refunds and your responsibilities
 
+## Guides (Español)
+
+- [Copia del DNI para alquilar un piso: qué enviar y cómo marcarla](https://getamano.app/es/guias/copia-dni-alquiler/): Cuándo mandar la copia del DNI o del NIE para alquilar, a quién, qué escribir en la marca de agua y cómo hacerlo desde el iPhone sin tocar el original.
+- [Cómo unir fotos y PDF en un solo PDF en el iPhone](https://getamano.app/es/guias/unir-fotos-pdf-iphone/): Junta el DNI por las dos caras, varias fotos o fotos y PDF en un único PDF desde el iPhone, con la app Vista Previa de Apple o con Amano, sin subirlos a ninguna web.
+- [Renovar la TIE: plazos, pasos y qué llevar a la Policía](https://getamano.app/es/guias/renovar-tie/): Cuándo pedir la renovación de la residencia, qué hace el resguardo mientras esperas y qué llevar a la cita de huellas para la nueva TIE.
+
 ## App
 
 - [Amano on the App Store](https://apps.apple.com/app/id6809212902?pt=128749840&ct=web-llms&mt=8)

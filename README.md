@@ -8,14 +8,42 @@ Published by GitHub Pages from `main` at the repository root.
 ## Editing
 
 `build.py` generates the seven localized home pages, `sitemap.xml`,
-`robots.txt` and `llms.txt` from its `S` and `STORY` dictionaries. Privacy,
-Terms, Support and `404.html` are edited directly; a new hand-edited page also
-goes in `build.py`'s `EXTRAS`, so the sitemap and `llms.txt` list it.
+`robots.txt` and `llms.txt` from its `S` and `STORY` dictionaries, and the
+guides from `src/guides/<lang>/<slug>.md`. Privacy, Terms, Support and
+`404.html` are edited directly; a new hand-edited page also goes in
+`build.py`'s `EXTRAS`, so the sitemap and `llms.txt` list it.
 
 Each sitemap `lastmod` comes from git: today for a page with uncommitted
 changes, otherwise the day of the last commit that touched it. Build and commit
 on the same day. GitHub Pages publishes the whole repository, so anything
 committed here is public.
+## Guides
+
+Each guide is one Markdown file in `src/guides/<lang>/`, published at
+`/<lang>/guias/<slug>/` (Spanish) with a hub at `/<lang>/guias/`, linked from
+that language's home page. The header at the top of the file sets the title,
+the description, the search it answers, the dates, the "checked" line shown
+under the title and the related guides; the comment above `GUIDE_TEXT` in
+`build.py` lists the Markdown it understands. A guide's sitemap `lastmod` is
+its `updated` date, so change that date when the content changes.
+
+Rules for every guide:
+
+- The first paragraph answers the search, in 50 words or fewer.
+- Every claim about Amano is true of the version on the App Store, with the
+  app's own button names in that language. Apple's features use Apple's
+  names, in bold.
+- Official procedures link the official page and say when it was checked.
+  A guide never presents itself as official.
+- No Amano price numbers, and no price words in titles. Official fees only
+  with their source and the date they were checked. Store links carry
+  `ct=guide-<lang>`.
+- Pictures only from real screens of the current version.
+
+`scripts/check-site.py` runs at the end of every build and stops on a broken
+link, a page missing from the sitemap, a guide without its "checked" line or
+a related guide, and the other checks listed at its top.
+
 **Do not edit the generated HTML by hand** — the next build overwrites it.
 Change the copy in `build.py`, then:
 
@@ -29,7 +57,9 @@ and commit both the generator and the regenerated pages.
 
 Acquisition links carry Apple Search Ads campaign attribution built from
 `APP_ID` and `PROVIDER_TOKEN`, with a per-locale `ct` (`web-en`, `web-es`, …)
-so App Store Connect reports each language page separately.
+so App Store Connect reports each language page separately. Guides share one
+`ct` per language (`guide-es`): a token per guide would fall under App Store
+Connect's reporting floor. `llms.txt` uses `web-llms`.
 
 The "write a review" link is deliberately **untagged**: it is aimed at people
 who already installed, and tagging it would count them as new installs.

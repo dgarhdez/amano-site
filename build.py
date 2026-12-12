@@ -1,14 +1,20 @@
 #!/usr/bin/env python3
 """Generate the Amano landing pages: English root + six localized folders,
-plus sitemap.xml (with each page's lastmod), robots.txt and llms.txt.
+the guides from src/guides/ with a hub per language, sitemap.xml (with each
+page's lastmod), robots.txt and llms.txt; then run scripts/check-site.py.
 
 One template, one strings table. Copy follows the approved App Store
 metadata voice (docs/localization/app-store-metadata.json in the app repo).
 Run `python3 build.py` after editing, then commit the generated files.
 """
 import datetime
+import html
+import json
 import pathlib
+import re
 import subprocess
+import sys
+import unicodedata
 
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://getamano.app/"
@@ -619,7 +625,7 @@ def page(key):
     <span>
       <a href="{BASE}privacy/">{s['privacy']}</a>
       <a href="{BASE}terms/">{s['terms']}</a>
-      <a href="{BASE}support/">{s['support']}</a>
+      <a href="{BASE}support/">{s['support']}</a>{guides_link(key)}
       <a href="https://apps.apple.com/app/apple-store/id6809212902?action=write-review">{s['review']}</a>
       <a href="{store}">{s['store']}</a>
     </span>
@@ -630,6 +636,237 @@ def page(key):
 </html>
 """
 
+# Guides: one Markdown file per guide in src/guides/<lang>/<slug>.md, rendered
+# with the standard library. robots.txt keeps crawlers out of src/. A source
+# starts with a header between two --- lines: title, description, query (the
+# search it answers), published, updated, checked (shown under the title: what
+# was really checked) and related (slugs). The body takes ## and ### headings,
+# paragraphs, - and 1. lists, > notes, **bold** and [links](/path/). Blocks are
+# separated by blank lines; the first paragraph answers the search.
+GUIDE_TEXT = {
+    "es": dict(
+        folder="es/guias/", nav="Guías", title="Guías de Amano",
+        h1="Guías para tus documentos",
+        desc="Guías prácticas para tus documentos en el iPhone: copias del DNI con marca de agua, PDF a partir de fotos y la renovación de la TIE.",
+        updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
+        card="Escanea, firma y comparte tus documentos desde un sitio privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
+        trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
+        months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+                "octubre", "noviembre", "diciembre"],
+        date="{d} de {m} de {y}",
+    ),
+}
+
+GUIDE_STYLE = STYLE.split("  header.top")[0] + """
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
+  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+    font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
+  .badge { display: block; height: 40px; width: auto; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  main { max-width: 700px; margin: 0 auto; padding: 26px 0 56px; }
+  .crumbs { font-size: 14px; color: var(--muted); }
+  .crumbs a { color: var(--link); text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100; font-weight: 560;
+    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
+    margin: 14px 0 12px; }
+  .checked { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .answer { font-size: 20px; line-height: 1.55; background: var(--card); border-radius: var(--radius);
+    padding: 22px 24px; margin: 0 0 30px; text-wrap: pretty; }
+  article h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100; font-weight: 600;
+    font-size: clamp(24px, 3.6vw, 30px); line-height: 1.2; text-wrap: balance; margin: 44px 0 12px; }
+  article h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; }
+  article p, article ul, article ol { margin: 0 0 16px; text-wrap: pretty; }
+  article ul, article ol { padding-left: 24px; }
+  article li { margin: 6px 0; }
+  article a, .hub a { color: var(--link); text-underline-offset: 3px; }
+  article strong { font-weight: 600; color: var(--deep); }
+  .note { background: rgba(25, 59, 112, 0.07); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
+  .app { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; background: var(--deep);
+    color: #EEF2F8; border-radius: 22px; padding: 26px; margin: 52px 0 0; }
+  .app img.icon { width: 64px; height: 64px; border-radius: 15px; grid-row: span 2; }
+  .app h2 { font-family: var(--display); font-weight: 600; font-size: 24px; color: #F4F6F9; margin: 0; }
+  .app p { color: #ABB7C8; font-size: 16px; margin: 0; }
+  .app .store { grid-column: 1 / -1; margin-top: 14px; }
+  .app .store img { height: 48px; width: auto; display: block; }
+  .related { margin-top: 44px; }
+  .related h2, .hub h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0 14px; }
+  .related ul, .hub ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+  .related a, .hub li a { display: block; background: var(--card); border-radius: var(--radius); padding: 18px 22px;
+    font-weight: 600; color: var(--ink); text-decoration: none; }
+  .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
+  .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
+  footer a.mail { margin-left: 0; color: #ABB7C8; }
+  footer a:hover { text-decoration: underline; }
+  @media (max-width: 480px) { .app { grid-template-columns: 1fr; } .app img.icon { grid-row: auto; }
+    footer a { margin: 0 14px 0 0; } }
+"""
+
+def guides_link(key):
+    return f'\n      <a href="{BASE}{GUIDE_TEXT[key]["folder"]}">{GUIDE_TEXT[key]["nav"]}</a>' if key in GUIDE_TEXT else ""
+
+def slugify(text):
+    text = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode().lower()
+    return re.sub(r"[^a-z0-9]+", "-", text).strip("-")
+
+def inline(text):
+    text = html.escape(text, quote=False)
+    text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', text)
+
+def markdown(source):
+    blocks = []
+    for block in re.split(r"\n\s*\n", source.strip()):
+        lines = block.splitlines()
+        first = lines[0]
+        if first.startswith("#"):
+            if len(lines) > 1 or not re.match(r"#{2,3} ", first):
+                sys.exit(f"heading needs ## or ### and a blank line after it: {first}")
+            level, text = first.split(" ", 1)
+            blocks.append(f'<h{len(level)} id="{slugify(text)}">{inline(text)}</h{len(level)}>')
+        elif first.startswith("- ") or re.match(r"\d+\. ", first):
+            tag, items = ("ul" if first.startswith("- ") else "ol"), []
+            for line in lines:
+                item = re.match(r"(?:- |\d+\. )(.*)", line)
+                if item:
+                    items.append(item[1])
+                else:
+                    items[-1] += " " + line.strip()
+            blocks.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
+        elif first.startswith("> "):
+            blocks.append('<p class="note">' + inline(" ".join(line[2:] for line in lines)) + "</p>")
+        else:
+            blocks.append("<p>" + inline(" ".join(line.strip() for line in lines)) + "</p>")
+    if blocks[0].startswith("<p>"):
+        blocks[0] = '<p class="answer">' + blocks[0][3:]
+    return "\n".join(blocks)
+
+def read_guide(path):
+    _, head, body = path.read_text().split("---\n", 2)
+    meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
+    meta["slug"] = path.stem
+    meta["related"] = meta.get("related", "").split()
+    meta["body"] = markdown(body)
+    return meta
+
+def long_date(lang, iso):
+    day = datetime.date.fromisoformat(iso)
+    t = GUIDE_TEXT[lang]
+    return t["date"].format(d=day.day, m=t["months"][day.month - 1], y=day.year)
+
+def guide_head(lang, title, desc, url, kind, jsonld):
+    root = "../" * url[len(BASE):].count("/")
+    return f"""<!doctype html>
+<html lang="{LOCALES[lang][1]}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{title} · Amano</title>
+<meta name="description" content="{desc}">
+<meta name="apple-itunes-app" content="app-id={APP_ID}">
+<link rel="canonical" href="{url}">
+<meta property="og:type" content="{kind}">
+<meta property="og:site_name" content="Amano">
+<meta property="og:title" content="{title}">
+<meta property="og:description" content="{desc}">
+<meta property="og:url" content="{url}">
+<meta property="og:image" content="{BASE}assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{root}assets/mark.png">
+<link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..650,100&family=Instrument+Sans:wght@400;500;600&display=swap">
+{"".join(f'<script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>' for block in jsonld)}
+<style>{GUIDE_STYLE}</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="wordmark" href="{BASE}{LOCALES[lang][0]}">amano</a>
+    <a href="{guide_store(lang)}" aria-label="{S[lang]['getapp']}"><img class="badge" src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="120" height="40"></a>
+  </header>
+"""
+
+def guide_store(lang):
+    # Every guide in a language shares one campaign: one token per page would
+    # fall under App Store Connect's reporting floor.
+    return f"https://apps.apple.com/{LOCALES[lang][3]}app/id{APP_ID}?pt={PROVIDER_TOKEN}&amp;ct=guide-{lang}&amp;mt=8"
+
+def guide_foot(lang):
+    s = S[lang]
+    return f"""</div>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Amano &middot; {s['made']} &middot; <a class="mail" href="mailto:dani@getamano.app">dani@getamano.app</a></span>
+    <span>
+      <a href="{BASE}privacy/">{s['privacy']}</a>
+      <a href="{BASE}terms/">{s['terms']}</a>
+      <a href="{BASE}support/">{s['support']}</a>{guides_link(lang)}
+      <a href="{guide_store(lang)}">{s['store']}</a>
+    </span>
+  </div>
+</footer>
+</body>
+</html>
+"""
+
+def breadcrumbs(lang, trail):
+    """trail: [(name, url)], the page itself last."""
+    jsonld = {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        {"@type": "ListItem", "position": n, "name": name, "item": url} for n, (name, url) in enumerate(trail, 1)]}
+    links = " › ".join(f'<a href="{url}">{name}</a>' for name, url in trail[:-1])
+    return jsonld, f'<nav class="crumbs" aria-label="{GUIDE_TEXT[lang]["crumbs"]}">{links}</nav>'
+
+def guide_page(lang, g, guides):
+    t = GUIDE_TEXT[lang]
+    hub = BASE + t["folder"]
+    url = hub + g["slug"] + "/"
+    root = "../" * url[len(BASE):].count("/")
+    organization = {"@type": "Organization", "name": "Amano", "url": BASE,
+                    "logo": {"@type": "ImageObject", "url": BASE + "assets/mark.png"}}
+    article = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"],
+               "description": g["description"], "inLanguage": LOCALES[lang][1], "url": url,
+               "mainEntityOfPage": url, "image": BASE + "assets/og.png",
+               "datePublished": g["published"], "dateModified": g["updated"],
+               "author": organization, "publisher": organization}
+    crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (t["nav"], hub), (g["title"], url)])
+    related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
+    return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld]) + f"""  <main id="main">
+    {crumbs}
+    <article>
+      <h1>{g['title']}</h1>
+      <p class="checked">{g['checked']} · {t['updated']} <time datetime="{g['updated']}">{long_date(lang, g['updated'])}</time></p>
+{g['body']}
+    </article>
+    <aside class="app">
+      <img class="icon" src="{root}assets/apple-touch-icon.png" alt="" width="64" height="64">
+      <h2>Amano</h2>
+      <p>{t['card']} {t['trial']}</p>
+      <a class="store" href="{guide_store(lang)}"><img src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="144" height="48"></a>
+    </aside>
+    <nav class="related" aria-labelledby="related"><h2 id="related">{t['related']}</h2><ul>{related}</ul></nav>
+  </main>
+""" + guide_foot(lang)
+
+def hub_page(lang, guides):
+    t = GUIDE_TEXT[lang]
+    url = BASE + t["folder"]
+    crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
+    items = "".join(f'<li><a href="{url}{g["slug"]}/">{g["title"]}<span>{g["description"]}</span></a></li>'
+                    for g in guides)
+    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld]) + f"""  <main id="main" class="hub">
+    {crumbs}
+    <h1>{t['h1']}</h1>
+    <p class="lede">{t['desc']}</p>
+    <ul>{items}</ul>
+  </main>
+""" + guide_foot(lang)
+
 urls = []
 for key, (folder, _, _, _, _) in LOCALES.items():
     dest = ROOT / folder / "index.html" if folder else ROOT / "index.html"
@@ -637,6 +874,28 @@ for key, (folder, _, _, _, _) in LOCALES.items():
     dest.write_text(page(key))
     urls.append(BASE + folder)
     print("wrote", dest.relative_to(ROOT))
+
+# A guide's lastmod is its own "updated" date, the dateModified in its JSON-LD.
+modified = {}
+GUIDES = {}
+for lang, t in GUIDE_TEXT.items():
+    guides = {path.stem: read_guide(path) for path in sorted((ROOT / "src" / "guides" / lang).glob("*.md"))}
+    GUIDES[lang] = guides
+    ordered = sorted(guides.values(), key=lambda g: (g["published"], g["title"]))
+    for g in ordered:
+        missing = [slug for slug in g["related"] if slug not in guides]
+        if missing or not g["related"]:
+            sys.exit(f"{g['slug']}: related guides missing: {missing or 'none listed'}")
+        dest = ROOT / t["folder"] / g["slug"] / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(guide_page(lang, g, guides))
+        urls.append(BASE + t["folder"] + g["slug"] + "/")
+        modified[urls[-1]] = g["updated"]
+        print("wrote", dest.relative_to(ROOT))
+    (ROOT / t["folder"] / "index.html").write_text(hub_page(lang, ordered))
+    urls.append(BASE + t["folder"])
+    modified[urls[-1]] = max(g["updated"] for g in ordered)
+    print("wrote", (ROOT / t["folder"] / "index.html").relative_to(ROOT))
 
 # Hand-edited pages: (path, llms.txt title, what it answers).
 EXTRAS = [
@@ -651,7 +910,10 @@ for extra, _, _ in EXTRAS:
 
 def lastmod(url):
     """The day a page last changed: today while it has uncommitted changes,
-    otherwise the day of the last commit that touched it."""
+    otherwise the day of the last commit that touched it. Guides use their own
+    "updated" date."""
+    if url in modified:
+        return modified[url]
     rel = url[len(BASE):] + "index.html"
     git = lambda *args: subprocess.run(["git", *args, "--", rel], cwd=ROOT, capture_output=True,
                                        text=True, check=True).stdout.strip()
@@ -663,7 +925,7 @@ sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sit
 sitemap += "".join(f"  <url><loc>{u}</loc><lastmod>{lastmod(u)}</lastmod></url>\n" for u in urls)
 sitemap += "</urlset>\n"
 (ROOT / "sitemap.xml").write_text(sitemap)
-(ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {BASE}sitemap.xml\n")
+(ROOT / "robots.txt").write_text(f"User-agent: *\nAllow: /\nDisallow: /src/\nSitemap: {BASE}sitemap.xml\n")
 
 # For assistants (llmstxt.org). The description stays factual until the
 # store positioning is approved; the App Store link is counted as web-llms.
@@ -684,6 +946,10 @@ llms = [
     *(f"- [Amano ({LANG_NAMES[key]})]({BASE}{folder}): what the app does, the trial and the one-time purchase, and "
       f"common questions" for key, (folder, _, _, _, _) in LOCALES.items()),
     *(f"- [{title}]({BASE}{path}): {what}" for path, title, what in EXTRAS),
+    *(line for lang, guides in GUIDES.items() for line in [
+        "", f"## Guides ({LANG_NAMES[lang]})", "",
+        *(f"- [{g['title']}]({BASE}{GUIDE_TEXT[lang]['folder']}{g['slug']}/): {g['description']}"
+          for g in sorted(guides.values(), key=lambda g: (g["published"], g["title"])))]),
     "",
     "## App",
     "",
@@ -691,3 +957,4 @@ llms = [
 ]
 (ROOT / "llms.txt").write_text("\n".join(llms) + "\n")
 print("wrote sitemap.xml, robots.txt, llms.txt")
+sys.exit(subprocess.run([sys.executable, str(ROOT / "scripts" / "check-site.py")]).returncode)
