@@ -50,7 +50,19 @@ Cada comunidad decide. La norma estatal prevé una fecha de caducidad solo «par
 - **Andalucía:** «tiene carácter permanente y no tiene fecha de caducidad». Desde el 26 de marzo de 2026 hay tarjeta virtual en la App Salud Andalucía, si antes has tenido al menos una vez la tarjeta física.
 - **Comunitat Valenciana:** la tarjeta SIP sí lleva fecha de caducidad, y «a partir de esta fecha la tarjeta sanitaria no es válida». La virtual está en la app GVA+Salut.
 
-En el resto de comunidades, mira tu tarjeta: si lleva fecha de caducidad, es la que cuenta.
+En el resto de comunidades:
+
+- **No caduca:** Asturias («Las tarjetas sanitarias emitidas en el Principado de Asturias no tienen caducidad»), Galicia (desde febrero de 2011), Navarra («no caduca; por lo tanto, no es necesario renovarla»), Extremadura (aunque lleve una fecha impresa) y La Rioja (aunque figure una fecha en la tarjeta).
+- **País Vasco:** la tarjeta lleva fecha, pero «sigue siendo válida aunque esté caducada».
+- **Castilla y León:** «con carácter general su tarjeta sanitaria no requiere renovación».
+- **Illes Balears:** dura 4 años. La renovación es gratis desde 2016, y se puede pedir por internet con certificado digital, DNI electrónico o Cl@ve.
+- **Castilla-La Mancha:** según una orden de 2011, dura 4 años y el servicio de salud la renueva de oficio. Si ya ha caducado, se renueva en tu centro de salud.
+- **Cantabria:** se renueva sola y te llega por correo, si estás afiliado a la Seguridad Social, eres pensionista o beneficiario y no ha habido cambios importantes en tus datos.
+- **Aragón, Canarias, Región de Murcia, Ceuta y Melilla:** sus páginas no lo aclaran. Mira tu tarjeta: si lleva fecha de caducidad, es la que cuenta.
+
+La tarjeta virtual vale lo mismo que la física en Navarra, Galicia y Extremadura. En Illes Balears y el País Vasco no sustituye a la de plástico, y la de Cantabria solo sirve dentro de la comunidad.
+
+**Ojo con los SMS.** Canarias y Cantabria han avisado de campañas de SMS fraudulentos: sus servicios de salud no piden renovar la tarjeta sanitaria por SMS.
 
 **La tarjeta sanitaria europea**, la que sirve para viajar por Europa, sí caduca: según la Seguridad Social, vale «con carácter general, de hasta dos años desde la fecha de su emisión», y para algunos colectivos, como los jubilados, hasta 5 años. Se puede renovar gratis desde 60 días antes de que caduque.
 
@@ -87,4 +99,5 @@ Consultadas el 12 de diciembre de 2026.
 - CatSalut: [la targeta sanitària individual](https://catsalut.gencat.cat/ca/coneix-catsalut/acces-sistema-salut/la-tsi/targeta-sanitaria-individual/) y [la TSI digital](https://catsalut.gencat.cat/ca/coneix-catsalut/acces-sistema-salut/la-tsi/tsi-digital/).
 - Servicio Andaluz de Salud: [tarjeta sanitaria de Andalucía](https://www.sspa.juntadeandalucia.es/servicioandaluzdesalud/ciudadania/tarjeta-sanitaria-de-andalucia). Junta de Andalucía: [tarjeta sanitaria y tarjeta virtual](https://www.juntadeandalucia.es/temas/salud/servicios/tarjeta.html).
 - Generalitat Valenciana: [tarjeta sanitaria individual](https://www.san.gva.es/es/web/tarjeta-sanitaria/tarjeta-sanitaria-individual) y [Tarjeta SIP Virtual](https://www.san.gva.es/es/web/tarjeta-sanitaria/app-sip-virtual-tsv).
+- Las demás comunidades: [Asturias](https://www.astursalud.es/noticias/-/noticias/obtencion-de-la-tarjeta-sanitaria-individu-3), [Galicia](https://www.sergas.es/Tarxeta-sanitaria/Informaci%C3%B3n-Xeral?idioma=es), [Navarra](https://www.navarra.es/es/tramites/on/-/line/Solicitud-de-la-tarjeta-individual-sanitaria-TIS) y [su tarjeta digital](https://www.navarra.es/es/-/nota-prensa/la-tarjeta-individual-sanitaria-disponible-tambien-en-formato-digital), [Extremadura](https://saludextremadura.ses.es/web/preguntas-frecuentes.html) y [su tarjeta virtual](https://www.juntaex.es/w/puesta-en-funcionamiento-de-la-nueva-tarjeta-sanitaria-virtual), [La Rioja](https://www.riojasalud.es/ciudadanos/tramites-y-procedimientos/preguntas-frecuentes), [País Vasco](https://www.euskadi.eus/informacion/tarjeta-individual-sanitaria/web01-a2inform/es/) y [su TIS Digital](https://www.euskadi.eus/tis-digital/web01-a2inform/es/), [Castilla y León](https://www.saludcastillayleon.es/es/serviciosonline/tarjeta-sanitaria/informacion-procedimiento), [Illes Balears](https://www.ibsalut.es/es/info-ciudadania/tarjeta-sanitaria-individual/sustitucion-y-renovacion-de-la-tarjeta-sanitaria) y [su tarjeta virtual](https://www.ibsalut.es/es/info-ciudadania/tarjeta-sanitaria-individual/tsv-es), [Castilla-La Mancha](https://docm.jccm.es/docm/descargarArchivo.do?ruta=2011/04/04/pdf/2011_5112.pdf&tipo=rutaDocm) (Orden de 23 de marzo de 2011, artículo 9) y [su tarjeta caducada](https://sanidad.castillalamancha.es/content/mi-tarjeta-sanitaria-ha-caducado-y-no-me-permite-activar-el-usuario-0), [Cantabria](https://www.scsalud.es/tarjeta-sanitaria-faq), y los avisos de [Canarias](https://www3.gobiernodecanarias.org/noticias/el-scs-alerta-sobre-una-campana-de-sms-fraudulentos-sobre-renovacion-de-la-tarjeta-sanitaria/) y [Cantabria](https://www.cantabria.es/web/comunicados/detalle/-/journal_content/56_INSTANCE_DETALLE/16413/124442769) sobre los SMS.
 - Seguridad Social: [cómo obtener la tarjeta sanitaria europea](https://revista.seg-social.es/-/como-obtener-la-tarjeta-sanitaria-europea), 2 de febrero de 2026.
