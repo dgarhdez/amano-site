@@ -5,6 +5,7 @@ query: vigencia ine 2026
 published: 2026-12-13
 updated: 2026-12-13
 checked: Ley y páginas del INE consultadas el 13 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
+related: escanear-documentos-iphone
 ---
 
 Tu credencial para votar vale 10 años, contados desde el año en que se emitió, y el año en que vence viene en la esquina inferior derecha. Si tu credencial dice 2026, deja de valer como identificación y para votar el 1 de enero de 2027: el INE pide renovarla a más tardar el 31 de diciembre. El trámite es gratuito y se hace con cita en un módulo del INE.
