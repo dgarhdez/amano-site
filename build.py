@@ -1072,6 +1072,10 @@ TOOL_STYLE = """
   .tool .result { margin: 6px 0 0; }
   .tool .check { display: block; margin: 12px 0 0; }
   .tool .name input.wide { max-width: 100%; }
+  .tool .name select { display: block; font: inherit; font-weight: 400; margin-top: 6px; padding: 8px 10px;
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 10px; background: #fff; color: var(--ink);
+    width: 100%; max-width: 320px; }
+  .tool .plan { margin: 10px 0 0; padding-left: 20px; font-size: 15px; }
   .tool .preview { display: block; max-width: 100%; height: auto; margin: 16px 0 0; border-radius: 10px; }
   .tool [hidden] { display: none !important; }
   article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
