@@ -1,7 +1,7 @@
 # Amano
 
-> Amano is an iPhone and iPad app for scanning, signing and sharing personal documents from one private place.
-> Every copy says what it's for, and the original never changes.
+> Amano is an iPhone and iPad app to scan, fill and sign PDFs, and to share copies that say what they're for.
+> The original never changes. No account, and no Amano servers.
 
 - Documents are encrypted on the device and never leave it unless the person shares them. iCloud sync is off
   by default from version 1.8 (earlier installs keep their setting); with it on, documents go only to the
