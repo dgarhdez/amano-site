@@ -1,6 +1,6 @@
 ---
-title: Watermark a copy of your ID with who it's for, in your browser
-description: Write a note like “For the lease application only” across a photo of your ID, in your browser. Nothing is uploaded. Save it as a PDF or an image.
+title: Add a watermark to a photo of your ID, without uploading it
+description: Write who the copy is for, like “For the lease application only”, across a photo of your ID, in your browser. Nothing is uploaded. Save a PDF or an image.
 query: watermark id
 published: 2026-12-13
 updated: 2026-12-13
