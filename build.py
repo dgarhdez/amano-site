@@ -38,7 +38,7 @@ LOCALES = {
 S = {
 "en": dict(
     title="Amano: PDF Scanner &amp; Signer for iPhone, No Subscription",
-    desc="Scan, sign and share documents on iPhone. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.",
+    desc="Scan, fill and sign PDFs on your iPhone, and share copies that say what they’re for. No account, no Amano servers. Pay once, no subscription.",
     getapp="Get the app",
     h1="Scan, sign and share. <em>Privately.</em>",
     lede="Scan, fill and sign PDFs on your iPhone, and share copies that say what they’re for. No account. No Amano servers. Works offline.",
@@ -118,7 +118,7 @@ S = {
     # Mexican Spanish. Title, description and lede from amano-aso's es-MX
     # listing for 1.7.1; the heading is the store creative's.
     title="Amano: Escáner PDF y firma para iPhone, sin suscripción",
-    desc="Escanea, firma y comparte tus documentos en el iPhone. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: un pago de $149 MXN.",
+    desc="Escanea, llena y firma PDF en tu iPhone, y comparte copias que dicen para qué son. Sin cuenta ni servidores de Amano. Un pago de $149 MXN, sin suscripción.",
     getapp="Descargar la app",
     h1="Escanea, firma y comparte. <em>En privado.</em>",
     lede="Escanea, llena y firma PDF en tu iPhone, y comparte copias que dicen para qué son. Sin cuenta. Sin servidores de Amano.",
