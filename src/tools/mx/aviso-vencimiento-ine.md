@@ -31,4 +31,4 @@ Esta página solo carga archivos de getamano.app. Su política de seguridad (Con
 
 ## En Amano
 
-Amano guarda el aviso junto al documento. Al guardar un escaneo, toca **Añadir caducidad (opcional)**, activa **Recordarme** y elige **6 meses antes**, **3 meses antes**, **1 mes antes** o **El día de caducidad**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha.
+Amano guarda el aviso junto al documento. Al guardar un escaneo, toca **Añadir caducidad (opcional)** y elige la fecha. **Recordarme** se activa solo, con **6 meses antes**, **3 meses antes** y **1 mes antes** marcados; toca una opción para quitarla o añadirla, como **El día de caducidad**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha.
