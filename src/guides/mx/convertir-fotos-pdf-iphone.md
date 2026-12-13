@@ -12,7 +12,7 @@ Puedes convertir fotos en un solo PDF en el propio iPhone, sin subirlas a ningun
 
 ## Con Amano: de Fotos o Archivos a un solo PDF
 
-Amano une las páginas en el propio celular; no se sube nada para convertirlo. El PDF queda cifrado en tu iPhone, con una copia cifrada en tu propio iCloud a menos que desactives la sincronización.
+Amano une las páginas en el propio celular; no se sube nada para convertirlo. El PDF queda cifrado en tu iPhone y nunca sale de ahí a menos que lo compartas. Con la sincronización de iCloud activada, solo va a tu propio iCloud, cifrado para que Apple no pueda leerlo.
 
 1. Toca **Añadir documento** y elige **Fotos** o **Archivos**.
 2. Selecciona todas las fotos o PDF que quieres juntar.
@@ -74,7 +74,7 @@ Funcionan, pero reciben tus archivos para convertirlos. Para tu INE, un recibo d
 
 ## Cuánto cuesta
 
-Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: lo compras la primera vez que lo abres, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
+Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: lo compras en la app después de un recorrido corto, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 

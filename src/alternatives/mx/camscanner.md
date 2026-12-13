@@ -34,9 +34,9 @@ Cada desarrollador declara a Apple la etiqueta de su app, y el App Store la mues
 
 ## En qué es distinto Amano
 
-- **Un solo pago.** Compras Amano la primera vez que lo abres: pagas $149 MXN una vez y tienes todas las funciones para siempre, sin suscripción.
+- **Un solo pago.** Compras Amano en la app después de un recorrido corto: pagas $149 MXN una vez y tienes todas las funciones para siempre, sin suscripción.
 - **Sin cuenta.** No te registras ni das tu correo.
-- **Tus documentos son tuyos.** Se guardan cifrados en tu iPhone, con una copia cifrada en tu propio iCloud a menos que desactives la sincronización. No hay servidores de Amano que los guarden.
+- **Tus documentos son tuyos.** Se guardan cifrados en tu iPhone y nunca salen de ahí a menos que los compartas. Con la sincronización de iCloud activada, solo van a tu propio iCloud, cifrados para que Apple no pueda leerlos. No hay servidores de Amano que los guarden.
 - **Hecho para los documentos que conservas:** carpetas privadas, un aviso antes de que venza tu INE o tu pasaporte, y copias marcadas con para quién son, sin tocar el original.
 - **Lo que no hace:** exportar a Word o TXT, ni mandar faxes.
 
@@ -46,7 +46,7 @@ Desde CamScanner, comparte o exporta tus escaneos como PDF a la app Archivos. Lu
 
 ## Cuánto cuesta
 
-Amano no tiene cuenta ni suscripción: lo compras la primera vez que lo abres, y un solo pago de $149 MXN desbloquea todas las funciones para siempre.
+Amano no tiene cuenta ni suscripción: lo compras en la app después de un recorrido corto, y un solo pago de $149 MXN desbloquea todas las funciones para siempre.
 
 ## Fuentes
 

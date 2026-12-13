@@ -34,9 +34,9 @@ Each developer declares its app's label to Apple, and the App Store shows it on 
 
 ## Where Amano is different
 
-- **One payment.** You buy Amano the first time you open it, and one purchase unlocks every feature permanently, with no subscription.
+- **One payment.** You buy Amano in the app after a short tour, and one purchase unlocks every feature permanently, with no subscription.
 - **No account.** No email, no password, nothing to sign up for.
-- **Your documents stay yours.** They're encrypted on your iPhone, with an encrypted copy in your own iCloud unless you turn sync off. There are no Amano servers holding them.
+- **Your documents stay yours.** They're encrypted on your iPhone and never leave it unless you share them. With iCloud sync on, they go only to your own iCloud, encrypted so Apple can't read them. There are no Amano servers holding them.
 - **Made for documents you keep:** private folders, a reminder before an ID or a permit expires, and copies marked with who they're for while your original stays unchanged.
 - **What it doesn't do:** export Word or TXT files, or send faxes.
 
@@ -46,7 +46,7 @@ Share or export your scans from CamScanner as PDFs to the Files app. Then, in Am
 
 ## What it costs
 
-Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Amano has no account and no subscription: you buy it in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

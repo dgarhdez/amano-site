@@ -3,9 +3,10 @@
 > Amano is an iPhone and iPad app for scanning, signing and sharing personal documents from one private place.
 > Every copy says what it's for, and the original never changes.
 
-- Documents are encrypted on the device. Sync keeps an encrypted copy in the person's own iCloud; it is on by
-  default and can be turned off. There is no Amano account, and no Amano server receives documents.
-- Amano is a one-time purchase, made the first time the app is opened; there is no trial and no subscription.
+- Documents are encrypted on the device and never leave it unless the person shares them. iCloud sync is off
+  by default from version 1.8 (earlier installs keep their setting); with it on, documents go only to the
+  person's own iCloud, encrypted so Apple can't read them. There is no Amano account and no Amano server.
+- Amano is a one-time purchase, made in the app after a short tour; there is no trial and no subscription.
   People who installed it before version 1.8 keep the access they had.
 - Developer: Daniel Garcia, Madrid. Contact: dani@getamano.app
 

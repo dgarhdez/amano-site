@@ -12,7 +12,7 @@ You can turn photos into one PDF on your iPhone without uploading them to a webs
 
 ## With Amano: from Photos or Files to one PDF
 
-Amano puts the pages together on the phone itself; nothing is uploaded to be converted. The PDF is kept encrypted on your iPhone, with an encrypted copy in your own iCloud unless you turn sync off.
+Amano puts the pages together on the phone itself; nothing is uploaded to be converted. The PDF is kept encrypted on your iPhone and never leaves it unless you share it. With iCloud sync on, it goes only to your own iCloud, encrypted so Apple can't read it.
 
 1. Tap **Add document** and choose **Photos** or **Files**.
 2. Select all the photos or PDFs you want to combine.
@@ -74,7 +74,7 @@ They work, but they receive your files to convert them. For an ID, a pay stub or
 
 ## What it costs
 
-Preview comes free with iPhone. Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Preview comes free with iPhone. Amano has no account and no subscription: you buy it in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

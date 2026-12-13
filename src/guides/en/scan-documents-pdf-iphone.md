@@ -40,7 +40,7 @@ Amano uses Apple's own document camera, so the scan looks the same. What changes
 
 Then:
 
-- **It's encrypted on your iPhone,** with no account, and an encrypted copy goes to your own iCloud unless you turn sync off. Scanning and text recognition work offline.
+- **It's encrypted on your iPhone,** with no account, and never leaves it unless you share it. With iCloud sync on, it goes only to your own iCloud, encrypted so Apple can't read it. Scanning and text recognition work offline.
 - **You find it by what it says.** Amano recognizes the text on your iPhone, so you can search for a word in the document.
 - **You get a reminder before it expires.** When you save, tap **Add expiry date (optional)**, then turn on **Remind me**.
 - **You send a copy, not the original.** Open the document and tap **Share**. Leave pages out in **Files and pages to include**, tap **Add watermark** to write who the copy is for and why, then tap **Share copy**. The copy is a new PDF, and the document you saved doesn't change.
@@ -55,7 +55,7 @@ When someone asks for a copy of your ID, you can mark the copy with who it's for
 
 ## What it costs
 
-Preview and Notes come free with iPhone. Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Preview and Notes come free with iPhone. Amano has no account and no subscription: you buy it in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 
