@@ -1,6 +1,6 @@
 ---
-title: Cómo convertir fotos a PDF en el iPhone
-description: Convierte una foto o varias en un solo PDF en el iPhone con Amano o con Vista Previa de Apple, y súmale un PDF que ya tienes. Sin subir nada a una página web.
+title: Convertir fotos a PDF en el iPhone, sin subirlas a la web
+description: Junta una foto o varias en un solo PDF en el iPhone, con Vista Previa de Apple o con Amano, y súmale un PDF que ya tienes. No subes nada a una página web.
 query: convertir foto a pdf iphone
 published: 2026-12-13
 updated: 2026-12-13

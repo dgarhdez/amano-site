@@ -1,6 +1,6 @@
 ---
-title: How to scan documents to PDF on iPhone
-description: Scan paper to a PDF with the Preview or Notes app that comes with iPhone, or with Amano. Steps for iOS 26 and iOS 27, and how to scan both sides of an ID.
+title: How to scan documents to PDF on iPhone, no app needed
+description: Your iPhone already has a document scanner: Preview and Notes turn paper into a PDF. Steps for iOS 26 and 27, and how to scan both sides of an ID.
 query: scan documents to pdf on iphone
 published: 2026-12-13
 updated: 2026-12-13

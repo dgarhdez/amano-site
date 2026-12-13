@@ -1,6 +1,6 @@
 ---
-title: ¿Cuándo vence tu INE? La vigencia de la credencial para votar
-description: La credencial del INE vale 10 años desde el año en que se emitió. Si la tuya dice 2026, deja de valer el 1 de enero de 2027. Cómo renovarla gratis y cómo poner un aviso.
+title: ¿Tu INE dice 2026? Deja de valer el 1 de enero de 2027
+description: Las credenciales con vigencia 2026 se renuevan a más tardar el 31 de diciembre. Cómo sacar cita, qué llevar (el trámite es gratuito) y cómo poner un aviso.
 query: vigencia ine 2026
 published: 2026-12-13
 updated: 2026-12-13
