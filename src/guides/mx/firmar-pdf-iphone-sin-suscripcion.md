@@ -32,11 +32,11 @@ Vista Previa firma el archivo que abres. Amano firma una copia: el documento que
 
 ### Haz tu firma una vez
 
-Puedes hacerla antes de necesitarla: en el inicio de Amano, toca el botón **Ajustes** y, en **Firma**, toca **Añadir tu firma**. O hazla la primera vez que firmes una copia, al tocar **Añadir firma**. En los dos casos, toca **Dibujar firma**, firma sobre la línea y toca **Listo**, o toca **Escribir** y pon tu nombre. Después toca **Guardar**.
+Puedes hacerla antes de necesitarla: en el inicio de Amano, toca el botón **Configuración** y, en **Firma y datos**, toca **Añadir tu firma**. O hazla la primera vez que firmes una copia, al tocar **Añadir firma**. En los dos casos, toca **Dibujar firma**, firma sobre la línea y toca **Listo**, o toca **Escribir** y pon tu nombre. Después toca **Guardar**.
 
 Tu firma se queda en este iPhone: no se sincroniza con iCloud ni entra en el respaldo del iPhone, así que en otro iPhone tendrás que hacerla de nuevo. Solo se agrega a las copias que decides compartir.
 
-Para cambiarla, toca **Reemplazar firma** en Ajustes, o **Editar firma** mientras la colocas en una copia. Las copias que ya compartiste no cambian. Para borrarla, toca **Eliminar firma** en Ajustes.
+Para cambiarla, toca **Reemplazar firma** en Configuración, o **Editar firma** mientras la colocas en una copia. Las copias que ya compartiste no cambian. Para borrarla, toca **Eliminar firma** en Configuración.
 
 ### Guarda el PDF en Amano
 
@@ -54,9 +54,12 @@ Para cambiarla, toca **Reemplazar firma** en Ajustes, o **Editar firma** mientra
 
 La copia es un PDF nuevo. Cada página se convierte en una imagen con tu firma encima, así que la copia no lleva la capa de texto, los metadatos ni las anotaciones del original. Eso también significa que quien la recibe no puede seleccionar ni copiar su texto.
 
+### Si es un formulario
+
+Abre el documento y toca **Llenar y firmar**. Amano te lleva por los campos uno por uno, pone tu firma guardada en la línea de firma y guarda una copia llenada junto al original, que no cambia. Al terminar, toca **Compartir copia llenada**: la copia sale no editable, con tus respuestas como parte de la página, salvo que actives **Mantener los campos editables**.
+
 ## Qué no hace Amano
 
-- **Llenar campos de un formulario.** Amano pone una firma en una copia; no escribe en los campos de un PDF. Para un formulario, usa el botón **Rellenar formulario** de Vista Previa.
 - **Pedir firmas a otras personas.** No hay envío para firma, orden de firmantes ni registro de quién firmó y cuándo. Si alguien te manda un documento por una plataforma de firma, fírmalo ahí.
 - **Firmar con un certificado,** como la e.firma. Amano agrega una imagen de tu firma, no un certificado digital.
 

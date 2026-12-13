@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to fill and sign a PDF on iPhone · Amano</title>
+<meta name="description" content="Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.">
+<meta name="apple-itunes-app" content="app-id=6809212902">
+<link rel="canonical" href="https://getamano.app/guides/fill-and-sign-pdf-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Amano">
+<meta property="og:title" content="How to fill and sign a PDF on iPhone">
+<meta property="og:description" content="Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.">
+<meta property="og:url" content="https://getamano.app/guides/fill-and-sign-pdf-iphone/">
+<meta property="og:image" content="https://getamano.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to fill and sign a PDF on iPhone", "description": "Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.", "inLanguage": "en", "url": "https://getamano.app/guides/fill-and-sign-pdf-iphone/", "mainEntityOfPage": "https://getamano.app/guides/fill-and-sign-pdf-iphone/", "image": "https://getamano.app/assets/og.png", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Amano", "url": "https://getamano.app/", "logo": {"@type": "ImageObject", "url": "https://getamano.app/assets/mark.png"}}, "publisher": {"@type": "Organization", "name": "Amano", "url": "https://getamano.app/", "logo": {"@type": "ImageObject", "url": "https://getamano.app/assets/mark.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Amano", "item": "https://getamano.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://getamano.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to fill and sign a PDF on iPhone", "item": "https://getamano.app/guides/fill-and-sign-pdf-iphone/"}]}</script>
+<style>
+  :root {
+    --paper: #F4F6F9; --card: #FFFFFF; --navy: #193B70; --deep: #101722;
+    --ink: #1D2939; --muted: #637084; --link: #275CA5; --radius: 16px;
+    --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --body: "Instrument Sans", -apple-system, "Helvetica Neue", sans-serif;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--body);
+    font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
+  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+    font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
+  .badge { display: block; height: 40px; width: auto; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  main { max-width: 700px; margin: 0 auto; padding: 26px 0 56px; }
+  .crumbs { font-size: 14px; color: var(--muted); }
+  .crumbs a { color: var(--link); text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100; font-weight: 560;
+    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
+    margin: 14px 0 12px; }
+  .checked { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .answer { font-size: 20px; line-height: 1.55; background: var(--card); border-radius: var(--radius);
+    padding: 22px 24px; margin: 0 0 30px; text-wrap: pretty; }
+  article h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100; font-weight: 600;
+    font-size: clamp(24px, 3.6vw, 30px); line-height: 1.2; text-wrap: balance; margin: 44px 0 12px; }
+  article h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; }
+  article p, article ul, article ol { margin: 0 0 16px; text-wrap: pretty; }
+  article ul, article ol { padding-left: 24px; }
+  article li { margin: 6px 0; }
+  article a, .hub a { color: var(--link); text-underline-offset: 3px; }
+  article strong { font-weight: 600; color: var(--deep); }
+  .note { background: rgba(25, 59, 112, 0.07); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
+  .app { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; background: var(--deep);
+    color: #EEF2F8; border-radius: 22px; padding: 26px; margin: 52px 0 0; }
+  .app img.icon { width: 64px; height: 64px; border-radius: 15px; grid-row: span 2; }
+  .app h2 { font-family: var(--display); font-weight: 600; font-size: 24px; color: #F4F6F9; margin: 0; }
+  .app p { color: #ABB7C8; font-size: 16px; margin: 0; }
+  .app .store { grid-column: 1 / -1; margin-top: 14px; }
+  .app .store img { height: 48px; width: auto; display: block; }
+  .related { margin-top: 44px; }
+  .related h2, .hub h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0 14px; }
+  .related ul, .hub ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+  .related a, .hub li a { display: block; background: var(--card); border-radius: var(--radius); padding: 18px 22px;
+    font-weight: 600; color: var(--ink); text-decoration: none; }
+  .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
+  .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  .table { overflow-x: auto; margin: 0 0 18px; }
+  article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
+    border-radius: var(--radius); }
+  article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid rgba(16, 23, 34, 0.08); }
+  article th { font-weight: 600; }
+  article tr:last-child td { border-bottom: 0; }
+  footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
+  footer a.mail { margin-left: 0; color: #ABB7C8; }
+  footer a:hover { text-decoration: underline; }
+  footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
+  footer .also a { margin: 0; }
+  @media (max-width: 480px) { .app { grid-template-columns: 1fr; } .app img.icon { grid-row: auto; }
+    footer a { margin: 0 14px 0 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="wordmark" href="https://getamano.app/">amano</a>
+    <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8" aria-label="Get the app"><img class="badge" src="../../assets/badges/en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://getamano.app/">Amano</a> › <a href="https://getamano.app/guides/">Guides</a></nav>
+    <article>
+      <h1>How to fill and sign a PDF on iPhone</h1>
+      <p class="checked">Amano steps checked on version 1.8 · Apple's steps checked on its iPhone User Guide for iOS 26 and iOS 27 · Updated <time datetime="2026-12-13">13 December 2026</time></p>
+<p class="answer">You can fill and sign a PDF on iPhone without a subscription. Apple's Preview app types into a form's fields and adds your signature for free. Amano fills a copy instead: it takes you through the fields one by one, puts your saved signature on the line, and saves the filled copy next to the original, which never changes.</p>
+<h2 id="the-free-way-apple-s-preview-app">The free way: Apple's Preview app</h2>
+<p>Since iOS 26, iPhone has a <strong>Preview</strong> app for PDFs and images:</p>
+<ol><li>Open the PDF in <strong>Preview</strong>.</li><li>Tap the <strong>Form Filling</strong> button, tap a field and type. In a signature field, you can sign with your finger.</li><li>To put a signature anywhere else on the page, tap the <strong>Add</strong> button, then <strong>Add Signature</strong>. Sign with your finger and tap <strong>Done</strong>.</li><li>Tap the <strong>Back</strong> button to save the file, then send it with the <strong>Share</strong> button.</li></ol>
+<p>Preview saves into the PDF you opened. To keep a blank copy, first tap the <strong>Actions Menu</strong> button next to the file name and choose <strong>Duplicate</strong>.</p>
+<h2 id="fill-and-sign-a-copy-amano">Fill and sign a copy: Amano</h2>
+<p>Amano fills a copy: the form you saved never changes, and the copy you send is flat by default, so your answers can't be changed in another app.</p>
+<h3 id="get-the-form-into-amano">Get the form into Amano</h3>
+<ul><li><strong>From Mail or another app:</strong> open the PDF, tap the share button and choose <strong>Save to Amano</strong>, or tap <strong>Amano</strong> in the row of apps.</li><li><strong>From inside Amano:</strong> tap <strong>Add document</strong> and choose <strong>Files</strong>, <strong>Photos</strong> or <strong>Scan document</strong>. A paper form you scan becomes a PDF you can fill.</li></ul>
+<p>When Amano sees that what you saved is a form, it says <strong>This is a form</strong>. Tap <strong>Fill it in</strong> to start.</p>
+<h3 id="fill-it-in">Fill it in</h3>
+<ol><li>Open the document and tap <strong>Fill and sign</strong>. Under the button, Amano says how many fields it found. On the home screen, you can also touch and hold a document and choose <strong>Fill and sign</strong>.</li><li>Tap <strong>Start</strong>; the button also says how many fields there are. Amano goes to the first field. Type your answer, then use the arrows above the keyboard to go to the next field. The bar shows where you are, such as "2 of 9", and how many are left. You can skip any field.</li><li>Tap a check box to tick it. In a date field, tap <strong>Today</strong>, or pick another day.</li><li>On a flat PDF, a scan or a photo, Amano looks for the lines and boxes to write on. Where it didn't find one, choose a tool at the bottom of the screen (text, date, tick, cross, initials or signature) and tap where you want to write.</li></ol>
+<p>If you leave before you finish, Amano keeps your draft. The next time you open the form, it says <strong>Continuing your draft</strong>; tap <strong>Start over</strong> to begin again.</p>
+<h3 id="fill-your-details-in-one-tap">Fill your details in one tap</h3>
+<p><strong>My details</strong> holds your name, date of birth, address, phone, email and work details, and fills them into forms. To set it up, open Settings and tap <strong>My details</strong>, under <strong>Signature and details</strong>. You can type your details, or tap <strong>Read my passport</strong> or <strong>Read my US driver’s license</strong>: Amano reads them on this iPhone, you check each one before it's kept, and the picture isn't kept.</p>
+<p>In a form with its own fields, a button such as <strong>Fill 4 from My details</strong> fills every field it matches. Numbers such as your passport or license number are never filled without your tap.</p>
+<p>My details stays on this iPhone, even with iCloud sync on.</p>
+<h3 id="sign-it">Sign it</h3>
+<ol><li>Tap the signature line, or tap <strong>Sign here</strong>. If you haven't made your signature yet, draw it or type it, then tap <strong>Save</strong>.</li><li>Drag the signature to move it, or drag its corner to resize it.</li><li>Where the form asks for initials, tap <strong>Initial here</strong>. When several pages ask for them, <strong>Initial every page</strong> puts them on each one.</li><li>When there's a date next to the signature, tap <strong>Add today’s date</strong>.</li></ol>
+<p>Your signature and initials stay on this iPhone. They aren't synced to iCloud or included in your iPhone's backup.</p>
+<h3 id="finish-and-send-it">Finish and send it</h3>
+<ol><li>Tap <strong>Done</strong>. If some fields are empty, Amano names them: tap one to go to it, tap <strong>Fill them</strong>, or tap <strong>Save anyway</strong>.</li><li>Amano shows the original and the filled copy side by side: <strong>Filled copy saved.</strong> <strong>Original unchanged.</strong> You can change the copy's name here.</li><li>Tap <strong>Share filled copy</strong>. As with any copy, you can add a watermark, add the share date or leave pages out.</li><li>Tap <strong>Share copy</strong> and choose Mail, Messages or any other app.</li></ol>
+<p>The copy you share is flat: your answers and your signature become part of the page, and the text stays text. If the person you send it to needs to change the answers, turn on <strong>Keep form fields editable</strong> before you share. With a watermark or a share date, the copy is always flat.</p>
+<p>To change an answer later, open the filled copy and tap <strong>Fill and sign</strong> again. Your changes update that copy, and the original stays as it is.</p>
+<h2 id="if-amano-can-t-fill-it-as-it-is">If Amano can't fill it as it is</h2>
+<ul><li><strong>The PDF has a password.</strong> Type it and tap <strong>Unlock</strong>. The filled copy is saved without the password, and Amano keeps it encrypted.</li><li><strong>The sender locked the form against changes.</strong> Tap <strong>Fill a flat copy</strong> to write on it as you would with a pen on a printout. If the sender blocked printing too, Amano can't fill it.</li><li><strong>The form needs Adobe's form engine.</strong> Some forms only work in Adobe's apps. Amano can't fill them; ask the sender for a regular PDF.</li><li><strong>The sender signed it with a digital seal.</strong> Filling makes a copy without the seal. The original keeps it.</li></ul>
+<h2 id="what-amano-doesn-t-do">What Amano doesn't do</h2>
+<ul><li><strong>Collect other people's signatures.</strong> There's no sending for signature, no signing order and no audit trail. If someone sends you a document through an e-signature service, sign it there.</li><li><strong>Certificate-based digital signatures.</strong> Amano adds an image of your signature, not a digital certificate.</li></ul>
+<h2 id="is-a-signature-drawn-on-a-phone-valid">Is a signature drawn on a phone valid?</h2>
+<p>It depends on the document and on where you are. Some forms accept a drawn signature; others need a certificate-based digital signature or a handwritten one. If you're not sure, ask whoever sent you the form before you sign.</p>
+<h2 id="what-it-costs">What it costs</h2>
+<p>Preview comes free with iPhone. In Amano, filling forms is part of Amano Unlimited. There's no account and no subscription: you buy Amano in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.</p>
+<h2 id="sources">Sources</h2>
+<p>Apple's iPhone User Guide, checked on 12 December 2026 (each link is the iOS 26 page; the iOS 27 pages carry the same steps):</p>
+<ul><li><a href="https://support.apple.com/guide/iphone/fill-out-and-sign-pdf-forms-iphd7e3c0c74/26/ios/26">Fill out and sign PDF forms in Preview on iPhone</a></li><li><a href="https://support.apple.com/guide/iphone/fill-forms-sign-documents-create-signatures-iph1d3607e5c/26/ios/26">Fill out forms, sign documents, and create signatures on iPhone</a> (<a href="https://support.apple.com/guide/iphone/fill-forms-sign-documents-create-signatures-iph1d3607e5c/27/ios/27">iOS 27</a>)</li><li><a href="https://support.apple.com/guide/iphone/save-rename-or-move-pdfs-and-images-iph0bd249ff4/26/ios/26">Save, rename, or move PDFs and images in Preview on iPhone</a></li></ul>
+    </article>
+    <aside class="app">
+      <img class="icon" src="../../assets/apple-touch-icon.png" alt="" width="64" height="64">
+      <h2>Amano</h2>
+      <p>Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.</p>
+      <a class="store" href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8"><img src="../../assets/badges/en.svg" alt="Download on the App Store" width="144" height="48"></a>
+    </aside>
+    <nav class="related" aria-labelledby="related"><h2 id="related">Related guides</h2><ul><li><a href="https://getamano.app/guides/sign-pdf-iphone-without-subscription/">How to sign a PDF on iPhone without a subscription</a></li><li><a href="https://getamano.app/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone, no app needed</a></li></ul></nav>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Amano &middot; made by M&amp;D in Madrid &middot; <a class="mail" href="mailto:dani@getamano.app">dani@getamano.app</a></span>
+    <span>
+      <a href="https://getamano.app/privacy/">Privacy</a>
+      <a href="https://getamano.app/terms/">Terms</a>
+      <a href="https://getamano.app/support/">Support</a>
+      <a href="https://getamano.app/guides/">Guides</a>
+      <a href="https://getamano.app/tools/">Tools</a>
+      <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8">App&nbsp;Store</a>
+    </span>
+    <p class="also">Also by the maker of Amano: <a href="https://calpaper.app/">Calpaper</a>, which puts today’s events and reminders on your iPhone wallpaper.</p>
+  </div>
+</footer>
+</body>
+</html>

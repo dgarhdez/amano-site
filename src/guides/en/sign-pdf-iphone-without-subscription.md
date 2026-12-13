@@ -5,7 +5,7 @@ query: sign pdf on iphone without subscription
 published: 2026-12-12
 updated: 2026-12-13
 checked: Amano steps checked on version 1.7 · Apple's steps checked on its iPhone User Guide for iOS 26 and iOS 27
-related: scan-documents-pdf-iphone
+related: fill-and-sign-pdf-iphone scan-documents-pdf-iphone
 ---
 
 You don't need a subscription to sign a PDF on iPhone. Apple's Preview app and Markup add a drawn signature for free. Amano signs a copy instead: you draw or type your signature once, place it on the page, and share a signed PDF while your original stays unchanged.
@@ -30,7 +30,7 @@ Preview signs the file you open. Amano signs a copy: the document you saved neve
 
 ### Make your signature once
 
-You can make it ahead of time: on Amano's home screen, tap the **Settings** button, then **Add your signature** under **Signature**. Or make it the first time you sign a copy, when you tap **Add signature**. Either way, tap **Draw signature**, sign above the line and tap **Done**, or tap **Type** and enter your name. Then tap **Save**.
+You can make it ahead of time: on Amano's home screen, tap the **Settings** button, then **Add your signature** under **Signature and details**. Or make it the first time you sign a copy, when you tap **Add signature**. Either way, tap **Draw signature**, sign above the line and tap **Done**, or tap **Type** and enter your name. Then tap **Save**.
 
 Your signature stays on this iPhone. It isn't synced to iCloud or included in your iPhone's backup, so on another iPhone you make it again. Amano adds it only to copies you choose to share.
 
@@ -52,9 +52,12 @@ To change it, tap **Replace signature** in Settings, or **Edit signature** while
 
 The copy is a new PDF. Each page is turned into an image with your signature on it, so the copy carries no text layer, metadata or annotations from the original. That also means the person who receives it can't select or copy its text.
 
+### If it's a form
+
+Open the document and tap **Fill and sign**. Amano takes you through the fields one by one, puts your saved signature on the signature line and saves a filled copy next to the original, which doesn't change. [How to fill and sign a PDF on iPhone](/guides/fill-and-sign-pdf-iphone/) has every step.
+
 ## What Amano doesn't do
 
-- **Fill in form fields.** Amano places a signature on a copy; it doesn't type into a PDF's fields. For a form, use Preview's **Form Filling** button.
 - **Collect other people's signatures.** There's no sending for signature, no signing order and no audit trail. If someone sends you a document through an e-signature service, sign it there.
 - **Certificate-based digital signatures.** Amano adds an image of your signature, not a digital certificate.
 
