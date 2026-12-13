@@ -21,10 +21,13 @@ BASE = "https://getamano.app/"
 APP_ID = "6809212902"
 PROVIDER_TOKEN = "128749840"
 
-# locale key -> (folder, html lang, hreflang, storefront path, App Store link label)
+# locale key -> (folder, html lang, hreflang, storefront path, App Store link label).
+# hreflang may be a tuple: Mexico also takes the generic "es", so Spanish
+# speakers outside Spain land on Mexican Spanish (the owner, 13 Dec 2026).
 LOCALES = {
     "en": ("", "en", "en", "", "Download on the App Store"),
-    "es": ("es/", "es", "es", "es/", "Descárgala en el App Store"),
+    "es": ("es/", "es-ES", "es-ES", "es/", "Consíguelo en el App Store"),
+    "mx": ("mx/", "es-MX", ("es-MX", "es"), "mx/", "Descárgalo en el App Store"),
     "fr": ("fr/", "fr", "fr", "fr/", "Télécharger dans l’App Store"),
     "de": ("de/", "de", "de", "de/", "Laden im App Store"),
     "it": ("it/", "it", "it", "it/", "Scarica su App Store"),
@@ -39,7 +42,7 @@ S = {
     getapp="Get the app",
     h1="Scan, sign and share. <em>Privately.</em>",
     lede="Scan paper into a clean PDF, sign the copy you send, and share only the pages needed, marked with what they’re for. Your original never changes.",
-    ctanote="Try every feature free for 7 days. Then pay <strong>€7.99</strong> once (price may vary by country) to unlock it for life. Check your price in the app. No subscription or automatic charge.",
+    ctanote="Try every feature free for 7 days, with no automatic charge. Then <strong>pay once. No subscription.</strong> The App Store shows your price before you buy.",
     figcap="Thirty-five seconds: three photos become one PDF, watermarked, shared.",
     f1h="Private by design", f1p="No Amano account needed. Keep your documents on your iPhone or iPad, and enable personal iCloud backup if you want it. You can lock Amano with Face&nbsp;ID.",
     f2h="Keep track of renewal dates", f2p="Amano looks for expiry dates when you save a document. Check the suggested date and set a reminder for your passport, permit or policy.",
@@ -49,7 +52,7 @@ S = {
     f6h="Review before you share", f6p="Choose the pages and files to include, check your watermark or signature, then share the copy. Your original stays unchanged.",
     ph2="Your documents stay yours.",
     pp="Your document contents stay on your device or in your own iCloud. RevenueCat processes purchase information to unlock Unlimited, restore purchases and measure sales. Apple Ads attribution helps measure ad performance.",
-    price="7 days free &middot; €7.99 once (price may vary by country) &middot; no subscription",
+    price="7 days free &middot; pay once &middot; no subscription",
     made="made by M&amp;D in Madrid", privacy="Privacy", terms="Terms", support="Support", review="Write a review", heroalt="Amano document vault with private folders and search on iPhone", tagfree="Included in your 7-day trial", tagunl="Included in your 7-day trial", alsoh="Also in Amano", freeh="Copy key details without retyping", freep="Extract useful details from a document, then copy one item or everything at once. Check the results against the original before using them. Requires a supported iPhone with Apple Intelligence enabled and its on-device model downloaded and ready.", store="App&nbsp;Store",
     videolabel="Amano turning three photos into one watermarked PDF and sharing it",
     shotsh2="A look inside",
@@ -119,6 +122,32 @@ S = {
         ("¿Qué pasa si pierdo el móvil?", "Con la sincronización de iCloud activada (parte de Unlimited), tu espacio te espera en tu siguiente iPhone. Sin ella, los documentos viven solo en el dispositivo: es la contrapartida del almacenamiento totalmente local."),
         ("¿Qué incluye exactamente el pago único?", "Acceso completo para siempre: documentos y carpetas privadas ilimitados, copias con firma o marca de agua, recordatorios de caducidad, copia personal en iCloud, kits y widgets. La extracción inteligente requiere un iPhone compatible. Sin suscripción."),
         ("¿Necesito crear una cuenta?", "No. Amano funciona desde el momento en que lo abres. No hay nada que registrar."),
+    ],
+),
+"mx": dict(
+    # Mexico (13 Dec 2026): the professionals' persona, signing first, in
+    # Mexican Spanish. Title, description and lede from amano-aso's es-MX
+    # listing for 1.7.1; the heading is the store creative's.
+    title="Amano: Firmar y escanear — INE y documentos, sin cuenta",
+    desc="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
+    getapp="Descargar la app",
+    h1="Escanea, firma y comparte. <em>En privado.</em>",
+    lede="Todos tus documentos en una app privada. Escanea papeles y conviértelos en un PDF limpio, firma la copia que envías y comparte solo las páginas necesarias, con una marca que dice para qué son. El original no cambia.",
+    ctanote="Prueba todas las funciones gratis durante 7 días. Después, pagas una sola vez <strong>$149 MXN</strong> para usar Amano para siempre. Consulta tu precio en la app. Sin suscripción ni cobro automático.",
+    heroalt="Los documentos de Amano en un iPhone",
+    f1p="Sin cuenta de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud a menos que desactives la sincronización. Puedes bloquear Amano con Face&nbsp;ID.",
+    ph2="Tus documentos siguen siendo tuyos.",
+    price="7 días gratis &middot; un solo pago de $149 MXN &middot; sin suscripción",
+    made="hecho por M&amp;D en Madrid", privacy="Privacidad", terms="Términos", support="Ayuda", review="Escribe una reseña", store="App&nbsp;Store",
+    faqh2="Preguntas frecuentes",
+    faq=[
+        ("¿Cómo funciona la prueba gratis?", "Si es la primera vez que usas Amano, puedes probar todas las funciones durante siete días, sin límite de documentos ni de carpetas. Después puedes comprar el acceso completo para siempre con un solo pago. No hay suscripción ni cobro automático."),
+        ("¿Qué pasa cuando termina la prueba?", "Puedes seguir viendo tus documentos guardados y exportarlos como copias simples, sin firma ni marca de agua. También puedes copiar los datos que ya se extrajeron. Para agregar documentos y usar todas las funciones, desbloqueas Amano con un solo pago."),
+        ("¿Puedo comprar antes de que termine la prueba?", "Sí. Puedes desbloquear Amano en cualquier momento de la prueba. El acceso completo empieza de inmediato y pagas una sola vez."),
+        ("¿Dónde se guardan mis documentos?", "En tu iPhone o iPad, cifrados, con una copia cifrada en tu propio iCloud a menos que desactives la sincronización."),
+        ("¿Qué pasa si pierdo mi celular?", "Con la sincronización de iCloud activada, tus documentos te esperan en tu siguiente iPhone. Si la desactivas, solo están en ese dispositivo."),
+        ("¿Qué incluye el pago único?", "Acceso completo para siempre: documentos y carpetas privadas sin límite, copias con firma o marca de agua, avisos de vencimiento, copia cifrada en tu iCloud, kits y widgets. La extracción inteligente necesita un iPhone compatible. Sin suscripción."),
+        ("¿Necesito crear una cuenta?", "No. Amano funciona desde que lo abres. No te registras ni das tu correo."),
     ],
 ),
 "fr": dict(
@@ -304,6 +333,14 @@ STORY = {
         ("scan-review", "Del papel a un PDF limpio.", "Escanea un documento o impórtalo desde Archivos y Fotos. Amano sugiere un nombre y la fecha de caducidad; tú los confirmas antes de guardar."),
         ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
         ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano: tus documentos se cifran en tu dispositivo. Puedes bloquear Amano con Face&nbsp;ID. Activa la copia en tu propio iCloud si quieres tenerlos en tu próximo iPhone."),
+    ],
+    "mx": [
+        ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Haz tu firma, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
+        ("scan-review", "Del papel a un PDF limpio.", "Escanea un documento o impórtalo desde Archivos y Fotos. Amano sugiere un nombre y la fecha de vencimiento; tú los confirmas antes de guardar."),
+        ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como “Solo para revisión del cliente”, y revísala antes de enviarla. El original no cambia."),
+        ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud (la sincronización está activada a menos que la desactives). Una copia sale solo cuando tú la compartes. Puedes bloquear Amano con Face&nbsp;ID."),
+        ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
+        ("renewals", "Renueva con meses de anticipación.", "Pon un aviso meses antes de que venzan tu INE, tu pasaporte o tu licencia, cuando todavía estás a tiempo."),
     ],
     "fr": [
         ("signature", "Signe sur ton iPhone. Et renvoie-le.", "Dessine ou tape ta signature une fois, place-la sur la page et partage une copie signée. Ta signature reste sur ton appareil et l’original ne change pas."),
@@ -496,13 +533,14 @@ STYLE = """
   @media (max-width: 640px) { .hero { padding-top: 36px; } .chapter { gap: 8px; margin-bottom: 70px; } }
 """
 
-LANG_NAMES = {"en": "English", "es": "Español", "fr": "Français", "de": "Deutsch",
+LANG_NAMES = {"en": "English", "es": "Español (España)", "mx": "Español (México)", "fr": "Français", "de": "Deutsch",
               "it": "Italiano", "pt": "Português", "tr": "Türkçe"}
 
 def hreflang_links():
     lines = []
-    for key, (folder, _, hreflang, _, _) in LOCALES.items():
-        lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{folder}">')
+    for key, (folder, _, hreflangs, _, _) in LOCALES.items():
+        for hreflang in (hreflangs if isinstance(hreflangs, tuple) else (hreflangs,)):
+            lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{folder}">')
     lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}">')
     return "\n".join(lines)
 
@@ -542,8 +580,9 @@ def page(key):
         for number, (scene, heading, body) in enumerate(STORY[key], 1))
     faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in s["faq"])
     trial = {
-        "en": ("Seven days, every feature.", "Try Amano with no document or folder limit. Your saved documents remain viewable after the trial. Nothing is charged automatically.", "€7.99", "One payment for lifetime access. Price may vary by country; check the app before purchase."),
+        "en": ("Seven days, every feature.", "Try Amano with no document or folder limit. Your saved documents remain viewable after the trial. Nothing is charged automatically.", "Pay once.", "No subscription. One payment for lifetime access; the App Store shows the price in your currency before you buy."),
         "es": ("Siete días, todas las funciones.", "Prueba Amano sin límite de documentos ni carpetas. Al terminar, puedes seguir viendo los documentos guardados. No hay cobro automático.", "7,99 €", "Un solo pago para usar Amano para siempre. El precio puede variar según el país; consúltalo en la app antes de comprar."),
+        "mx": ("Siete días, todas las funciones.", "Prueba Amano sin límite de documentos ni carpetas. Al terminar, puedes seguir viendo los documentos que guardaste. No hay cobro automático.", "$149 MXN", "Un solo pago para usar Amano para siempre. Consulta tu precio en la app antes de comprar."),
         "fr": ("Sept jours, toutes les fonctions.", "Essaie Amano sans limite de documents ni de dossiers. Tes documents restent consultables après l’essai. Aucun prélèvement automatique.", "7,99 €", "Un seul paiement pour un accès à vie. Le prix peut varier selon le pays ; vérifie-le dans l’app avant l’achat."),
         "de": ("Sieben Tage, alle Funktionen.", "Teste Amano ohne Dokument- oder Ordnerlimit. Gespeicherte Dokumente bleiben nach der Testphase sichtbar. Keine automatische Abbuchung.", "7,99 €", "Einmalzahlung für dauerhaften Zugang. Der Preis kann je nach Land variieren; prüfe ihn vor dem Kauf in der App."),
         "it": ("Sette giorni, tutte le funzioni.", "Prova Amano senza limiti di documenti o cartelle. I documenti salvati restano consultabili dopo la prova. Nessun addebito automatico.", "7,99 €", "Un solo pagamento per l’accesso a vita. Il prezzo può variare in base al Paese; controllalo nell’app prima dell’acquisto."),
@@ -551,11 +590,12 @@ def page(key):
         "tr": ("Yedi gün, tüm özellikler.", "Amano’yu belge veya klasör sınırı olmadan deneyin. Kayıtlı belgelerinizi deneme sonrasında da görebilirsiniz. Otomatik ücret yok.", "€7.99", "Ömür boyu erişim için tek ödeme. Fiyat ülkeye göre değişebilir; satın almadan önce uygulamada kontrol edin."),
     }[key]
     device = {
-        "en": "iPhone &amp; iPad", "es": "iPhone e iPad", "fr": "iPhone et iPad", "de": "iPhone und iPad",
+        "en": "iPhone &amp; iPad", "es": "iPhone e iPad", "mx": "iPhone y iPad", "fr": "iPhone et iPad", "de": "iPhone und iPad",
         "it": "iPhone e iPad", "pt": "iPhone e iPad", "tr": "iPhone ve iPad",
     }[key]
     steps = {
         "en": ("7-day trial", "Amano forever"), "es": ("Prueba de 7 días", "Amano para siempre"),
+        "mx": ("Prueba de 7 días", "Amano para siempre"),
         "fr": ("Essai de 7 jours", "Amano à vie"), "de": ("7 Tage testen", "Amano für immer"),
         "it": ("Prova di 7 giorni", "Amano per sempre"), "pt": ("Teste de 7 dias", "Amano para sempre"),
         "tr": ("7 günlük deneme", "Ömür boyu Amano"),
@@ -661,6 +701,17 @@ GUIDE_TEXT = {
         desc="Guías prácticas para tus documentos en el iPhone: copias del DNI con marca de agua y un solo PDF a partir de fotos.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un sitio privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
+        trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
+        months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
+                "octubre", "noviembre", "diciembre"],
+        date="{d} de {m} de {y}",
+    ),
+    "mx": dict(
+        folder="mx/guias/", nav="Guías", title="Guías para tus documentos",
+        h1="Guías para tus documentos",
+        desc="Guías prácticas para tus documentos en el iPhone: cuándo vence tu INE y cómo poner un aviso antes de que venza.",
+        updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
+        card="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
         months=["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre",
                 "octubre", "noviembre", "diciembre"],
@@ -968,11 +1019,11 @@ llms = [
     "",
     "## Pages",
     "",
-    *(f"- [Amano ({LANG_NAMES[key]})]({BASE}{folder}): what the app does, the trial and the one-time purchase, and "
+    *(f"- [Amano, {LANG_NAMES[key]}]({BASE}{folder}): what the app does, the trial and the one-time purchase, and "
       f"common questions" for key, (folder, _, _, _, _) in LOCALES.items()),
     *(f"- [{title}]({BASE}{path}): {what}" for path, title, what in EXTRAS),
     *(line for lang, guides in GUIDES.items() for line in [
-        "", f"## Guides ({LANG_NAMES[lang]})", "",
+        "", f"## Guides: {LANG_NAMES[lang]}", "",
         *(f"- [{g['title']}]({BASE}{GUIDE_TEXT[lang]['folder']}{g['slug']}/): {g['description']}"
           for g in sorted(guides.values(), key=lambda g: (g["published"], g["title"])))]),
     "",

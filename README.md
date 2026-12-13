@@ -100,12 +100,14 @@ sh scripts/check-phone-background.sh
 
 Use each scene's matching output path, rather than the example `en/folders.webp`.
 Lossless WebP matters here: lossy encoding can shift the edge pixels by a
-point even when the PNG is correct. The check verifies all 49 images against
+point even when the PNG is correct. The check verifies all 56 images against
 the current `--paper` color.
 
-Each language has seven scenes: `folders` (the hero), `signature`,
-`scan-review`, `share`, `private`, `extraction` and `renewals`. All but
-`extraction` were rendered by amano-aso from the 1.7.1 captures of
-12 Dec 2026; `extraction` is older, as no capture of it was made then. A still
+Each of the eight home pages has seven scenes: `folders` (the hero),
+`signature`, `scan-review`, `share`, `private`, `extraction` and `renewals`.
+All but `extraction` were rendered by amano-aso from the 1.7.1 captures of
+12 Dec 2026 (Mexico's from the es-MX captures); `extraction` is older, as no
+capture of it was made then, and Mexico reuses Spain's. The app has one
+Spanish, so Mexico's stills show its Spain-Spanish strings. A still
 must never show the plan rows in Settings ("Unlimited · One-time purchase" or
 the unlock price), the same rule as the store's shots.

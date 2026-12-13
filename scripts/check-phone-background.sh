@@ -18,5 +18,5 @@ for file in assets/phones/*/*.webp; do
     fi
 done
 
-[ "$count" -eq 49 ] || { printf 'expected 49 phone images, found %s\n' "$count" >&2; exit 1; }
+[ "$count" -eq 56 ] || { printf 'expected 56 phone images, found %s\n' "$count" >&2; exit 1; }
 printf 'All %s phone images match %s at their edges.\n' "$count" "$paper"
