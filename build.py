@@ -667,7 +667,7 @@ def page(key):
         <a href="{store}" aria-label="{badge}"><img class="badge badge-hero" src="{root}assets/badges/{key}.svg" alt="{badge}" width="174" height="58"></a></div>
     </div>
   </section>
-  <section class="faq">
+  <section class="faq" id="faq">
     <h2>{s['faqh2']}</h2>
     <div class="qa">{faqs}</div>
   </section>
