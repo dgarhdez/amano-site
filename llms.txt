@@ -11,25 +11,30 @@
 
 ## Pages
 
-- [Amano (English)](https://getamano.app/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Español)](https://getamano.app/es/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Français)](https://getamano.app/fr/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Deutsch)](https://getamano.app/de/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Italiano)](https://getamano.app/it/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Português)](https://getamano.app/pt/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano (Türkçe)](https://getamano.app/tr/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, English](https://getamano.app/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Español (España)](https://getamano.app/es/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Español (México)](https://getamano.app/mx/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Français](https://getamano.app/fr/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Deutsch](https://getamano.app/de/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Italiano](https://getamano.app/it/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Português](https://getamano.app/pt/): what the app does, the trial and the one-time purchase, and common questions
+- [Amano, Türkçe](https://getamano.app/tr/): what the app does, the trial and the one-time purchase, and common questions
 - [Support](https://getamano.app/support/): the trial and purchase, Restore Purchases, finding documents, watermarks and signatures
 - [Sync between iPhone and iPad](https://getamano.app/support/sync-two-devices/): setting up iCloud sync, what happens when both devices have documents, and what to do when documents don't appear
 - [Privacy Policy](https://getamano.app/privacy/): what stays on the device and what Apple, PostHog and GitHub process
 - [Terms of Use](https://getamano.app/terms/): the trial, the one-time purchase, refunds and your responsibilities
 
-## Guides (Español)
+## Guides: Español (España)
 
 - [Copia del DNI para alquilar un piso: qué enviar y cómo marcarla](https://getamano.app/es/guias/copia-dni-alquiler/): Cuándo mandar la copia del DNI o del NIE para alquilar, a quién, qué escribir en la marca de agua y cómo hacerlo desde el iPhone sin tocar el original.
 - [Cómo unir fotos y PDF en un solo PDF en el iPhone](https://getamano.app/es/guias/unir-fotos-pdf-iphone/): Junta el DNI por las dos caras, varias fotos o fotos y PDF en un único PDF desde el iPhone, con la app Vista Previa de Apple o con Amano, sin subirlos a ninguna web.
 - [¿Cuándo caduca? DNI, pasaporte, carnet de conducir y tarjeta sanitaria](https://getamano.app/es/guias/cuando-caduca-dni-pasaporte-carnet/): Cuánto dura el DNI, el pasaporte, el carnet de conducir y la tarjeta sanitaria según tu edad, con cuánta antelación se renuevan y cómo poner un aviso para no pasarte de fecha.
 
-## Guides (English)
+## Guides: Español (México)
+
+- [¿Cuándo vence tu INE? La vigencia de la credencial para votar](https://getamano.app/mx/guias/cuando-vence-ine/): La credencial del INE vale 10 años desde el año en que se emitió. Si la tuya dice 2026, deja de valer el 1 de enero de 2027. Cómo renovarla gratis y cómo poner un aviso.
+
+## Guides: English
 
 - [How to sign a PDF on your iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone for free with Apple's Preview app, or with Amano when you want a signed copy that says what it's for while your original stays unchanged. No account needed.
 
