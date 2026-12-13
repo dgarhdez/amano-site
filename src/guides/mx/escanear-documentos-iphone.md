@@ -24,9 +24,9 @@ Para cambiarle el nombre al PDF, toca el botón **Menú de acciones**, junto al 
 ## Con Notas
 
 1. Abre una nota en la app **Notas**.
-2. Toca el botón **Archivos adjuntos** (en iOS 26, el botón **Cámara**) y elige **Escanear documentos**.
+2. Toca el botón **Archivos adjuntos** y elige **Escanear documentos**.
 3. Mantén el iPhone quieto: captura la hoja cuando detecta sus bordes. Para hacerlo a mano, toca el botón de captura automática y luego **Tomar foto**; ajusta las esquinas y toca **Conservar**.
-4. Escanea las demás páginas y toca **Listo** (en iOS 26, **Guardar**).
+4. Escanea las demás páginas y toca **Listo**.
 
 El documento se guarda como PDF dentro de la nota.
 
@@ -71,7 +71,7 @@ Para tenerlos juntos en Amano, guarda cada PDF en **Archivos** y, en Amano, toca
 Consultadas el 13 de diciembre de 2026:
 
 - Apple, Manual de uso del iPhone: [Escanear texto y documentos en Vista Previa en el iPhone](https://support.apple.com/es-mx/guide/iphone/iphd81075862/27/ios/27) (iOS 27; los pasos son los mismos en iOS 26)
-- Apple: [Escanear texto y documentos en Notas con la cámara del iPhone](https://support.apple.com/es-mx/guide/iphone/iph653f28965/27/ios/27), en iOS 27 y en [iOS 26](https://support.apple.com/es-mx/guide/iphone/iph653f28965/26/ios/26)
+- Apple: [Escanear texto y documentos en Notas con la cámara del iPhone](https://support.apple.com/es-mx/guide/iphone/iph653f28965/27/ios/27) (iOS 27)
 - Apple: [Guardar, renombrar o mover PDF e imágenes en Vista Previa en el iPhone](https://support.apple.com/es-mx/guide/iphone/iph0bd249ff4/27/ios/27)
 - INE: [Servicio de verificación de datos de la Credencial para Votar](https://ine.mx/servicio-verificacion-datos-credencial-votar/)
 - INE: [Documentos necesarios para tramitar tu credencial](https://ine.mx/credencial/documentos-necesarios/)
