@@ -1,6 +1,6 @@
 ---
-title: How to watermark a PDF on iPhone and send a copy of your ID safely
-description: Before you send a copy of your driver's license or ID, check who's asking. Then send only what they need, marked with who it's for. Steps for iPhone.
+title: Watermark your ID copy before you send it: iPhone steps
+description: Check who’s asking, send only the side they need, and mark the copy with who it’s for. The FTC’s advice, and the steps with Amano or Apple’s Markup.
 query: watermark id copy
 published: 2026-12-13
 updated: 2026-12-13

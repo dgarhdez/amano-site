@@ -37,8 +37,8 @@ LOCALES = {
 
 S = {
 "en": dict(
-    title="Amano: Scan, Sign &amp; Share — Private documents, no account",
-    desc="Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.",
+    title="Amano: PDF Scanner &amp; Signer for iPhone, No Subscription",
+    desc="Scan, sign and share documents on iPhone. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.",
     getapp="Get the app",
     h1="Scan, sign and share. <em>Privately.</em>",
     lede="Scan paper into a clean PDF, sign the copy you send, and share only the pages needed, marked with what they’re for. Your original never changes.",
@@ -126,8 +126,8 @@ S = {
     # Mexico (13 Dec 2026): the professionals' persona, signing first, in
     # Mexican Spanish. Title, description and lede from amano-aso's es-MX
     # listing for 1.7.1; the heading is the store creative's.
-    title="Amano: Firmar y escanear — INE y documentos, sin cuenta",
-    desc="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
+    title="Amano: Escáner PDF y firma para iPhone, sin suscripción",
+    desc="Escanea, firma y comparte tus documentos en el iPhone. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: un pago de $149 MXN.",
     getapp="Descargar la app",
     h1="Escanea, firma y comparte. <em>En privado.</em>",
     lede="Todos tus documentos en una app privada. Escanea papeles y conviértelos en un PDF limpio, firma la copia que envías y comparte solo las páginas necesarias, con una marca que dice para qué son. El original no cambia.",
@@ -721,9 +721,9 @@ GUIDE_TEXT = {
         date="{d} de {m} de {y}",
     ),
     "mx": dict(
-        folder="mx/guias/", nav="Guías", title="Guías para tus documentos",
+        folder="mx/guias/", nav="Guías", title="Guías para el iPhone: escanear, firmar y mandar documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: escanear y firmar PDF, convertir fotos a PDF y saber cuándo vence tu INE.",
+        desc="Guías paso a paso para tus documentos en el iPhone: escanear a PDF, firmar sin suscripción, convertir fotos a PDF, tu INE y cómo mandar una copia segura.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
@@ -732,9 +732,9 @@ GUIDE_TEXT = {
         date="{d} de {m} de {y}",
     ),
     "en": dict(
-        folder="guides/", nav="Guides", title="Guides for your documents",
+        folder="guides/", nav="Guides", title="iPhone guides: scan, sign and send documents safely",
         h1="Guides for your documents",
-        desc="Practical guides for your documents on iPhone: signing PDFs without a subscription, scanning paper and sharing safe copies.",
+        desc="Step-by-step guides for your documents on iPhone: scanning to PDF, signing without a subscription, photos to PDF and sending a safe copy of your ID.",
         updated="Updated", related="Related guides", home="Amano", crumbs="Breadcrumb",
         card="Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once.",
         trial="Try every feature for 7 days, with no automatic charge.",

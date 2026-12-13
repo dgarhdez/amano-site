@@ -1,6 +1,6 @@
 ---
 title: Cómo firmar un PDF en el iPhone sin suscripción
-description: Firma un PDF en el iPhone con Vista Previa de Apple o con Amano, que firma una copia y no toca el original. Sin cuenta ni suscripción. No es la e.firma.
+description: Firma un PDF en el iPhone con Vista Previa de Apple, que viene con el iPhone, o firma una copia con Amano sin tocar el original. Y ojo: no es tu e.firma.
 query: firmar pdf en iphone
 published: 2026-12-13
 updated: 2026-12-13

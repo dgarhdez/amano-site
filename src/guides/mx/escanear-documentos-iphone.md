@@ -1,6 +1,6 @@
 ---
-title: Cómo escanear documentos con el iPhone y guardarlos en PDF
-description: Escanea a PDF con Vista Previa o Notas del iPhone, o con Amano. Cómo escanear tu INE y dónde conseguir la CURP, el acta y la constancia fiscal oficiales.
+title: Escanear documentos a PDF con el iPhone, sin descargar apps
+description: Tu iPhone ya trae escáner: Vista Previa y Notas pasan el papel a PDF. Los pasos, cómo escanear tu INE y dónde bajar tu CURP, acta y constancia oficiales.
 query: escanear documentos con el iphone
 published: 2026-12-13
 updated: 2026-12-13

@@ -1,6 +1,6 @@
 ---
-title: How to turn photos into a PDF on iPhone
-description: Turn one photo or several into a single PDF on iPhone with Amano or Apple's Preview app, and add a PDF you already have. No website upload needed.
+title: How to turn photos into a PDF on iPhone (JPG to PDF)
+description: Combine photos, or photos and a PDF, into one PDF on iPhone with Apple’s Preview or Amano, without uploading anything to a website.
 query: photo to pdf on iphone
 published: 2026-12-13
 updated: 2026-12-13

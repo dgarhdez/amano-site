@@ -1,6 +1,6 @@
 ---
-title: Fotos a PDF: junta tus fotos en un solo PDF sin subirlas
-description: Convierte tus fotos en un solo PDF en el navegador. No se sube nada: esta página está hecha para no poder conectarse a ningún lado. Elige el orden, el tamaño y el nombre.
+title: Fotos a PDF en tu navegador, sin subirlas
+description: Convierte tus fotos en un solo PDF aquí mismo, en tu navegador. No se sube nada: esta página no puede conectarse a ningún lado. Elige el orden y el tamaño.
 query: foto a pdf
 published: 2026-12-13
 updated: 2026-12-13

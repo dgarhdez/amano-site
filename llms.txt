@@ -32,26 +32,26 @@
 
 ## Guides: Español (México)
 
-- [Cómo convertir fotos a PDF en el iPhone](https://getamano.app/mx/guias/convertir-fotos-pdf-iphone/): Convierte una foto o varias en un solo PDF en el iPhone con Amano o con Vista Previa de Apple, y súmale un PDF que ya tienes. Sin subir nada a una página web.
-- [Cómo escanear documentos con el iPhone y guardarlos en PDF](https://getamano.app/mx/guias/escanear-documentos-iphone/): Escanea a PDF con Vista Previa o Notas del iPhone, o con Amano. Cómo escanear tu INE y dónde conseguir la CURP, el acta y la constancia fiscal oficiales.
-- [Cómo firmar un PDF en el iPhone sin suscripción](https://getamano.app/mx/guias/firmar-pdf-iphone-sin-suscripcion/): Firma un PDF en el iPhone con Vista Previa de Apple o con Amano, que firma una copia y no toca el original. Sin cuenta ni suscripción. No es la e.firma.
+- [Convertir fotos a PDF en el iPhone, sin subirlas a la web](https://getamano.app/mx/guias/convertir-fotos-pdf-iphone/): Junta una foto o varias en un solo PDF en el iPhone, con Vista Previa de Apple o con Amano, y súmale un PDF que ya tienes. No subes nada a una página web.
+- [Cómo firmar un PDF en el iPhone sin suscripción](https://getamano.app/mx/guias/firmar-pdf-iphone-sin-suscripcion/): Firma un PDF en el iPhone con Vista Previa de Apple, que viene con el iPhone, o firma una copia con Amano sin tocar el original. Y ojo: no es tu e.firma.
 - [Cómo mandar una copia de tu INE de forma segura](https://getamano.app/mx/guias/copia-ine-segura/): Antes de mandar una copia de tu credencial para votar, pregunta si la necesitan. Si sí, manda solo la cara que piden y márcala con para quién es y para qué.
-- [¿Cuándo vence tu INE? La vigencia de la credencial para votar](https://getamano.app/mx/guias/cuando-vence-ine/): La credencial del INE vale 10 años desde el año en que se emitió. Si la tuya dice 2026, deja de valer el 1 de enero de 2027. Cómo renovarla gratis y cómo poner un aviso.
+- [Escanear documentos a PDF con el iPhone, sin descargar apps](https://getamano.app/mx/guias/escanear-documentos-iphone/): Tu iPhone ya trae escáner: Vista Previa y Notas pasan el papel a PDF. Los pasos, cómo escanear tu INE y dónde bajar tu CURP, acta y constancia oficiales.
+- [¿Tu INE dice 2026? Deja de valer el 1 de enero de 2027](https://getamano.app/mx/guias/cuando-vence-ine/): Las credenciales con vigencia 2026 se renuevan a más tardar el 31 de diciembre. Cómo sacar cita, qué llevar (el trámite es gratuito) y cómo poner un aviso.
 
 ## Guides: English
 
-- [How to sign a PDF on your iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone for free with Apple's Preview app, or with Amano when you want a signed copy that says what it's for while your original stays unchanged. No account needed.
-- [How to scan documents to PDF on iPhone](https://getamano.app/guides/scan-documents-pdf-iphone/): Scan paper to a PDF with the Preview or Notes app that comes with iPhone, or with Amano. Steps for iOS 26 and iOS 27, and how to scan both sides of an ID.
-- [How to turn photos into a PDF on iPhone](https://getamano.app/guides/photos-to-pdf-iphone/): Turn one photo or several into a single PDF on iPhone with Amano or Apple's Preview app, and add a PDF you already have. No website upload needed.
-- [How to watermark a PDF on iPhone and send a copy of your ID safely](https://getamano.app/guides/watermark-id-copy-iphone/): Before you send a copy of your driver's license or ID, check who's asking. Then send only what they need, marked with who it's for. Steps for iPhone.
+- [How to sign a PDF on iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone with Apple’s free Preview app, or sign a copy with Amano and keep your original unchanged. No account, no subscription.
+- [How to scan documents to PDF on iPhone, no app needed](https://getamano.app/guides/scan-documents-pdf-iphone/): Your iPhone already has a document scanner: Preview and Notes turn paper into a PDF. Steps for iOS 26 and 27, and how to scan both sides of an ID.
+- [How to turn photos into a PDF on iPhone (JPG to PDF)](https://getamano.app/guides/photos-to-pdf-iphone/): Combine photos, or photos and a PDF, into one PDF on iPhone with Apple’s Preview or Amano, without uploading anything to a website.
+- [Watermark your ID copy before you send it: iPhone steps](https://getamano.app/guides/watermark-id-copy-iphone/): Check who’s asking, send only the side they need, and mark the copy with who it’s for. The FTC’s advice, and the steps with Amano or Apple’s Markup.
 
 ## Tools: English (they run in the browser and upload nothing)
 
-- [Photos to PDF: combine photos into one PDF without uploading them](https://getamano.app/tools/photos-to-pdf/): Combine photos into one PDF in your browser. Nothing is uploaded: this page is built so it can't connect anywhere. Pick the order, the page size and the name.
+- [Free photo to PDF converter that never uploads your photos](https://getamano.app/tools/photos-to-pdf/): Combine photos into one PDF in your browser. Nothing is uploaded: the page can’t connect anywhere. Choose the order, the page size and the name.
 
 ## Tools: Español (México) (they run in the browser and upload nothing)
 
-- [Fotos a PDF: junta tus fotos en un solo PDF sin subirlas](https://getamano.app/mx/herramientas/fotos-a-pdf/): Convierte tus fotos en un solo PDF en el navegador. No se sube nada: esta página está hecha para no poder conectarse a ningún lado. Elige el orden, el tamaño y el nombre.
+- [Fotos a PDF en tu navegador, sin subirlas](https://getamano.app/mx/herramientas/fotos-a-pdf/): Convierte tus fotos en un solo PDF aquí mismo, en tu navegador. No se sube nada: esta página no puede conectarse a ningún lado. Elige el orden y el tamaño.
 
 ## App
 
