@@ -32,6 +32,7 @@
 
 ## Guides: Español (México)
 
+- [Cómo escanear documentos con el iPhone y guardarlos en PDF](https://getamano.app/mx/guias/escanear-documentos-iphone/): Escanea a PDF con Vista Previa o Notas del iPhone, o con Amano. Cómo escanear tu INE y dónde conseguir la CURP, el acta y la constancia fiscal oficiales.
 - [¿Cuándo vence tu INE? La vigencia de la credencial para votar](https://getamano.app/mx/guias/cuando-vence-ine/): La credencial del INE vale 10 años desde el año en que se emitió. Si la tuya dice 2026, deja de valer el 1 de enero de 2027. Cómo renovarla gratis y cómo poner un aviso.
 
 ## Guides: English
