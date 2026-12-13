@@ -5,7 +5,9 @@ Fails on: a page in the repo that isn't in the sitemap, or a sitemap URL with
 no page; a missing title, description or canonical; JSON-LD that doesn't
 parse; hreflang that isn't reciprocal; a broken internal link; an image
 without width, height or alt, or a guide image over 300 KB; a store link
-without its campaign, or a tagged review link. Guides also need their
+without its campaign, or a tagged review link; a script from another site, or a
+tool page whose Content-Security-Policy doesn't block connections (connect-src
+'none'). Guides also need their
 "checked" line, a related guide once their hub has two, no price words in
 the title, a headline equal to the H1 and a sitemap lastmod equal to their
 dateModified.
@@ -105,6 +107,14 @@ def main():
                     errors.append(f"{where}: broken link {href}")
                 elif "/guias/" in url and tag == "img" and target.stat().st_size > 300_000:
                     errors.append(f"{where}: image over 300 KB: {href}")
+        scripts = [a.get("src") for t, a in page.tags if t == "script" and a.get("src")]
+        for src in scripts:
+            if re.match(r"[a-z]+:|//", src):
+                errors.append(f"{where}: script from another site: {src}")
+        if any("assets/tools/" in src for src in scripts):
+            csp = " ".join(m.get("content", "") for m in page.find("meta", **{"http-equiv": "Content-Security-Policy"}))
+            if "connect-src 'none'" not in csp:
+                errors.append(f"{where}: a tool page without connect-src 'none'")
         article = next((b for b in blocks if b.get("@type") == "Article"), None)
         if article:
             h1 = " ".join(page.text.get("h1", "").split())

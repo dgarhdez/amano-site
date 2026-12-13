@@ -1,0 +1,17 @@
+<section class="tool">
+  <label class="pick"><input type="file" id="tool-files" accept="image/*" multiple> Elegir fotos</label>
+  <p class="hint">Abajo puedes agregar más, cambiar el orden o quitar alguna.</p>
+  <ol class="thumbs" id="tool-list"></ol>
+  <fieldset class="opts">
+    <legend>Tamaño de página</legend>
+    <label><input type="radio" name="tool-size" value="letter" checked> Carta</label>
+    <label><input type="radio" name="tool-size" value="a4"> A4</label>
+    <label><input type="radio" name="tool-size" value="photo"> Igual que cada foto</label>
+  </fieldset>
+  <label class="name">Nombre del archivo <input id="tool-name" value="fotos" autocomplete="off" spellcheck="false"></label>
+  <button id="tool-make" class="make" type="button" disabled>Hacer el PDF</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Guardar el PDF</a> <button id="tool-share" type="button" hidden>Compartir</button></p>
+  <noscript><p class="note">Esta herramienta funciona en tu navegador, así que necesita JavaScript. Sin él, Amano o la app Vista Previa de Apple hacen lo mismo en tu iPhone: mira <a href="/mx/guias/convertir-fotos-pdf-iphone/">Cómo convertir fotos a PDF en el iPhone</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"up": "Subir", "down": "Bajar", "remove": "Quitar", "none": "Elige al menos una foto.", "making": "Haciendo el PDF…", "made": "Tu PDF está listo: {pages} páginas, {size}.", "made1": "Tu PDF está listo: 1 página, {size}.", "unreadable": "Este navegador no puede leer {name}. Si es una foto HEIC, prueba en Safari o guárdala antes como JPEG.", "fallback": "fotos"}</script>
+</section>

@@ -1,0 +1,17 @@
+<section class="tool">
+  <label class="pick"><input type="file" id="tool-files" accept="image/*" multiple> Choose photos</label>
+  <p class="hint">You can add more, change their order or remove one below.</p>
+  <ol class="thumbs" id="tool-list"></ol>
+  <fieldset class="opts">
+    <legend>Page size</legend>
+    <label><input type="radio" name="tool-size" value="letter" checked> Letter</label>
+    <label><input type="radio" name="tool-size" value="a4"> A4</label>
+    <label><input type="radio" name="tool-size" value="photo"> Same shape as each photo</label>
+  </fieldset>
+  <label class="name">File name <input id="tool-name" value="photos" autocomplete="off" spellcheck="false"></label>
+  <button id="tool-make" class="make" type="button" disabled>Make the PDF</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Save the PDF</a> <button id="tool-share" type="button" hidden>Share</button></p>
+  <noscript><p class="note">This tool works in your browser, so it needs JavaScript. Without it, Amano or Apple's Preview app does the same on your iPhone: see <a href="/guides/photos-to-pdf-iphone/">How to turn photos into a PDF on iPhone</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"up": "Move up", "down": "Move down", "remove": "Remove", "none": "Choose at least one photo.", "making": "Making the PDF…", "made": "Your PDF is ready: {pages} pages, {size}.", "made1": "Your PDF is ready: 1 page, {size}.", "unreadable": "This browser can't read {name}. If it's a HEIC photo, try Safari, or save it as a JPEG first.", "fallback": "photos"}</script>
+</section>

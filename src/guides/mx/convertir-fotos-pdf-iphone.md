@@ -70,7 +70,7 @@ Desde iOS 26, el iPhone trae la app **Vista Previa**. Abre archivos de la app Ar
 
 ## ¿Y las páginas web para convertir a PDF?
 
-Funcionan, pero reciben tus archivos para convertirlos. Para tu INE, un recibo de nómina o un contrato, mejor hazlo en el celular.
+Funcionan, pero reciben tus archivos para convertirlos. Para tu INE, un recibo de nómina o un contrato, mejor hazlo en el celular. Si prefieres una página web, [Fotos a PDF](/mx/herramientas/fotos-a-pdf/) hace el PDF en tu navegador y no sube nada.
 
 ## Cuánto cuesta
 
