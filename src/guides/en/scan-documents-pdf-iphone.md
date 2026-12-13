@@ -42,7 +42,7 @@ Then:
 
 - **It's encrypted on your iPhone,** with no account, and an encrypted copy goes to your own iCloud unless you turn sync off. Scanning and text recognition work offline.
 - **You find it by what it says.** Amano recognizes the text on your iPhone, so you can search for a word in the document.
-- **You get a reminder before it expires.** When you save, tap **Add expiry date (optional)**, then turn on **Remind me**.
+- **You get a reminder before it expires.** When you save, tap **Add expiry date (optional)** and pick the date. **Remind me** turns on by itself, 6, 3 and 1 months before; tap an option to change it.
 - **You send a copy, not the original.** Open the document and tap **Share**. Leave pages out in **Files and pages to include**, tap **Add watermark** to write who the copy is for and why, then tap **Share copy**. The copy is a new PDF, and the document you saved doesn't change.
 
 ## Scanning an ID or driver's license
