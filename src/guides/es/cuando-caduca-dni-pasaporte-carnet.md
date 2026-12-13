@@ -3,7 +3,7 @@ title: ¿Cuándo caduca? DNI, pasaporte, carnet de conducir y tarjeta sanitaria
 description: Cuánto dura el DNI, el pasaporte, el carnet de conducir y la tarjeta sanitaria según tu edad, con cuánta antelación se renuevan y cómo poner un aviso para no pasarte de fecha.
 query: cuándo caduca el DNI
 published: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 checked: Normas y páginas oficiales consultadas el 12 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
 related: copia-dni-alquiler unir-fotos-pdf-iphone
 ---
@@ -72,7 +72,7 @@ Amano no consulta ninguna base de datos oficial: la fecha la pones tú, o la con
 
 1. Guarda el documento: toca **Añadir documento**, luego **Escanear documento**, y escanea las dos caras.
 2. Al guardarlo, toca **Añadir caducidad (opcional)** y pon la fecha que aparece en el documento. Si Amano te propone una fecha, compárala con la del documento antes de tocar **Usar esta fecha**.
-3. Activa **Recordarme** y elige cuándo: **6 meses antes**, **3 meses antes**, **1 mes antes** o **El día de caducidad**. Puedes marcar varios.
+3. **Recordarme** se activa solo, con **6 meses antes**, **3 meses antes** y **1 mes antes** marcados. Toca una opción para quitarla o añadirla, como **El día de caducidad**.
 4. Toca **Guardar**.
 
 Qué aviso elegir para cada uno:
