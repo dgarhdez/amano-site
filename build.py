@@ -723,7 +723,7 @@ GUIDE_TEXT = {
     "mx": dict(
         folder="mx/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: cuándo vence tu INE y cómo poner un aviso antes de que venza.",
+        desc="Guías prácticas para tus documentos en el iPhone: escanear y firmar PDF, convertir fotos a PDF y saber cuándo vence tu INE.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
