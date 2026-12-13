@@ -29,4 +29,4 @@ This page loads only getamano.app's own files. Its Content-Security-Policy inclu
 
 ## In Amano
 
-Amano keeps the reminder with the document itself. When you save a scan, tap **Add expiry date (optional)**, turn on **Remind me** and choose **6 months before**, **3 months before**, **1 month before** or **On the expiry date**. **Expiry dates** on the home screen lists every document that has one.
+Amano keeps the reminder with the document itself. When you save a scan, tap **Add expiry date (optional)** and pick the date. **Remind me** turns on by itself, with **6 months before**, **3 months before** and **1 month before** ticked; tap an option to change it, such as **On the expiry date**. **Expiry dates** on the home screen lists every document that has one.

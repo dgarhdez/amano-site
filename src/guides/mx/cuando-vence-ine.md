@@ -38,7 +38,7 @@ Amano no consulta los datos del INE: la fecha la pones tú. Si no usas Amano, [A
 
 1. Guarda tu credencial: toca **Añadir documento**, luego **Escanear documento**, y escanea las dos caras.
 2. Al guardarla, toca **Añadir vencimiento (opcional)** y elige el 31 de diciembre del año de vigencia que dice tu credencial. Si Amano te propone una fecha, compárala con la credencial antes de tocar **Usar esta fecha**; si no coincide, toca **Elegir otra**.
-3. Activa **Recordarme** y elige cuándo: **6 meses antes**, **3 meses antes**, **1 mes antes** o **El día del vencimiento**. Puedes marcar varios.
+3. **Recordarme** se activa solo, con **6 meses antes**, **3 meses antes** y **1 mes antes** marcados. Toca una opción para quitarla o añadirla, como **El día del vencimiento**.
 4. Toca **Guardar**.
 
 Para la credencial, el aviso de **6 meses antes** te da tiempo de sacar cita y de recibir la nueva antes de que venza la tuya.
