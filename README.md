@@ -17,6 +17,11 @@ Each sitemap `lastmod` comes from git: today for a page with uncommitted
 changes, otherwise the day of the last commit that touched it. Build and commit
 on the same day. GitHub Pages publishes the whole repository, so anything
 committed here is public.
+
+Pages load nothing from other sites. The fonts (Fraunces and Instrument
+Sans, under the SIL Open Font License) are served from `assets/fonts/`; the
+privacy page says the site uses no third parties beyond GitHub's hosting, so
+never link Google Fonts or any other outside script, style or font again.
 ## Guides
 
 Each guide is one Markdown file in `src/guides/<lang>/`, published under
