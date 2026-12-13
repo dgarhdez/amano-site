@@ -37,13 +37,13 @@ El trámite no cuesta nada: “Recuerda que todos los trámites son GRATUITOS”
 Amano no consulta los datos del INE: la fecha la pones tú. Si no usas Amano, [Aviso antes de que venza tu INE](/mx/herramientas/aviso-vencimiento-ine/) hace en tu navegador un archivo con los avisos para tu calendario.
 
 1. Guarda tu credencial: toca **Añadir documento**, luego **Escanear documento**, y escanea las dos caras.
-2. Al guardarla, toca **Añadir caducidad (opcional)** y elige el 31 de diciembre del año de vigencia que dice tu credencial. Si Amano te propone una fecha, compárala con la credencial antes de tocar **Usar esta fecha**; si no coincide, toca **Elegir otra**.
-3. Activa **Recordarme** y elige cuándo: **6 meses antes**, **3 meses antes**, **1 mes antes** o **El día de caducidad**. Puedes marcar varios.
+2. Al guardarla, toca **Añadir vencimiento (opcional)** y elige el 31 de diciembre del año de vigencia que dice tu credencial. Si Amano te propone una fecha, compárala con la credencial antes de tocar **Usar esta fecha**; si no coincide, toca **Elegir otra**.
+3. Activa **Recordarme** y elige cuándo: **6 meses antes**, **3 meses antes**, **1 mes antes** o **El día del vencimiento**. Puedes marcar varios.
 4. Toca **Guardar**.
 
 Para la credencial, el aviso de **6 meses antes** te da tiempo de sacar cita y de recibir la nueva antes de que venza la tuya.
 
-Si la credencial ya estaba en Amano, ábrela, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano.
+Si la credencial ya estaba en Amano, ábrela, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de vencimiento** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano.
 
 ## Fuentes
 
