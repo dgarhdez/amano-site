@@ -5,7 +5,7 @@ query: firmar pdf en iphone
 published: 2026-12-13
 updated: 2026-12-13
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27 · Código Fiscal y páginas del SAT consultados el 13 de diciembre de 2026
-related: convertir-fotos-pdf-iphone escanear-documentos-iphone
+related: llenar-firmar-pdf-iphone convertir-fotos-pdf-iphone escanear-documentos-iphone
 ---
 
 No necesitas una suscripción para firmar un PDF en el iPhone. La app **Vista Previa** de Apple y **Marcado** agregan una firma hecha con el dedo, sin costo. Amano firma una copia: haces tu firma una vez, la colocas en la página y compartes un PDF firmado, mientras tu original no cambia.
@@ -56,7 +56,7 @@ La copia es un PDF nuevo. Cada página se convierte en una imagen con tu firma e
 
 ### Si es un formulario
 
-Abre el documento y toca **Llenar y firmar**. Amano te lleva por los campos uno por uno, pone tu firma guardada en la línea de firma y guarda una copia llenada junto al original, que no cambia. Al terminar, toca **Compartir copia llenada**: la copia sale no editable, con tus respuestas como parte de la página, salvo que actives **Mantener los campos editables**.
+Abre el documento y toca **Llenar y firmar**. Amano te lleva por los campos uno por uno, pone tu firma guardada en la línea de firma y guarda una copia llenada junto al original, que no cambia. Al terminar, toca **Compartir copia llenada**: la copia sale no editable, con tus respuestas como parte de la página, salvo que actives **Mantener los campos editables**. [Cómo llenar y firmar un PDF en el iPhone](/mx/guias/llenar-firmar-pdf-iphone/) tiene todos los pasos.
 
 ## Qué no hace Amano
 
