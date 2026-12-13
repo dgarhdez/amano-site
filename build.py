@@ -688,7 +688,7 @@ def page(key):
     <span>
       <a href="{BASE}privacy/">{s['privacy']}</a>
       <a href="{BASE}terms/">{s['terms']}</a>
-      <a href="{BASE}support/">{s['support']}</a>{guides_link(key)}
+      <a href="{BASE}support/">{s['support']}</a>{guides_link(key)}{tools_link(key)}
       <a href="https://apps.apple.com/app/apple-store/id6809212902?action=write-review">{s['review']}</a>
       <a href="{store}">{s['store']}</a>
     </span>
@@ -705,7 +705,7 @@ def page(key):
 # starts with a header between two --- lines: title, description, query (the
 # search it answers), published, updated, checked (shown under the title: what
 # was really checked) and related (slugs). The body takes ## and ### headings,
-# paragraphs, - and 1. lists, > notes, **bold** and [links](/path/). Blocks are
+# paragraphs, - and 1. lists, > notes, **bold**, `code` and [links](/path/). Blocks are
 # separated by blank lines; the first paragraph answers the search. Every
 # guide lists at least one related guide once its language has two.
 GUIDE_TEXT = {
@@ -829,6 +829,7 @@ def slugify(text):
 def inline(text):
     text = html.escape(text, quote=False)
     text = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", text)
+    text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', text)
 
 def markdown(source):
@@ -871,14 +872,14 @@ def long_date(lang, iso):
     t = GUIDE_TEXT[lang]
     return t["date"].format(d=day.day, m=t["months"][day.month - 1], y=day.year)
 
-def guide_head(lang, title, desc, url, kind, jsonld, alternates=""):
+def guide_head(lang, title, desc, url, kind, jsonld, alternates="", tool=False):
     root = "../" * url[len(BASE):].count("/")
     return f"""<!doctype html>
 <html lang="{LOCALES[lang][1]}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{title} · Amano</title>
+{TOOL_CSP if tool else ""}<title>{title} · Amano</title>
 <meta name="description" content="{desc}">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
 <link rel="canonical" href="{url}">
@@ -893,7 +894,7 @@ def guide_head(lang, title, desc, url, kind, jsonld, alternates=""):
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
 <link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 {"".join(f'<script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>' for block in jsonld)}
-<style>{GUIDE_STYLE}</style>
+<style>{GUIDE_STYLE + (TOOL_STYLE if tool else "")}</style>
 </head>
 <body>
 <div class="wrap">
@@ -917,7 +918,7 @@ def guide_foot(lang):
     <span>
       <a href="{BASE}privacy/">{s['privacy']}</a>
       <a href="{BASE}terms/">{s['terms']}</a>
-      <a href="{BASE}support/">{s['support']}</a>{guides_link(lang)}
+      <a href="{BASE}support/">{s['support']}</a>{guides_link(lang)}{tools_link(lang)}
       <a href="{guide_store(lang)}">{s['store']}</a>
     </span>
     {calpaper_line(lang)}
@@ -987,6 +988,117 @@ def hub_page(lang, guides):
   </main>
 """ + guide_foot(lang)
 
+# Tools: small jobs that run entirely in the browser (the owner, 13 Dec 2026).
+# A source is src/tools/<lang>/<slug>.md, a guide's header plus "script" (the
+# file in assets/tools/ it runs), with a {{tool}} line where
+# src/tools/<lang>/<slug>.ui.html goes. Every tool page carries TOOL_CSP:
+# connect-src 'none' blocks every request its script could make, so what
+# people pick stays on their device; check-site checks it's there.
+TOOL_CSP = ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; '
+            'style-src \'self\' \'unsafe-inline\'; img-src \'self\' blob: data:; font-src \'self\'; '
+            'connect-src \'none\'; form-action \'none\'; base-uri \'none\'">\n')
+
+TOOL_TEXT = {
+    "en": dict(folder="tools/", nav="Tools", title="Tools for your documents",
+               desc="Small tools for your documents that work in your browser. Nothing you pick is uploaded."),
+    "mx": dict(folder="mx/herramientas/", nav="Herramientas", title="Herramientas para tus documentos",
+               desc="Herramientas para tus documentos que funcionan en tu navegador. Nada de lo que eliges se sube."),
+}
+
+TOOL_STYLE = """
+  .tool { background: var(--card); border-radius: var(--radius); padding: 22px 24px; margin: 0 0 30px; }
+  .tool .pick { display: inline-block; background: var(--navy); color: #fff; font-weight: 600; border-radius: 12px;
+    padding: 12px 18px; cursor: pointer; }
+  .tool .pick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .tool .pick:focus-within { outline: 3px solid var(--link); outline-offset: 3px; }
+  .tool .hint, .tool .status { font-size: 15px; color: var(--muted); margin: 10px 0 0; }
+  .tool .thumbs { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 8px; }
+  .tool .thumbs li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; margin: 0; }
+  .tool .thumbs img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; background: #E6EAF0; }
+  .tool .thumbs span { flex: 1 1 160px; overflow-wrap: anywhere; }
+  .tool button, .tool .button { font: inherit; font-size: 15px; border: 1px solid rgba(16, 23, 34, 0.18);
+    background: #fff; color: var(--ink); border-radius: 10px; padding: 6px 12px; cursor: pointer; text-decoration: none; }
+  .tool button:disabled { opacity: 0.4; cursor: default; }
+  .tool .opts { border: 0; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .tool .opts legend { font-weight: 600; margin-bottom: 6px; }
+  .tool .name { display: block; margin: 16px 0 0; font-weight: 600; }
+  .tool .name input { display: block; font: inherit; font-weight: 400; margin-top: 6px; padding: 8px 10px;
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 10px; width: 100%; max-width: 320px; }
+  .tool .make, .tool .result .button { background: var(--navy); color: #fff; border-color: var(--navy);
+    font-weight: 600; padding: 12px 18px; margin-top: 18px; display: inline-block; }
+  .tool .result { margin: 6px 0 0; }
+  article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
+"""
+
+def read_tool(path):
+    meta = read_guide(path)
+    ui = path.with_suffix(".ui.html").read_text().strip()
+    if meta["body"].count("<p>{{tool}}</p>") != 1:
+        sys.exit(f"{path.name}: needs one {{{{tool}}}} line")
+    meta["body"] = meta["body"].replace("<p>{{tool}}</p>", ui)
+    return meta
+
+def tool_alternates(tool):
+    group = {lang: tools[slug] for lang, tools in TOOLS.items() for slug in tools
+             if tools[slug]["script"] == tool["script"]}
+    if len(group) < 2:
+        return ""
+    lines = []
+    for lang, other in group.items():
+        hreflangs = LOCALES[lang][2]
+        for hreflang in (hreflangs if isinstance(hreflangs, tuple) else (hreflangs,)):
+            lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{TOOL_TEXT[lang]["folder"]}{other["slug"]}/">')
+    if "en" in group:
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}{TOOL_TEXT["en"]["folder"]}{group["en"]["slug"]}/">')
+    return "\n".join(lines) + "\n"
+
+def tool_page(lang, tool):
+    t, g = TOOL_TEXT[lang], GUIDE_TEXT[lang]
+    hub = BASE + t["folder"]
+    url = hub + tool["slug"] + "/"
+    root = "../" * url[len(BASE):].count("/")
+    app = {"@context": "https://schema.org", "@type": "WebApplication", "name": tool["title"],
+           "description": tool["description"], "url": url, "inLanguage": LOCALES[lang][1],
+           "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any",
+           "browserRequirements": "Requires JavaScript", "isAccessibleForFree": True,
+           "datePublished": tool["published"], "dateModified": tool["updated"]}
+    crumbs_ld, crumbs = breadcrumbs(lang, [(g["home"], BASE + LOCALES[lang][0]), (t["nav"], hub), (tool["title"], url)])
+    guides = GUIDES[lang]
+    related = "".join(f'<li><a href="{BASE}{g["folder"]}{slug}/">{guides[slug]["title"]}</a></li>' for slug in tool["related"])
+    if related:
+        related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{g["related"]}</h2><ul>{related}</ul></nav>'
+    return guide_head(lang, tool["title"], tool["description"], url, "website", [app, crumbs_ld],
+                      tool_alternates(tool), tool=True) + f"""  <main id="main">
+    {crumbs}
+    <article>
+      <h1>{tool['title']}</h1>
+      <p class="checked">{tool['checked']} · {g['updated']} <time datetime="{tool['updated']}">{long_date(lang, tool['updated'])}</time></p>
+{tool['body']}
+    </article>
+    {app_card(lang, root)}
+    {related}
+  </main>
+  <script src="{root}assets/tools/{tool['script']}.js" defer></script>
+""" + guide_foot(lang)
+
+def tool_hub(lang, tools):
+    t, g = TOOL_TEXT[lang], GUIDE_TEXT[lang]
+    url = BASE + t["folder"]
+    crumbs_ld, crumbs = breadcrumbs(lang, [(g["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
+    items = "".join(f'<li><a href="{url}{tool["slug"]}/">{tool["title"]}<span>{tool["description"]}</span></a></li>'
+                    for tool in tools)
+    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld]) + f"""  <main id="main" class="hub">
+    {crumbs}
+    <h1>{t['title']}</h1>
+    <p class="lede">{t['desc']}</p>
+    <ul>{items}</ul>
+    {app_card(lang, "../" * url[len(BASE):].count("/"))}
+  </main>
+""" + guide_foot(lang)
+
+def tools_link(key):
+    return f'\n      <a href="{BASE}{TOOL_TEXT[key]["folder"]}">{TOOL_TEXT[key]["nav"]}</a>' if key in TOOL_TEXT else ""
+
 urls = []
 for key, (folder, _, _, _, _) in LOCALES.items():
     dest = ROOT / folder / "index.html" if folder else ROOT / "index.html"
@@ -1022,6 +1134,26 @@ for lang, t in GUIDE_TEXT.items():
     urls.append(BASE + t["folder"])
     modified[urls[-1]] = max(g["updated"] for g in ordered)
     print("wrote", (ROOT / t["folder"] / "index.html").relative_to(ROOT))
+
+TOOLS = {lang: {path.stem: read_tool(path) for path in sorted((ROOT / "src" / "tools" / lang).glob("*.md"))}
+         for lang in TOOL_TEXT}
+for lang, t in TOOL_TEXT.items():
+    tools = sorted(TOOLS[lang].values(), key=lambda tool: (tool["published"], tool["title"]))
+    for tool in tools:
+        missing = [slug for slug in tool["related"] if slug not in GUIDES[lang]]
+        if missing or not (ROOT / "assets" / "tools" / f"{tool['script']}.js").exists():
+            sys.exit(f"{tool['slug']}: missing guides {missing} or script {tool['script']}.js")
+        dest = ROOT / t["folder"] / tool["slug"] / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(tool_page(lang, tool))
+        urls.append(BASE + t["folder"] + tool["slug"] + "/")
+        modified[urls[-1]] = tool["updated"]
+        print("wrote", dest.relative_to(ROOT))
+    if tools:
+        (ROOT / t["folder"] / "index.html").write_text(tool_hub(lang, tools))
+        urls.append(BASE + t["folder"])
+        modified[urls[-1]] = max(tool["updated"] for tool in tools)
+        print("wrote", (ROOT / t["folder"] / "index.html").relative_to(ROOT))
 
 # Hand-edited pages: (path, llms.txt title, what it answers).
 EXTRAS = [
@@ -1076,6 +1208,10 @@ llms = [
         "", f"## Guides: {LANG_NAMES[lang]}", "",
         *(f"- [{g['title']}]({BASE}{GUIDE_TEXT[lang]['folder']}{g['slug']}/): {g['description']}"
           for g in sorted(guides.values(), key=lambda g: (g["published"], g["title"])))]),
+    *(line for lang, tools in TOOLS.items() if tools for line in [
+        "", f"## Tools: {LANG_NAMES[lang]} (they run in the browser and upload nothing)", "",
+        *(f"- [{tool['title']}]({BASE}{TOOL_TEXT[lang]['folder']}{tool['slug']}/): {tool['description']}"
+          for tool in sorted(tools.values(), key=lambda tool: (tool["published"], tool["title"])))]),
     "",
     "## App",
     "",

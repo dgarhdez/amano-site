@@ -46,6 +46,23 @@ Rules for every guide:
   `ct=guide-<lang>`.
 - Pictures only from real screens of the current version.
 
+## Tools
+
+A tool is a small job that runs entirely in the browser, such as photos to
+one PDF. Its page is `src/tools/<lang>/<slug>.md` (a guide's header plus
+`script`, with a `{{tool}}` line where `<slug>.ui.html`, the localized form,
+goes), and its code is `assets/tools/<script>.js`, shared by every language.
+Tools are published under `/tools/` and `/mx/herramientas/` (`TOOL_TEXT` in
+`build.py`).
+
+- A tool never uploads what people pick. Every tool page carries a
+  Content-Security-Policy with `connect-src 'none'`, so the browser blocks any
+  request its script might make; check-site stops on a tool page without it,
+  and on any script from another site.
+- No libraries from other sites; if one is ever needed, it is copied into
+  `assets/`, like the fonts.
+- The "checked" line says where the tool was really tried.
+
 `scripts/check-site.py` runs at the end of every build and stops on a broken
 link, a page missing from the sitemap, a guide without its "checked" line or
 a related guide, and the other checks listed at its top.

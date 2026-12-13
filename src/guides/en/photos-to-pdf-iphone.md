@@ -70,7 +70,7 @@ Since iOS 26, iPhone has a **Preview** app. It opens files from the Files app; p
 
 ## What about PDF converter websites?
 
-They work, but they receive your files to convert them. For an ID, a pay stub or a lease, it's better to do it on your phone.
+They work, but they receive your files to convert them. For an ID, a pay stub or a lease, it's better to do it on your phone. If you'd rather use a website, [Photos to PDF](/tools/photos-to-pdf/) makes the PDF in your browser and uploads nothing.
 
 ## What it costs
 
