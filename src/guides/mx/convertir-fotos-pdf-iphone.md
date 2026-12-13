@@ -74,7 +74,7 @@ Funcionan, pero reciben tus archivos para convertirlos. Para tu INE, un recibo d
 
 ## Cuánto cuesta
 
-Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: lo compras en la app después de un recorrido corto, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
+Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: lo compras en la app después de unas cuantas preguntas sobre cómo lo vas a usar, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 

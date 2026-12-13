@@ -55,7 +55,7 @@ When someone asks for a copy of your ID, you can mark the copy with who it's for
 
 ## What it costs
 
-Preview and Notes come free with iPhone. Amano has no account and no subscription: you buy it in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Preview and Notes come free with iPhone. Amano has no account and no subscription: you buy it in the app after a few questions about how you'll use it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

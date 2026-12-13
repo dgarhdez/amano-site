@@ -67,7 +67,7 @@ It depends on the document and on where you are. Some documents accept a drawn s
 
 ## What it costs
 
-Preview and Markup come free with iPhone. Amano has no account and no subscription: you buy it in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Preview and Markup come free with iPhone. Amano has no account and no subscription: you buy it in the app after a few questions about how you'll use it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

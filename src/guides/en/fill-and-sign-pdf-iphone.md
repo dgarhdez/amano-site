@@ -87,7 +87,7 @@ It depends on the document and on where you are. Some forms accept a drawn signa
 
 ## What it costs
 
-Preview comes free with iPhone. In Amano, filling forms is part of Amano Unlimited. There's no account and no subscription: you buy Amano in the app after a short tour, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
+Preview comes free with iPhone. In Amano, filling forms is part of Amano Unlimited. There's no account and no subscription: you buy Amano in the app after a few questions about how you'll use it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

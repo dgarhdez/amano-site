@@ -45,7 +45,7 @@ Después:
 - **Pones un aviso antes de que venza.** Al guardar, toca **Añadir vencimiento (opcional)**. Para la credencial para votar, mira [¿Cuándo vence tu INE?](/mx/guias/cuando-vence-ine/).
 - **Mandas una copia, no el original.** Abre el documento y toca **Compartir**. En **Archivos y páginas que incluir** quita lo que no te piden, toca **Añadir marca de agua** si quieres que la copia diga para quién es y para qué, y toca **Compartir copia**. Se envía una copia en PDF y el documento guardado no cambia.
 
-Amano se compra una sola vez en la app, después de un recorrido corto, sin suscripción, y ese pago incluye escanear y guardar tus documentos.
+Amano se compra una sola vez en la app, después de unas cuantas preguntas sobre cómo lo vas a usar, sin suscripción, y ese pago incluye escanear y guardar tus documentos.
 
 ## Cómo escanear tu INE
 

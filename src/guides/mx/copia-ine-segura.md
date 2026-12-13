@@ -52,7 +52,7 @@ Si no tienes Amano, [Marca de agua para la copia de tu INE](/mx/herramientas/mar
 
 ## Cuánto cuesta
 
-Amano no tiene cuenta ni suscripción: lo compras en la app después de un recorrido corto, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
+Amano no tiene cuenta ni suscripción: lo compras en la app después de unas cuantas preguntas sobre cómo lo vas a usar, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 

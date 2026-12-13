@@ -89,7 +89,7 @@ Depende del documento y de quién lo recibe. Algunos aceptan una firma dibujada;
 
 ## Cuánto cuesta
 
-Vista Previa viene con el iPhone, sin costo. En Amano, llenar formularios es parte de Amano Unlimited. No hay cuenta ni suscripción: compras Amano en la app después de un recorrido corto, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
+Vista Previa viene con el iPhone, sin costo. En Amano, llenar formularios es parte de Amano Unlimited. No hay cuenta ni suscripción: compras Amano en la app después de unas cuantas preguntas sobre cómo lo vas a usar, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 
