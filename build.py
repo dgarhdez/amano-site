@@ -42,7 +42,7 @@ S = {
     getapp="Get the app",
     h1="Scan, sign and share. <em>Privately.</em>",
     lede="Scan paper into a clean PDF, sign the copy you send, and share only the pages needed, marked with what they’re for. Your original never changes.",
-    ctanote="Try every feature free for 7 days. Then pay <strong>€7.99</strong> once (price may vary by country) to unlock it for life. Check your price in the app. No subscription or automatic charge.",
+    ctanote="Try every feature free for 7 days, with no automatic charge. Then <strong>pay once. No subscription.</strong> The App Store shows your price before you buy.",
     figcap="Thirty-five seconds: three photos become one PDF, watermarked, shared.",
     f1h="Private by design", f1p="No Amano account needed. Keep your documents on your iPhone or iPad, and enable personal iCloud backup if you want it. You can lock Amano with Face&nbsp;ID.",
     f2h="Keep track of renewal dates", f2p="Amano looks for expiry dates when you save a document. Check the suggested date and set a reminder for your passport, permit or policy.",
@@ -52,7 +52,7 @@ S = {
     f6h="Review before you share", f6p="Choose the pages and files to include, check your watermark or signature, then share the copy. Your original stays unchanged.",
     ph2="Your documents stay yours.",
     pp="Your document contents stay on your device or in your own iCloud. RevenueCat processes purchase information to unlock Unlimited, restore purchases and measure sales. Apple Ads attribution helps measure ad performance.",
-    price="7 days free &middot; €7.99 once (price may vary by country) &middot; no subscription",
+    price="7 days free &middot; pay once &middot; no subscription",
     made="made by M&amp;D in Madrid", privacy="Privacy", terms="Terms", support="Support", review="Write a review", heroalt="Amano document vault with private folders and search on iPhone", tagfree="Included in your 7-day trial", tagunl="Included in your 7-day trial", alsoh="Also in Amano", freeh="Copy key details without retyping", freep="Extract useful details from a document, then copy one item or everything at once. Check the results against the original before using them. Requires a supported iPhone with Apple Intelligence enabled and its on-device model downloaded and ready.", store="App&nbsp;Store",
     videolabel="Amano turning three photos into one watermarked PDF and sharing it",
     shotsh2="A look inside",
@@ -580,7 +580,7 @@ def page(key):
         for number, (scene, heading, body) in enumerate(STORY[key], 1))
     faqs = "".join(f"<details><summary>{q}</summary><p>{a}</p></details>" for q, a in s["faq"])
     trial = {
-        "en": ("Seven days, every feature.", "Try Amano with no document or folder limit. Your saved documents remain viewable after the trial. Nothing is charged automatically.", "€7.99", "One payment for lifetime access. Price may vary by country; check the app before purchase."),
+        "en": ("Seven days, every feature.", "Try Amano with no document or folder limit. Your saved documents remain viewable after the trial. Nothing is charged automatically.", "Pay once.", "No subscription. One payment for lifetime access; the App Store shows the price in your currency before you buy."),
         "es": ("Siete días, todas las funciones.", "Prueba Amano sin límite de documentos ni carpetas. Al terminar, puedes seguir viendo los documentos guardados. No hay cobro automático.", "7,99 €", "Un solo pago para usar Amano para siempre. El precio puede variar según el país; consúltalo en la app antes de comprar."),
         "mx": ("Siete días, todas las funciones.", "Prueba Amano sin límite de documentos ni carpetas. Al terminar, puedes seguir viendo los documentos que guardaste. No hay cobro automático.", "$149 MXN", "Un solo pago para usar Amano para siempre. Consulta tu precio en la app antes de comprar."),
         "fr": ("Sept jours, toutes les fonctions.", "Essaie Amano sans limite de documents ni de dossiers. Tes documents restent consultables après l’essai. Aucun prélèvement automatique.", "7,99 €", "Un seul paiement pour un accès à vie. Le prix peut varier selon le pays ; vérifie-le dans l’app avant l’achat."),
