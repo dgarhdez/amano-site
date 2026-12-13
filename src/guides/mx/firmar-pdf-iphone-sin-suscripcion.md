@@ -32,7 +32,11 @@ Vista Previa firma el archivo que abres. Amano firma una copia: el documento que
 
 ### Haz tu firma una vez
 
-La primera vez que tocas **Añadir firma**, toca **Dibujar firma**, firma sobre la línea y toca **Listo**, o toca **Escribir** y pon tu nombre. Después toca **Guardar**. Tu firma se queda en este iPhone: no se sincroniza con iCloud ni entra en el respaldo del iPhone, así que en otro iPhone tendrás que hacerla de nuevo. Solo se agrega a las copias que decides compartir.
+Puedes hacerla antes de necesitarla: en el inicio de Amano, toca el botón **Ajustes** y, en **Firma**, toca **Añadir tu firma**. O hazla la primera vez que firmes una copia, al tocar **Añadir firma**. En los dos casos, toca **Dibujar firma**, firma sobre la línea y toca **Listo**, o toca **Escribir** y pon tu nombre. Después toca **Guardar**.
+
+Tu firma se queda en este iPhone: no se sincroniza con iCloud ni entra en el respaldo del iPhone, así que en otro iPhone tendrás que hacerla de nuevo. Solo se agrega a las copias que decides compartir.
+
+Para cambiarla, toca **Reemplazar firma** en Ajustes, o **Editar firma** mientras la colocas en una copia. Las copias que ya compartiste no cambian. Para borrarla, toca **Eliminar firma** en Ajustes.
 
 ### Guarda el PDF en Amano
 
