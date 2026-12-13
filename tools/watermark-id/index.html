@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; font-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+<title>Watermark a copy of your ID with who it's for, in your browser · Amano</title>
+<meta name="description" content="Write a note like “For the lease application only” across a photo of your ID, in your browser. Nothing is uploaded. Save it as a PDF or an image.">
+<meta name="apple-itunes-app" content="app-id=6809212902">
+<link rel="canonical" href="https://getamano.app/tools/watermark-id/">
+<link rel="alternate" hreflang="en" href="https://getamano.app/tools/watermark-id/">
+<link rel="alternate" hreflang="es-MX" href="https://getamano.app/mx/herramientas/marca-de-agua-ine/">
+<link rel="alternate" hreflang="es" href="https://getamano.app/mx/herramientas/marca-de-agua-ine/">
+<link rel="alternate" hreflang="x-default" href="https://getamano.app/tools/watermark-id/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amano">
+<meta property="og:title" content="Watermark a copy of your ID with who it's for, in your browser">
+<meta property="og:description" content="Write a note like “For the lease application only” across a photo of your ID, in your browser. Nothing is uploaded. Save it as a PDF or an image.">
+<meta property="og:url" content="https://getamano.app/tools/watermark-id/">
+<meta property="og:image" content="https://getamano.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Watermark a copy of your ID with who it's for, in your browser", "description": "Write a note like “For the lease application only” across a photo of your ID, in your browser. Nothing is uploaded. Save it as a PDF or an image.", "url": "https://getamano.app/tools/watermark-id/", "inLanguage": "en", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any", "browserRequirements": "Requires JavaScript", "isAccessibleForFree": true, "datePublished": "2026-12-13", "dateModified": "2026-12-13"}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Amano", "item": "https://getamano.app/"}, {"@type": "ListItem", "position": 2, "name": "Tools", "item": "https://getamano.app/tools/"}, {"@type": "ListItem", "position": 3, "name": "Watermark a copy of your ID with who it's for, in your browser", "item": "https://getamano.app/tools/watermark-id/"}]}</script>
+<style>
+  :root {
+    --paper: #F4F6F9; --card: #FFFFFF; --navy: #193B70; --deep: #101722;
+    --ink: #1D2939; --muted: #637084; --link: #275CA5; --radius: 16px;
+    --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --body: "Instrument Sans", -apple-system, "Helvetica Neue", sans-serif;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--body);
+    font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
+  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+    font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
+  .badge { display: block; height: 40px; width: auto; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  main { max-width: 700px; margin: 0 auto; padding: 26px 0 56px; }
+  .crumbs { font-size: 14px; color: var(--muted); }
+  .crumbs a { color: var(--link); text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100; font-weight: 560;
+    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
+    margin: 14px 0 12px; }
+  .checked { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .answer { font-size: 20px; line-height: 1.55; background: var(--card); border-radius: var(--radius);
+    padding: 22px 24px; margin: 0 0 30px; text-wrap: pretty; }
+  article h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100; font-weight: 600;
+    font-size: clamp(24px, 3.6vw, 30px); line-height: 1.2; text-wrap: balance; margin: 44px 0 12px; }
+  article h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; }
+  article p, article ul, article ol { margin: 0 0 16px; text-wrap: pretty; }
+  article ul, article ol { padding-left: 24px; }
+  article li { margin: 6px 0; }
+  article a, .hub a { color: var(--link); text-underline-offset: 3px; }
+  article strong { font-weight: 600; color: var(--deep); }
+  .note { background: rgba(25, 59, 112, 0.07); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
+  .app { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; background: var(--deep);
+    color: #EEF2F8; border-radius: 22px; padding: 26px; margin: 52px 0 0; }
+  .app img.icon { width: 64px; height: 64px; border-radius: 15px; grid-row: span 2; }
+  .app h2 { font-family: var(--display); font-weight: 600; font-size: 24px; color: #F4F6F9; margin: 0; }
+  .app p { color: #ABB7C8; font-size: 16px; margin: 0; }
+  .app .store { grid-column: 1 / -1; margin-top: 14px; }
+  .app .store img { height: 48px; width: auto; display: block; }
+  .related { margin-top: 44px; }
+  .related h2, .hub h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0 14px; }
+  .related ul, .hub ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+  .related a, .hub li a { display: block; background: var(--card); border-radius: var(--radius); padding: 18px 22px;
+    font-weight: 600; color: var(--ink); text-decoration: none; }
+  .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
+  .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  .table { overflow-x: auto; margin: 0 0 18px; }
+  article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
+    border-radius: var(--radius); }
+  article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid rgba(16, 23, 34, 0.08); }
+  article th { font-weight: 600; }
+  article tr:last-child td { border-bottom: 0; }
+  footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
+  footer a.mail { margin-left: 0; color: #ABB7C8; }
+  footer a:hover { text-decoration: underline; }
+  footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
+  footer .also a { margin: 0; }
+  @media (max-width: 480px) { .app { grid-template-columns: 1fr; } .app img.icon { grid-row: auto; }
+    footer a { margin: 0 14px 0 0; } }
+
+  .tool { background: var(--card); border-radius: var(--radius); padding: 22px 24px; margin: 0 0 30px; }
+  .tool .pick { display: inline-block; background: var(--navy); color: #fff; font-weight: 600; border-radius: 12px;
+    padding: 12px 18px; cursor: pointer; }
+  .tool .pick input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+  .tool .pick:focus-within { outline: 3px solid var(--link); outline-offset: 3px; }
+  .tool .hint, .tool .status { font-size: 15px; color: var(--muted); margin: 10px 0 0; }
+  .tool .thumbs { list-style: none; padding: 0; margin: 16px 0; display: grid; gap: 8px; }
+  .tool .thumbs li { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; font-size: 15px; margin: 0; }
+  .tool .thumbs img { width: 56px; height: 56px; object-fit: cover; border-radius: 8px; background: #E6EAF0; }
+  .tool .thumbs span { flex: 1 1 160px; overflow-wrap: anywhere; }
+  .tool button, .tool .button { font: inherit; font-size: 15px; border: 1px solid rgba(16, 23, 34, 0.18);
+    background: #fff; color: var(--ink); border-radius: 10px; padding: 6px 12px; cursor: pointer; text-decoration: none; }
+  .tool button:disabled { opacity: 0.4; cursor: default; }
+  .tool .opts { border: 0; padding: 0; margin: 18px 0 0; display: flex; flex-wrap: wrap; gap: 6px 18px; }
+  .tool .opts legend { font-weight: 600; margin-bottom: 6px; }
+  .tool .name { display: block; margin: 16px 0 0; font-weight: 600; }
+  .tool .name input { display: block; font: inherit; font-weight: 400; margin-top: 6px; padding: 8px 10px;
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 10px; width: 100%; max-width: 320px; }
+  .tool .make, .tool .result .button { background: var(--navy); color: #fff; border-color: var(--navy);
+    font-weight: 600; padding: 12px 18px; margin-top: 18px; display: inline-block; }
+  .tool .result { margin: 6px 0 0; }
+  .tool .check { display: block; margin: 12px 0 0; }
+  .tool .name input.wide { max-width: 100%; }
+  .tool .preview { display: block; max-width: 100%; height: auto; margin: 16px 0 0; border-radius: 10px; }
+  .tool [hidden] { display: none !important; }
+  article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="wordmark" href="https://getamano.app/">amano</a>
+    <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8" aria-label="Get the app"><img class="badge" src="../../assets/badges/en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://getamano.app/">Amano</a> › <a href="https://getamano.app/tools/">Tools</a></nav>
+    <article>
+      <h1>Watermark a copy of your ID with who it's for, in your browser</h1>
+      <p class="checked">Checked in Chrome on a Mac on 13 December 2026 · Updated <time datetime="2026-12-13">13 December 2026</time></p>
+<p class="answer">Type who the copy is for and why, and this page writes it across the photo of your ID, repeated at an angle, then saves a PDF or an image. It runs in your browser: your photo isn't uploaded, and the page's security policy stops it from connecting anywhere.</p>
+<section class="tool">
+  <label class="pick"><input type="file" id="tool-files" accept="image/*" multiple> Choose photos of your ID</label>
+  <p class="hint">The front and the back, for example. Each photo becomes one page of the PDF.</p>
+  <ol class="thumbs" id="tool-list"></ol>
+  <label class="name">Who it's for and why <input id="tool-note" class="wide" maxlength="120" placeholder="For the lease application at 12 Oak St only" autocomplete="off"></label>
+  <label class="check"><input type="checkbox" id="tool-date"> Add today's date</label>
+  <canvas id="tool-preview" class="preview" hidden></canvas>
+  <button id="tool-make-pdf" class="make" type="button" disabled>Make the PDF</button>
+  <button id="tool-make-image" class="make" type="button" hidden>Make an image</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Save</a> <button id="tool-share" type="button" hidden>Share</button></p>
+  <noscript><p class="note">This tool works in your browser, so it needs JavaScript. Without it, Amano does the same on your iPhone: see <a href="/guides/watermark-id-copy-iphone/">How to watermark a PDF on iPhone and send a copy of your ID safely</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"up": "Move up", "down": "Move down", "remove": "Remove", "none": "Choose at least one photo.", "noNote": "Type who the copy is for and why.", "making": "Making the copy…", "madePdf": "Your copy is ready: a PDF of {pages} pages.", "madePdf1": "Your copy is ready: a PDF of 1 page.", "madeImage": "Your copy is ready: a JPEG image.", "unreadable": "This browser can't read {name}. If it's a HEIC photo, try Safari, or save it as a JPEG first.", "sent": "Sent {date}", "fallback": "id-copy"}</script>
+</section>
+<h2 id="before-you-send-it">Before you send it</h2>
+<p>Check who's asking and whether they need a copy at all. The FTC warns that rental scammers ask for "a picture of your driver's license" along with other personal details, and that "Until you've agreed to rent a place, a landlord doesn't need your Social Security number, credit score, or other sensitive information." <a href="/guides/watermark-id-copy-iphone/">How to watermark a PDF on iPhone and send a copy of your ID safely</a> has more.</p>
+<h2 id="what-the-watermark-does-and-doesn-t">What the watermark does, and doesn't</h2>
+<ul><li>The note is drawn into the picture itself, repeated across it, so it isn't a separate layer of the file.</li><li>It doesn't stop anyone from copying the image or using it. It puts in writing who you gave it to and why.</li><li>Name the recipient and the purpose, such as "For Riverside Dental new-patient records only", so the copy doesn't fit any other use.</li></ul>
+<h2 id="your-photo-stays-in-your-browser">Your photo stays in your browser</h2>
+<p>This page loads only getamano.app's own files. Its Content-Security-Policy includes <code>connect-src 'none'</code>, which tells your browser to block any request the page's script might try to make, so your photo and the copy stay in this browser tab until you save or share them. You can see the policy in your browser's developer tools.</p>
+<h2 id="on-iphone-amano">On iPhone: Amano</h2>
+<p>Amano does the same on your iPhone, with the same kind of note across the page, and keeps your ID encrypted in the app. Open the document, tap <strong>Share</strong>, then <strong>Add watermark</strong>, and send the copy with <strong>Share copy</strong>. Your saved ID doesn't change.</p>
+    </article>
+    <aside class="app">
+      <img class="icon" src="../../assets/apple-touch-icon.png" alt="" width="64" height="64">
+      <h2>Amano</h2>
+      <p>Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once. Try every feature for 7 days, with no automatic charge.</p>
+      <a class="store" href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8"><img src="../../assets/badges/en.svg" alt="Download on the App Store" width="144" height="48"></a>
+    </aside>
+    <nav class="related" aria-labelledby="related"><h2 id="related">Related guides</h2><ul><li><a href="https://getamano.app/guides/watermark-id-copy-iphone/">Watermark your ID copy before you send it: iPhone steps</a></li><li><a href="https://getamano.app/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone, no app needed</a></li></ul></nav>
+  </main>
+  <script src="../../assets/tools/pdf.js" defer></script>
+  <script src="../../assets/tools/watermark-id.js" defer></script>
+</div>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Amano &middot; made by M&amp;D in Madrid &middot; <a class="mail" href="mailto:dani@getamano.app">dani@getamano.app</a></span>
+    <span>
+      <a href="https://getamano.app/privacy/">Privacy</a>
+      <a href="https://getamano.app/terms/">Terms</a>
+      <a href="https://getamano.app/support/">Support</a>
+      <a href="https://getamano.app/guides/">Guides</a>
+      <a href="https://getamano.app/tools/">Tools</a>
+      <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8">App&nbsp;Store</a>
+    </span>
+    <p class="also">Also by the maker of Amano: <a href="https://calpaper.app/">Calpaper</a>, which puts today’s events and reminders on your iPhone wallpaper.</p>
+  </div>
+</footer>
+</body>
+</html>

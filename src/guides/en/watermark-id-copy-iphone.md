@@ -55,7 +55,7 @@ In apps such as Notes and Photos, Markup adds text to images and documents:
 3. Tap the text box and type who the copy is for and why. The tools change the font, size and color.
 4. When you're done, tap outside the text box, then tap **Done**.
 
-It's one text box that you place, not a note repeated across the page, and it goes on the photo or note you opened.
+It's one text box that you place, not a note repeated across the page, and it goes on the photo or note you opened. To repeat the note across a photo of your ID without an app, [Watermark a copy of your ID](/tools/watermark-id/) does it in your browser and uploads nothing.
 
 ## What it costs
 
