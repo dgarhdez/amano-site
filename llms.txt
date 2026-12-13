@@ -39,6 +39,7 @@
 
 - [How to sign a PDF on your iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone for free with Apple's Preview app, or with Amano when you want a signed copy that says what it's for while your original stays unchanged. No account needed.
 - [How to scan documents to PDF on iPhone](https://getamano.app/guides/scan-documents-pdf-iphone/): Scan paper to a PDF with the Preview or Notes app that comes with iPhone, or with Amano. Steps for iOS 26 and iOS 27, and how to scan both sides of an ID.
+- [How to turn photos into a PDF on iPhone](https://getamano.app/guides/photos-to-pdf-iphone/): Turn one photo or several into a single PDF on iPhone with Amano or Apple's Preview app, and add a PDF you already have. No website upload needed.
 
 ## App
 
