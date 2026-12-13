@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to watermark a PDF on iPhone and send a copy of your ID safely · Amano</title>
+<meta name="description" content="Before you send a copy of your driver's license or ID, check who's asking. Then send only what they need, marked with who it's for. Steps for iPhone.">
+<meta name="apple-itunes-app" content="app-id=6809212902">
+<link rel="canonical" href="https://getamano.app/guides/watermark-id-copy-iphone/">
+<link rel="alternate" hreflang="en" href="https://getamano.app/guides/watermark-id-copy-iphone/">
+<link rel="alternate" hreflang="es-MX" href="https://getamano.app/mx/guias/copia-ine-segura/">
+<link rel="alternate" hreflang="es" href="https://getamano.app/mx/guias/copia-ine-segura/">
+<link rel="alternate" hreflang="es-ES" href="https://getamano.app/es/guias/copia-dni-alquiler/">
+<link rel="alternate" hreflang="x-default" href="https://getamano.app/guides/watermark-id-copy-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Amano">
+<meta property="og:title" content="How to watermark a PDF on iPhone and send a copy of your ID safely">
+<meta property="og:description" content="Before you send a copy of your driver's license or ID, check who's asking. Then send only what they need, marked with who it's for. Steps for iPhone.">
+<meta property="og:url" content="https://getamano.app/guides/watermark-id-copy-iphone/">
+<meta property="og:image" content="https://getamano.app/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/mark.png">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="stylesheet" href="../../assets/fonts/fonts.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "How to watermark a PDF on iPhone and send a copy of your ID safely", "description": "Before you send a copy of your driver's license or ID, check who's asking. Then send only what they need, marked with who it's for. Steps for iPhone.", "inLanguage": "en", "url": "https://getamano.app/guides/watermark-id-copy-iphone/", "mainEntityOfPage": "https://getamano.app/guides/watermark-id-copy-iphone/", "image": "https://getamano.app/assets/og.png", "datePublished": "2026-12-13", "dateModified": "2026-12-13", "author": {"@type": "Organization", "name": "Amano", "url": "https://getamano.app/", "logo": {"@type": "ImageObject", "url": "https://getamano.app/assets/mark.png"}}, "publisher": {"@type": "Organization", "name": "Amano", "url": "https://getamano.app/", "logo": {"@type": "ImageObject", "url": "https://getamano.app/assets/mark.png"}}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Amano", "item": "https://getamano.app/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://getamano.app/guides/"}, {"@type": "ListItem", "position": 3, "name": "How to watermark a PDF on iPhone and send a copy of your ID safely", "item": "https://getamano.app/guides/watermark-id-copy-iphone/"}]}</script>
+<style>
+  :root {
+    --paper: #F4F6F9; --card: #FFFFFF; --navy: #193B70; --deep: #101722;
+    --ink: #1D2939; --muted: #637084; --link: #275CA5; --radius: 16px;
+    --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --body: "Instrument Sans", -apple-system, "Helvetica Neue", sans-serif;
+  }
+  * { margin: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { background: var(--paper); color: var(--ink); font-family: var(--body);
+    font-size: 17px; line-height: 1.6; -webkit-font-smoothing: antialiased; }
+  .wrap { max-width: 1020px; margin: 0 auto; padding: 0 24px; }
+
+  header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
+  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+    font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
+  .badge { display: block; height: 40px; width: auto; }
+  a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+  main { max-width: 700px; margin: 0 auto; padding: 26px 0 56px; }
+  .crumbs { font-size: 14px; color: var(--muted); }
+  .crumbs a { color: var(--link); text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline; }
+  h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100; font-weight: 560;
+    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
+    margin: 14px 0 12px; }
+  .checked { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
+  .answer { font-size: 20px; line-height: 1.55; background: var(--card); border-radius: var(--radius);
+    padding: 22px 24px; margin: 0 0 30px; text-wrap: pretty; }
+  article h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100; font-weight: 600;
+    font-size: clamp(24px, 3.6vw, 30px); line-height: 1.2; text-wrap: balance; margin: 44px 0 12px; }
+  article h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; }
+  article p, article ul, article ol { margin: 0 0 16px; text-wrap: pretty; }
+  article ul, article ol { padding-left: 24px; }
+  article li { margin: 6px 0; }
+  article a, .hub a { color: var(--link); text-underline-offset: 3px; }
+  article strong { font-weight: 600; color: var(--deep); }
+  .note { background: rgba(25, 59, 112, 0.07); border-radius: var(--radius); padding: 18px 22px; margin: 24px 0; }
+  .app { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; background: var(--deep);
+    color: #EEF2F8; border-radius: 22px; padding: 26px; margin: 52px 0 0; }
+  .app img.icon { width: 64px; height: 64px; border-radius: 15px; grid-row: span 2; }
+  .app h2 { font-family: var(--display); font-weight: 600; font-size: 24px; color: #F4F6F9; margin: 0; }
+  .app p { color: #ABB7C8; font-size: 16px; margin: 0; }
+  .app .store { grid-column: 1 / -1; margin-top: 14px; }
+  .app .store img { height: 48px; width: auto; display: block; }
+  .related { margin-top: 44px; }
+  .related h2, .hub h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0 14px; }
+  .related ul, .hub ul { list-style: none; padding: 0; display: grid; gap: 12px; }
+  .related a, .hub li a { display: block; background: var(--card); border-radius: var(--radius); padding: 18px 22px;
+    font-weight: 600; color: var(--ink); text-decoration: none; }
+  .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
+  .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
+  .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
+  footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
+  footer a.mail { margin-left: 0; color: #ABB7C8; }
+  footer a:hover { text-decoration: underline; }
+  footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
+  footer .also a { margin: 0; }
+  @media (max-width: 480px) { .app { grid-template-columns: 1fr; } .app img.icon { grid-row: auto; }
+    footer a { margin: 0 14px 0 0; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <a class="wordmark" href="https://getamano.app/">amano</a>
+    <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8" aria-label="Get the app"><img class="badge" src="../../assets/badges/en.svg" alt="Download on the App Store" width="120" height="40"></a>
+  </header>
+  <main id="main">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="https://getamano.app/">Amano</a> › <a href="https://getamano.app/guides/">Guides</a></nav>
+    <article>
+      <h1>How to watermark a PDF on iPhone and send a copy of your ID safely</h1>
+      <p class="checked">FTC pages read on 13 December 2026 · Amano steps checked on version 1.7 · Apple's steps checked on its iPhone User Guide for iOS 27 · Updated <time datetime="2026-12-13">13 December 2026</time></p>
+<p class="answer">Before you send a copy of your driver's license or ID, make sure whoever is asking is who they say they are, and that they really need it. If you send it, send only the side they asked for, and mark the copy with who it's for and why. Amano writes that note across every page of a PDF copy; Apple's Markup can add a text box. A watermark doesn't stop anyone from copying the image, but it says what you sent it for.</p>
+<h2 id="check-who-s-asking-first">Check who's asking first</h2>
+<p>The FTC describes how rental scams ask for exactly this: "The scammer might tell you to complete an application with information like your Social Security number, a picture of your driver's license, paystubs, and other personal details. Then they might use this information to steal your identity."</p>
+<p>The FTC's advice for renters:</p>
+<ul><li>"Until you've agreed to rent a place, a landlord doesn't need your Social Security number, credit score, or other sensitive information."</li><li>"Never give personal or financial information to anyone who contacts you and claims to be working with the owner or rental company. Instead, use the contact information you already have to contact the owner or company."</li></ul>
+<p>And more generally: "Don't give your personal information to someone who calls, emails, or texts you."</p>
+<p>For your Social Security number, the FTC suggests asking "Why do you need it?", "How will you protect it?" and "Can you use a different identifier?" They're fair questions before you send a copy of your ID, too.</p>
+<h2 id="watermark-the-copy-with-amano">Watermark the copy with Amano</h2>
+<p>Amano writes your note diagonally across the whole page, repeated, and sends a new PDF. The ID you saved doesn't change.</p>
+<ol><li>Save your ID: tap <strong>Add document</strong>, then <strong>Scan document</strong>, and scan the front and back. <a href="/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone</a> has the details.</li><li>Open the document and tap <strong>Share</strong>.</li><li>In <strong>Files and pages to include</strong>, keep only the side you were asked for.</li><li>Tap <strong>Add watermark</strong> and type who the copy is for and why, in up to 120 characters.</li><li>To stamp the day you send it, tap <strong>Add share date</strong>.</li><li>Tap <strong>Share copy</strong> and choose Mail, Messages or another app.</li></ol>
+<p>Each page of the copy is turned into an image with the watermark drawn in, so the note isn't a separate layer of the PDF. The same steps watermark any PDF or photo you keep in Amano: a lease, a pay stub, a bank statement.</p>
+<h2 id="what-to-write">What to write</h2>
+<p>Name who gets the copy and what it's for, so it doesn't fit any other use:</p>
+<ul><li>"For the lease application at 12 Oak St only"</li><li>"For Riverside Dental new-patient records only"</li><li>"For Lincoln Elementary 2027 enrollment only"</li></ul>
+<p>A watermark doesn't stop anyone from copying or using the copy, and it doesn't make the copy useless for other purposes. What it does is put in writing who you gave it to and why.</p>
+<h2 id="the-free-way-apple-s-markup">The free way: Apple's Markup</h2>
+<p>In apps such as Notes and Photos, Markup adds text to images and documents:</p>
+<ol><li>Open the Markup toolbar. If you don't see it, tap the <strong>Markup</strong> button or <strong>Markup</strong>.</li><li>Tap the <strong>Add</strong> button, then <strong>Add Text</strong>.</li><li>Tap the text box and type who the copy is for and why. The tools change the font, size and color.</li><li>When you're done, tap outside the text box, then tap <strong>Done</strong>.</li></ol>
+<p>It's one text box that you place, not a note repeated across the page, and it goes on the photo or note you opened.</p>
+<h2 id="what-it-costs">What it costs</h2>
+<p>Markup comes free with iPhone. Amano has no account and no subscription: every feature is included for 7 days, with no automatic charge, and then one payment keeps it. Without that payment, your saved documents stay viewable and you can still share plain copies, but watermarked copies need it.</p>
+<h2 id="sources">Sources</h2>
+<p>Read on 13 December 2026:</p>
+<ul><li>Federal Trade Commission, Consumer Advice: <a href="https://consumer.ftc.gov/articles/rental-listing-scams">Rental Listing Scams</a></li><li>Federal Trade Commission, Consumer Advice: <a href="https://consumer.ftc.gov/articles/what-know-about-identity-theft">What To Know About Identity Theft</a>, the sections on your Social Security number and your personal information</li><li>Apple, iPhone User Guide: <a href="https://support.apple.com/guide/iphone/add-text-shapes-stickers-and-more-iphcdb1d0bc7/27/ios/27">Add text, shapes, stickers, and more with Markup on iPhone</a> (iOS 27)</li></ul>
+    </article>
+    <aside class="app">
+      <img class="icon" src="../../assets/apple-touch-icon.png" alt="" width="64" height="64">
+      <h2>Amano</h2>
+      <p>Scan, sign and share your documents from one private place. Every copy says what it’s for, and your original never changes. No account. No subscription: pay once. Try every feature for 7 days, with no automatic charge.</p>
+      <a class="store" href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8"><img src="../../assets/badges/en.svg" alt="Download on the App Store" width="144" height="48"></a>
+    </aside>
+    <nav class="related" aria-labelledby="related"><h2 id="related">Related guides</h2><ul><li><a href="https://getamano.app/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone</a></li><li><a href="https://getamano.app/guides/photos-to-pdf-iphone/">How to turn photos into a PDF on iPhone</a></li></ul></nav>
+  </main>
+</div>
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Amano &middot; made by M&amp;D in Madrid &middot; <a class="mail" href="mailto:dani@getamano.app">dani@getamano.app</a></span>
+    <span>
+      <a href="https://getamano.app/privacy/">Privacy</a>
+      <a href="https://getamano.app/terms/">Terms</a>
+      <a href="https://getamano.app/support/">Support</a>
+      <a href="https://getamano.app/guides/">Guides</a>
+      <a href="https://apps.apple.com/app/id6809212902?pt=128749840&amp;ct=guide-en&amp;mt=8">App&nbsp;Store</a>
+    </span>
+    <p class="also">Also by the maker of Amano: <a href="https://calpaper.app/">Calpaper</a>, which puts today’s events and reminders on your iPhone wallpaper.</p>
+  </div>
+</footer>
+</body>
+</html>

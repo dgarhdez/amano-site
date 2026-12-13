@@ -751,6 +751,7 @@ GUIDE_GROUPS = [
     {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion"},
     {"en": "scan-documents-pdf-iphone", "mx": "escanear-documentos-iphone"},
     {"en": "photos-to-pdf-iphone", "mx": "convertir-fotos-pdf-iphone", "es": "unir-fotos-pdf-iphone"},
+    {"en": "watermark-id-copy-iphone", "mx": "copia-ine-segura", "es": "copia-dni-alquiler"},
 ]
 
 def guide_alternates(lang, slug):
