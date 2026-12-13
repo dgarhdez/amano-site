@@ -51,7 +51,6 @@ S = {
     f5h="Many files, one PDF", f5p="Photos and PDFs become one ordered document — contracts, receipts, school forms — ready to share.",
     f6h="Review before you share", f6p="Choose the pages and files to include, check your watermark or signature, then share the copy. Your original stays unchanged.",
     ph2="Your documents stay yours.",
-    pp="Your document contents stay on your device or in your own iCloud. RevenueCat processes purchase information to unlock Unlimited, restore purchases and measure sales. Apple Ads attribution helps measure ad performance.",
     price="7 days free &middot; pay once &middot; no subscription",
     made="made by M&amp;D in Madrid", privacy="Privacy", terms="Terms", support="Support", review="Write a review", heroalt="Amano document vault with private folders and search on iPhone", tagfree="Included in your 7-day trial", tagunl="Included in your 7-day trial", alsoh="Also in Amano", freeh="Copy key details without retyping", freep="Extract useful details from a document, then copy one item or everything at once. Check the results against the original before using them. Requires a supported iPhone with Apple Intelligence enabled and its on-device model downloaded and ready.", store="App&nbsp;Store",
     videolabel="Amano turning three photos into one watermarked PDF and sharing it",
@@ -65,7 +64,7 @@ S = {
         ("Can I buy before the trial ends?", "Yes. You can unlock Amano at any time during your trial. Pay once for permanent full access, with no subscription."),
         ("What if I already had Amano?", "Customers who first downloaded Amano before the seven-day-trial release keep full access forever, at no extra cost. This includes existing free customers. Existing purchases remain valid."),
         ("Where are my documents stored?", "On your iPhone or iPad, encrypted, with an encrypted copy in your own iCloud unless you turn sync off."),
-        ("What happens if I lose my phone?", "With iCloud sync on (part of Unlimited), your vault is waiting on your next iPhone. Without it, documents live only on the device — that is the trade-off of fully local storage."),
+        ("What happens if I lose my phone?", "With iCloud sync on, your vault is waiting on your next iPhone. Without it, documents live only on the device — that is the trade-off of fully local storage."),
         ("What does the one-time purchase unlock?", "Permanent full access: unlimited documents and private folders, watermarked or signed copies, renewal reminders, personal iCloud backup, document kits and Home Screen widgets. Smart extraction is included on supported devices with Apple Intelligence enabled and its on-device model ready. The app shows your local price before you buy."),
         ("Do I need to create an account?", "No. Amano works the moment you open it. There is nothing to sign up for."),
     ],
@@ -106,7 +105,6 @@ S = {
     f5h="Varios archivos, un solo PDF", f5p="Fotos y PDF se convierten en un único documento ordenado: contratos, recibos, papeles del cole, listos para compartir.",
     f6h="Comparte seguro desde el móvil", f6p="Revisa cada página y cada archivo antes de que salga de tu iPhone. Las carpetas familiares reúnen el papeleo compartido.",
     ph2="Tus documentos siguen siendo tuyos.",
-    pp="RevenueCat procesa la información de compra para activar el acceso, restaurarlo y medir las ventas. La atribución de Apple Ads mide el rendimiento de los anuncios. El contenido de tus documentos permanece en tu dispositivo o iCloud.",
     price="7 días gratis &middot; un pago para desbloquearla para siempre &middot; sin suscripción",
     made="hecho por M&amp;D en Madrid", privacy="Privacidad", terms="Condiciones", support="Ayuda", review="Escribe una reseña", heroalt="El espacio de Amano en un iPhone", tagfree="Incluido en tu prueba de 7 días", tagunl="Incluido en tu prueba de 7 días", alsoh="Y además, en Amano", freeh="Prueba todas las funciones", freep="Durante 7 días puedes escanear, importar, organizar y compartir tus documentos sin límites. Después puedes comprar el acceso completo para siempre con un solo pago. Sin suscripción ni cobro automático.", store="App&nbsp;Store",
     videolabel="Amano convirtiendo tres fotos en un PDF con marca de agua y compartiéndolo",
@@ -119,7 +117,7 @@ S = {
         ("¿Qué pasa cuando termina la prueba?", "Puedes seguir viendo tus documentos guardados y exportarlos como copias simples. Los detalles ya extraídos siguen disponibles para copiar. Para añadir documentos y usar todas las funciones necesitas desbloquear Amano con un solo pago."),
         ("¿Puedo comprar antes de que termine la prueba?", "Sí. Puedes desbloquear Amano en cualquier momento durante la prueba. El acceso completo empieza inmediatamente y el pago es único."),
         ("¿Dónde se guardan mis documentos?", "En tu iPhone o iPad, cifrados, con una copia cifrada en tu propio iCloud salvo que desactives la sincronización."),
-        ("¿Qué pasa si pierdo el móvil?", "Con la sincronización de iCloud activada (parte de Unlimited), tu espacio te espera en tu siguiente iPhone. Sin ella, los documentos viven solo en el dispositivo: es la contrapartida del almacenamiento totalmente local."),
+        ("¿Qué pasa si pierdo el móvil?", "Con la sincronización de iCloud activada, tu espacio te espera en tu siguiente iPhone. Sin ella, los documentos viven solo en el dispositivo: es la contrapartida del almacenamiento totalmente local."),
         ("¿Qué incluye exactamente el pago único?", "Acceso completo para siempre: documentos y carpetas privadas ilimitados, copias con firma o marca de agua, recordatorios de caducidad, copia personal en iCloud, kits y widgets. La extracción inteligente requiere un iPhone compatible. Sin suscripción."),
         ("¿Necesito crear una cuenta?", "No. Amano funciona desde el momento en que lo abres. No hay nada que registrar."),
     ],
@@ -161,11 +159,10 @@ S = {
     f1h="Privé dès la conception", f1p="Pas de compte Amano. Tes documents restent sur ton appareil, avec une copie chiffrée dans ton propre iCloud, sauf si tu désactives la synchronisation. Tu peux verrouiller Amano avec Face&nbsp;ID.",
     f2h="Renouvelé à temps", f2p="Quand tu enregistres un document, vérifie la date d’échéance suggérée par Amano et active un rappel pour tes passeports, permis et contrats.",
     f3h="Signe depuis ton iPhone", f3p="Dessine ou tape ta signature, place-la sur la page et envoie une copie signée. L’original ne change pas.",
-    f4h="Un filigrane sur chaque copie", f4p="Avec Unlimited, indique le destinataire et l’usage sur la copie. L’original ne change pas.",
+    f4h="Un filigrane sur chaque copie", f4p="Indique le destinataire et l’usage sur la copie. L’original ne change pas.",
     f5h="Plusieurs fichiers, un seul PDF", f5p="Photos et PDF deviennent un document unique et ordonné : contrats, reçus, papiers d’école, prêts à partager.",
     f6h="Partage en sécurité, depuis le téléphone", f6p="Vérifie chaque page et chaque fichier avant qu’il quitte ton iPhone. Les dossiers familiaux réunissent les papiers partagés.",
     ph2="Tes documents restent les tiens.",
-    pp="RevenueCat traite les informations d’achat pour activer l’accès, restaurer les achats et mesurer les ventes. L’attribution Apple Ads mesure les performances publicitaires. Le contenu de tes documents reste sur ton appareil ou dans iCloud.",
     price="7 jours gratuits &middot; un paiement pour tout débloquer à vie &middot; aucun abonnement",
     made="fait par M&amp;D à Madrid", privacy="Confidentialité", terms="Conditions", support="Assistance", review="Laisser un avis", heroalt="Le coffre Amano sur un iPhone", tagfree="Inclus dans ton essai de 7 jours", tagunl="Inclus dans ton essai de 7 jours", alsoh="Et aussi, dans Amano", freeh="Essaie toutes les fonctions", freep="Pendant 7 jours, scanne, importe, organise et partage tes documents sans limites. Ensuite, débloque l’accès complet à vie avec un seul paiement. Aucun abonnement ni prélèvement automatique.", store="App&nbsp;Store",
     videolabel="Amano transforme trois photos en un PDF filigrané et le partage",
@@ -177,7 +174,7 @@ S = {
         ("Comment fonctionne l’essai gratuit ?", "Les nouveaux utilisateurs peuvent essayer toutes les fonctions pendant sept jours, sans limite de documents ni de dossiers. Ensuite, un seul paiement débloque l’accès complet à vie. Aucun abonnement ni prélèvement automatique."),
         ("Que se passe-t-il à la fin de l’essai ?", "Tu peux continuer à consulter tes documents enregistrés et les exporter en copies simples. Les informations déjà extraites restent copiables. Pour ajouter des documents et utiliser toutes les fonctions, il faut débloquer Amano avec un seul paiement."),
         ("Où mes documents sont-ils stockés ?", "Sur ton iPhone ou iPad, chiffrés, avec une copie chiffrée dans ton propre iCloud, sauf si tu désactives la synchronisation."),
-        ("Que se passe-t-il si je perds mon téléphone ?", "Avec la synchronisation iCloud activée (incluse dans Unlimited), ton espace t’attend sur ton prochain iPhone. Sans elle, les documents ne vivent que sur l’appareil — c’est la contrepartie d’un stockage entièrement local."),
+        ("Que se passe-t-il si je perds mon téléphone ?", "Avec la synchronisation iCloud activée, ton espace t’attend sur ton prochain iPhone. Sans elle, les documents ne vivent que sur l’appareil — c’est la contrepartie d’un stockage entièrement local."),
         ("Que comprend exactement le paiement unique ?", "Accès complet à vie : documents et dossiers privés illimités, copies signées ou filigranées, rappels d’échéance, sauvegarde personnelle iCloud, kits et widgets. L’extraction intelligente nécessite un iPhone compatible. Aucun abonnement."),
         ("Dois-je créer un compte ?", "Non. Amano fonctionne dès l’ouverture. Il n’y a rien à créer."),
     ],
@@ -193,11 +190,10 @@ S = {
     f1h="Privat von Grund auf", f1p="Kein Amano-Konto. Deine Dokumente bleiben auf deinem Gerät, mit einer verschlüsselten Kopie in deiner eigenen iCloud, außer du schaltest die Synchronisierung aus. Du kannst Amano mit Face&nbsp;ID sperren.",
     f2h="Rechtzeitig verlängert", f2p="Prüfe beim Speichern das von Amano vorgeschlagene Ablaufdatum und stelle eine Erinnerung für Reisepässe, Ausweise und Policen ein.",
     f3h="Unterschreibe am iPhone", f3p="Zeichne oder tippe deine Unterschrift, platziere sie auf der Seite und sende eine signierte Kopie. Das Original bleibt unverändert.",
-    f4h="Wasserzeichen auf jeder Kopie", f4p="Mit Unlimited kennzeichnest du eine Kopie mit Empfänger und Zweck. Das Original bleibt unverändert.",
+    f4h="Wasserzeichen auf jeder Kopie", f4p="Kennzeichne eine Kopie mit Empfänger und Zweck. Das Original bleibt unverändert.",
     f5h="Viele Dateien, ein PDF", f5p="Fotos und PDFs werden ein geordnetes Dokument – Verträge, Belege, Schulunterlagen – bereit zum Teilen.",
     f6h="Sicher teilen, direkt vom Handy", f6p="Prüfe jede Seite und jede Datei, bevor sie dein iPhone verlässt. Familienordner halten gemeinsame Unterlagen an einem Ort.",
     ph2="Deine Dokumente bleiben deine.",
-    pp="RevenueCat verarbeitet Kaufdaten, um den Zugang freizuschalten, Käufe wiederherzustellen und Verkäufe auszuwerten. Apple Ads Attribution misst die Anzeigenleistung. Deine Dokumentinhalte bleiben auf deinem Gerät oder in iCloud.",
     price="7 Tage kostenlos &middot; einmalig dauerhaft freischalten &middot; kein Abo",
     made="von M&amp;D in Madrid gemacht", privacy="Datenschutz", terms="Bedingungen", support="Support", review="Bewertung schreiben", heroalt="Der Amano-Bereich auf einem iPhone", tagfree="In deiner 7-Tage-Testphase enthalten", tagunl="In deiner 7-Tage-Testphase enthalten", alsoh="Außerdem in Amano", freeh="Alle Funktionen testen", freep="Teste 7 Tage lang Scannen, Importieren, Ordnen und Teilen ohne Limits. Danach schaltest du den vollständigen Zugang mit einer einmaligen Zahlung dauerhaft frei. Kein Abo und keine automatische Abbuchung.", store="App&nbsp;Store",
     videolabel="Amano macht aus drei Fotos ein PDF mit Wasserzeichen und teilt es",
@@ -209,7 +205,7 @@ S = {
         ("Wie funktioniert die kostenlose Testphase?", "Neue Nutzer können sieben Tage lang alle Funktionen ohne Dokument- oder Ordnerlimit testen. Danach schaltet eine einmalige Zahlung den vollständigen Zugang dauerhaft frei. Kein Abo und keine automatische Abbuchung."),
         ("Was passiert nach der Testphase?", "Du kannst deine gespeicherten Dokumente weiterhin ansehen und als einfache Kopien exportieren. Bereits extrahierte Details bleiben kopierbar. Für neue Dokumente und alle Funktionen brauchst du die dauerhafte Freischaltung mit einer einmaligen Zahlung."),
         ("Wo werden meine Dokumente gespeichert?", "Auf deinem iPhone oder iPad, verschlüsselt, mit einer verschlüsselten Kopie in deiner eigenen iCloud, außer du schaltest die Synchronisierung aus."),
-        ("Was passiert, wenn ich mein iPhone verliere?", "Mit iCloud-Synchronisierung (Teil von Unlimited) wartet dein Bereich auf deinem nächsten iPhone. Ohne sie leben die Dokumente nur auf dem Gerät — das ist der Preis rein lokaler Speicherung."),
+        ("Was passiert, wenn ich mein iPhone verliere?", "Mit iCloud-Synchronisierung wartet dein Bereich auf deinem nächsten iPhone. Ohne sie leben die Dokumente nur auf dem Gerät — das ist der Preis rein lokaler Speicherung."),
         ("Was genau enthält der Einmalkauf?", "Dauerhafter Vollzugriff: unbegrenzte Dokumente und private Ordner, Kopien mit Unterschrift oder Wasserzeichen, Ablauferinnerungen, persönliches iCloud-Backup, Kits und Widgets. Intelligente Texterkennung erfordert ein unterstütztes iPhone. Kein Abo."),
         ("Brauche ich ein Konto?", "Nein. Amano funktioniert ab dem ersten Öffnen. Es gibt nichts zu registrieren."),
     ],
@@ -225,11 +221,10 @@ S = {
     f1h="Privato fin dall’inizio", f1p="Nessun account Amano. I documenti restano sul dispositivo, con una copia cifrata nel tuo iCloud, a meno che tu non disattivi la sincronizzazione. Puoi bloccare Amano con Face&nbsp;ID.",
     f2h="Rinnovato in tempo", f2p="Quando salvi un documento, controlla la scadenza suggerita da Amano e imposta un promemoria per passaporti, patenti e polizze.",
     f3h="Firma dal telefono", f3p="Disegna o digita la firma, posizionala sulla pagina e invia una copia firmata. L’originale non cambia.",
-    f4h="Filigrana su ogni copia", f4p="Con Unlimited, indica destinatario e scopo sulla copia. L’originale non cambia.",
+    f4h="Filigrana su ogni copia", f4p="Indica destinatario e scopo sulla copia. L’originale non cambia.",
     f5h="Tanti file, un solo PDF", f5p="Foto e PDF diventano un unico documento ordinato: contratti, ricevute, moduli della scuola, pronti da condividere.",
     f6h="Condividi in sicurezza dal telefono", f6p="Controlla ogni pagina e ogni file prima che lasci il tuo iPhone. Le cartelle famiglia tengono insieme le pratiche condivise.",
     ph2="I tuoi documenti restano tuoi.",
-    pp="RevenueCat elabora i dati degli acquisti per attivare l’accesso, ripristinare gli acquisti e misurare le vendite. L’attribuzione Apple Ads misura il rendimento degli annunci. Il contenuto dei documenti resta sul dispositivo o in iCloud.",
     price="7 giorni gratis &middot; un pagamento per sbloccare tutto per sempre &middot; nessun abbonamento",
     made="fatto da M&amp;D a Madrid", privacy="Privacy", terms="Termini", support="Assistenza", review="Scrivi una recensione", heroalt="L’archivio Amano su un iPhone", tagfree="Incluso nella prova di 7 giorni", tagunl="Incluso nella prova di 7 giorni", alsoh="E inoltre, in Amano", freeh="Prova tutte le funzioni", freep="Per 7 giorni puoi scansionare, importare, organizzare e condividere i tuoi documenti senza limiti. Poi sblocca l’accesso completo per sempre con un unico pagamento. Nessun abbonamento né addebito automatico.", store="App&nbsp;Store",
     videolabel="Amano trasforma tre foto in un PDF con filigrana e lo condivide",
@@ -241,7 +236,7 @@ S = {
         ("Come funziona la prova gratuita?", "I nuovi utenti possono provare tutte le funzioni per sette giorni, senza limiti di documenti o cartelle. Poi un unico pagamento sblocca l’accesso completo per sempre. Nessun abbonamento né addebito automatico."),
         ("Cosa succede quando finisce la prova?", "Puoi continuare a vedere i documenti salvati ed esportarli come copie semplici. I dettagli già estratti restano copiabili. Per aggiungere documenti e usare tutte le funzioni devi sbloccare Amano con un unico pagamento."),
         ("Dove sono conservati i miei documenti?", "Sul tuo iPhone o iPad, cifrati, con una copia cifrata nel tuo iCloud, a meno che tu non disattivi la sincronizzazione."),
-        ("Cosa succede se perdo il telefono?", "Con la sincronizzazione iCloud attiva (parte di Unlimited), il tuo archivio ti aspetta sul prossimo iPhone. Senza, i documenti vivono solo sul dispositivo: è il compromesso dell’archiviazione interamente locale."),
+        ("Cosa succede se perdo il telefono?", "Con la sincronizzazione iCloud attiva, il tuo archivio ti aspetta sul prossimo iPhone. Senza, i documenti vivono solo sul dispositivo: è il compromesso dell’archiviazione interamente locale."),
         ("Cosa include esattamente il pagamento unico?", "Accesso completo per sempre: documenti e cartelle private illimitati, copie firmate o con filigrana, promemoria, backup personale iCloud, kit e widget. L’estrazione intelligente richiede un iPhone compatibile. Nessun abbonamento."),
         ("Devo creare un account?", "No. Amano funziona appena lo apri. Non c’è nulla da registrare."),
     ],
@@ -257,11 +252,10 @@ S = {
     f1h="Privado por conceção", f1p="Sem conta Amano. Os documentos ficam no dispositivo, com uma cópia encriptada no seu próprio iCloud, a menos que desative a sincronização. Pode bloquear o Amano com o Face&nbsp;ID.",
     f2h="Renovado a tempo", f2p="Ao guardar um documento, confirme a validade sugerida pelo Amano e ative um lembrete para passaportes, cartas e apólices.",
     f3h="Assine no telemóvel", f3p="Desenhe ou escreva a assinatura, coloque-a na página e envie uma cópia assinada. O original não muda.",
-    f4h="Marca de água em cada cópia", f4p="Com Unlimited, marque a cópia com o destinatário e a finalidade. O original não muda.",
+    f4h="Marca de água em cada cópia", f4p="Marque a cópia com o destinatário e a finalidade. O original não muda.",
     f5h="Vários ficheiros, um só PDF", f5p="Fotos e PDF tornam-se um único documento ordenado: contratos, recibos, papéis da escola, prontos a partilhar.",
     f6h="Partilhe em segurança, do telemóvel", f6p="Reveja cada página e cada ficheiro antes de sair do seu iPhone. As pastas de família juntam a papelada partilhada.",
     ph2="Os seus documentos continuam seus.",
-    pp="A RevenueCat processa informações de compras para ativar o acesso, restaurar compras e medir vendas. A atribuição Apple Ads mede o desempenho dos anúncios. O conteúdo dos documentos fica no dispositivo ou no iCloud.",
     price="7 dias grátis &middot; um pagamento para desbloquear tudo para sempre &middot; sem subscrição",
     made="feito por M&amp;D em Madrid", privacy="Privacidade", terms="Termos", support="Suporte", review="Escrever uma avaliação", heroalt="O espaço do Amano num iPhone", tagfree="Incluído no seu teste de 7 dias", tagunl="Incluído no seu teste de 7 dias", alsoh="E ainda, no Amano", freeh="Experimente tudo", freep="Durante 7 dias, digitalize, importe, organize e partilhe os seus documentos sem limites. Depois, desbloqueie o acesso completo para sempre com um único pagamento. Sem subscrição nem cobrança automática.", store="App&nbsp;Store",
     videolabel="O Amano transforma três fotos num PDF com marca de água e partilha-o",
@@ -273,7 +267,7 @@ S = {
         ("Como funciona o teste gratuito?", "Os novos utilizadores podem experimentar todas as funcionalidades durante sete dias, sem limites de documentos ou pastas. Depois, um único pagamento desbloqueia o acesso completo para sempre. Sem subscrição nem cobrança automática."),
         ("O que acontece quando termina o teste?", "Pode continuar a ver os documentos guardados e exportá-los como cópias simples. Os detalhes já extraídos continuam disponíveis para copiar. Para adicionar documentos e usar todas as funcionalidades, precisa de desbloquear o Amano com um único pagamento."),
         ("Onde ficam guardados os meus documentos?", "No seu iPhone ou iPad, cifrados, com uma cópia encriptada no seu próprio iCloud, a menos que desative a sincronização."),
-        ("O que acontece se perder o telemóvel?", "Com a sincronização iCloud ativa (parte do Unlimited), o seu espaço espera por si no próximo iPhone. Sem ela, os documentos vivem apenas no dispositivo — é a contrapartida do armazenamento totalmente local."),
+        ("O que acontece se perder o telemóvel?", "Com a sincronização iCloud ativa, o seu espaço espera por si no próximo iPhone. Sem ela, os documentos vivem apenas no dispositivo — é a contrapartida do armazenamento totalmente local."),
         ("O que inclui exatamente o pagamento único?", "Acesso completo para sempre: documentos e pastas privadas ilimitados, cópias assinadas ou com marca de água, lembretes, cópia pessoal no iCloud, kits e widgets. A extração inteligente requer um iPhone compatível. Sem subscrição."),
         ("Preciso de criar uma conta?", "Não. O Amano funciona assim que o abre. Não há nada para registar."),
     ],
@@ -289,11 +283,10 @@ S = {
     f1h="Tasarımdan özel", f1p="Amano hesabı gerekmez. Belgeleriniz cihazınızda kalır; eşitlemeyi kapatmadıkça şifreli bir kopyası kendi iCloud’unuzda durur. Amano’yu Face&nbsp;ID ile kilitleyebilirsiniz.",
     f2h="Zamanında yenilenir", f2p="Bir belgeyi kaydederken Amano’nun önerdiği son geçerlilik tarihini kontrol edin; pasaportlar, ehliyetler ve poliçeler için hatırlatma ayarlayın.",
     f3h="Telefonunuzdan imzalayın", f3p="İmzanızı çizin veya yazın, sayfaya yerleştirin ve imzalı bir kopya gönderin. Orijinal değişmez.",
-    f4h="Her kopyaya filigran", f4p="Unlimited ile kopyaya alıcısını ve amacını ekleyin. Orijinal değişmez.",
+    f4h="Her kopyaya filigran", f4p="Kopyaya alıcısını ve amacını ekleyin. Orijinal değişmez.",
     f5h="Birçok dosya, tek PDF", f5p="Fotoğraflar ve PDF’ler tek ve düzenli bir belgeye dönüşür: sözleşmeler, makbuzlar, okul evrakı — paylaşıma hazır.",
     f6h="Telefondan güvenle paylaşın", f6p="Her sayfayı ve dosyayı iPhone’unuzdan çıkmadan önce gözden geçirin. Aile klasörleri ortak evrakı bir arada tutar.",
     ph2="Belgeleriniz sizin kalır.",
-    pp="RevenueCat, erişimi açmak, satın alımları geri yüklemek ve satışları ölçmek için satın alma bilgilerini işler. Apple Ads ilişkilendirmesi reklam performansını ölçer. Belge içerikleriniz cihazınızda veya iCloud’da kalır.",
     price="7 gün ücretsiz &middot; her şeyi sonsuza kadar açmak için tek ödeme &middot; abonelik yok",
     made="Madrid'de M&amp;D tarafından yapıldı", privacy="Gizlilik", terms="Koşullar", support="Destek", review="Değerlendirme yaz", heroalt="iPhone’da Amano kasası", tagfree="7 günlük denemeye dahil", tagunl="7 günlük denemeye dahil", alsoh="Ayrıca Amano’da", freeh="Tüm özellikleri deneyin", freep="7 gün boyunca belgelerinizi sınırsız tarayın, içe aktarın, düzenleyin ve paylaşın. Sonra tek seferlik ödeme ile tam erişimi sonsuza kadar açın. Abonelik ve otomatik ücret yok.", store="App&nbsp;Store",
     videolabel="Amano üç fotoğrafı filigranlı tek bir PDF’e dönüştürüp paylaşıyor",
@@ -305,7 +298,7 @@ S = {
         ("Ücretsiz deneme nasıl çalışır?", "Yeni kullanıcılar yedi gün boyunca tüm özellikleri belge veya klasör sınırı olmadan deneyebilir. Sonrasında tek seferlik ödeme tam erişimi sonsuza kadar açar. Abonelik ve otomatik ücret yok."),
         ("Deneme süresi bitince ne olur?", "Kaydettiğiniz belgeleri görmeye ve basit kopyalar olarak dışa aktarmaya devam edebilirsiniz. Daha önce çıkarılmış bilgiler kopyalanabilir. Yeni belge eklemek ve tüm özellikleri kullanmak için Amano’yu tek seferlik ödeme ile açmanız gerekir."),
         ("Belgelerim nerede saklanıyor?", "iPhone veya iPad’inizde, şifrelenmiş olarak; eşitlemeyi kapatmadıkça şifreli bir kopyası kendi iCloud’unuzda."),
-        ("Telefonumu kaybedersem ne olur?", "iCloud eşitleme açıksa (Unlimited’ın parçası), kasanız bir sonraki iPhone’unuzda sizi bekler. Kapalıysa belgeler yalnızca cihazda yaşar — tamamen yerel saklamanın bedeli budur."),
+        ("Telefonumu kaybedersem ne olur?", "iCloud eşitleme açıksa, kasanız bir sonraki iPhone’unuzda sizi bekler. Kapalıysa belgeler yalnızca cihazda yaşar — tamamen yerel saklamanın bedeli budur."),
         ("Tek ödeme tam olarak neleri içeriyor?", "Ömür boyu tam erişim: sınırsız belge ve özel klasör, imzalı veya filigranlı kopyalar, son geçerlilik hatırlatmaları, kişisel iCloud yedeklemesi, kitler ve araç takımları. Akıllı bilgi çıkarma uyumlu iPhone gerektirir. Abonelik yok."),
         ("Hesap açmam gerekiyor mu?", "Hayır. Amano açtığınız anda çalışır. Kaydolacak bir şey yok."),
     ],
@@ -619,8 +612,7 @@ def page(key):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/mark.png">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..650,100&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 <script type="application/ld+json">{faq_jsonld(s)}</script>
 <style>{STYLE}</style>
 </head>
@@ -852,8 +844,7 @@ def guide_head(lang, title, desc, url, kind, jsonld):
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/mark.png">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..650,100&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="{root}assets/fonts/fonts.css">
 {"".join(f'<script type="application/ld+json">{json.dumps(block, ensure_ascii=False)}</script>' for block in jsonld)}
 <style>{GUIDE_STYLE}</style>
 </head>
