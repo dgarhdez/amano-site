@@ -82,7 +82,7 @@ Qué aviso elegir para cada uno:
 - **Carnet de conducir:** 3 meses antes, cuando ya puedes pedir la renovación.
 - **Tarjeta sanitaria europea:** 1 mes antes, dentro del plazo de 60 días para renovarla.
 
-Si el documento ya estaba en Amano, ábrelo, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano, y forman parte del acceso completo: la prueba de 7 días o la compra.
+Si el documento ya estaba en Amano, ábrelo, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano.
 
 ## Fuentes
 

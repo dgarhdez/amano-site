@@ -45,7 +45,7 @@ Después:
 - **Pones un aviso antes de que venza.** Al guardar, toca **Añadir caducidad (opcional)**. Para la credencial para votar, mira [¿Cuándo vence tu INE?](/mx/guias/cuando-vence-ine/).
 - **Mandas una copia, no el original.** Abre el documento y toca **Compartir**. En **Archivos y páginas que incluir** quita lo que no te piden, toca **Añadir marca de agua** si quieres que la copia diga para quién es y para qué, y toca **Compartir copia**. Se envía una copia en PDF y el documento guardado no cambia.
 
-Escanear en Amano forma parte de la prueba de 7 días, sin cobro automático. Después, para añadir documentos necesitas la compra única. Lo que ya guardaste sigue a la vista y puedes exportarlo.
+Amano se compra una sola vez, la primera vez que lo abres, sin suscripción, y ese pago incluye escanear y guardar tus documentos.
 
 ## Cómo escanear tu INE
 

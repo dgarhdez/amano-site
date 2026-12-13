@@ -17,7 +17,7 @@ Si necesitas tus escaneos en Word o TXT, o mandar un fax, CamScanner lo hace y A
 
 ## Precios en el App Store
 
-Las dos apps se descargan sin costo. Estas son las compras dentro de la app que mostraba cada página del App Store de México el 13 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos):
+Estas son las compras dentro de la app que mostraba cada página del App Store de México el 13 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos):
 
 - **CamScanner:** CamScanner Premium(1 week) $199.00 · Premium Account(1 Month) $229.00 · Premium Account (1 year) $969.00, $989.00 y $1,399.00 · CamScanner Cuenta Premium $899.00 y $989.00 · CamScanner Premium $149.00 y $699.00 · Cuenta Premium $99.00
 - **Amano:** 7-Day Trial $0.00 · Amano Unlimited $149.00, un solo pago.
@@ -34,8 +34,8 @@ Cada desarrollador declara a Apple la etiqueta de su app, y el App Store la mues
 
 ## En qué es distinto Amano
 
-- **Un solo pago.** Los primeros 7 días tienes todas las funciones, sin cobro automático. Después pagas $149 MXN una vez y Amano es tuyo, sin suscripción.
-- **Sin cuenta.** Amano funciona desde que lo abres.
+- **Un solo pago.** Compras Amano la primera vez que lo abres: pagas $149 MXN una vez y tienes todas las funciones para siempre, sin suscripción.
+- **Sin cuenta.** No te registras ni das tu correo.
 - **Tus documentos son tuyos.** Se guardan cifrados en tu iPhone, con una copia cifrada en tu propio iCloud a menos que desactives la sincronización. No hay servidores de Amano que los guarden.
 - **Hecho para los documentos que conservas:** carpetas privadas, un aviso antes de que venza tu INE o tu pasaporte, y copias marcadas con para quién son, sin tocar el original.
 - **Lo que no hace:** exportar a Word o TXT, ni mandar faxes.
@@ -46,7 +46,7 @@ Desde CamScanner, comparte o exporta tus escaneos como PDF a la app Archivos. Lu
 
 ## Cuánto cuesta
 
-Amano no tiene cuenta ni suscripción: los primeros 7 días tienes todas las funciones, sin cobro automático, y después un solo pago de $149 MXN lo deja desbloqueado. Sin ese pago, tus documentos guardados siguen a la vista y puedes compartir copias simples.
+Amano no tiene cuenta ni suscripción: lo compras la primera vez que lo abres, y un solo pago de $149 MXN desbloquea todas las funciones para siempre.
 
 ## Fuentes
 

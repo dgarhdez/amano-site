@@ -43,7 +43,7 @@ Amano no consulta los datos del INE: la fecha la pones tú. Si no usas Amano, [A
 
 Para la credencial, el aviso de **6 meses antes** te da tiempo de sacar cita y de recibir la nueva antes de que venza la tuya.
 
-Si la credencial ya estaba en Amano, ábrela, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano y forman parte del acceso completo: la prueba de 7 días o la compra.
+Si la credencial ya estaba en Amano, ábrela, toca **Editar**, añade la fecha, activa **Recordarme la renovación** y toca **Guardar cambios**. En el inicio, **Fechas de caducidad** reúne todos los documentos que tienen fecha. Los avisos necesitan que permitas las notificaciones de Amano.
 
 ## Fuentes
 

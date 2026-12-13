@@ -74,7 +74,7 @@ Funcionan, pero reciben tus archivos para convertirlos. Para tu INE, un recibo d
 
 ## Cuánto cuesta
 
-Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: los primeros 7 días tienes todas las funciones, sin cobro automático, y después un solo pago lo deja desbloqueado. Sin ese pago, tus documentos guardados siguen a la vista y puedes compartir copias simples, pero para añadir documentos nuevos lo necesitas.
+Vista Previa viene con el iPhone, sin costo. Amano no tiene cuenta ni suscripción: lo compras la primera vez que lo abres, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 

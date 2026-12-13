@@ -59,7 +59,7 @@ It's one text box that you place, not a note repeated across the page, and it go
 
 ## What it costs
 
-Markup comes free with iPhone. Amano has no account and no subscription: every feature is included for 7 days, with no automatic charge, and then one payment keeps it. Without that payment, your saved documents stay viewable and you can still share plain copies, but watermarked copies need it.
+Markup comes free with iPhone. Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

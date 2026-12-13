@@ -5,24 +5,24 @@
 
 - Documents are encrypted on the device. Sync keeps an encrypted copy in the person's own iCloud; it is on by
   default and can be turned off. There is no Amano account, and no Amano server receives documents.
-- New customers get seven days of full access, with no automatic charge. One purchase then unlocks Amano
-  permanently; there is no subscription. Without a purchase, saved documents stay viewable and exportable.
+- Amano is a one-time purchase, made the first time the app is opened; there is no trial and no subscription.
+  People who installed it before version 1.8 keep the access they had.
 - Developer: Daniel Garcia, Madrid. Contact: dani@getamano.app
 
 ## Pages
 
-- [Amano, English](https://getamano.app/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Español (España)](https://getamano.app/es/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Español (México)](https://getamano.app/mx/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Français](https://getamano.app/fr/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Deutsch](https://getamano.app/de/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Italiano](https://getamano.app/it/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Português](https://getamano.app/pt/): what the app does, the trial and the one-time purchase, and common questions
-- [Amano, Türkçe](https://getamano.app/tr/): what the app does, the trial and the one-time purchase, and common questions
-- [Support](https://getamano.app/support/): the trial and purchase, Restore Purchases, finding documents, watermarks and signatures
+- [Amano, English](https://getamano.app/): what the app does, the one-time purchase, and common questions
+- [Amano, Español (España)](https://getamano.app/es/): what the app does, the one-time purchase, and common questions
+- [Amano, Español (México)](https://getamano.app/mx/): what the app does, the one-time purchase, and common questions
+- [Amano, Français](https://getamano.app/fr/): what the app does, the one-time purchase, and common questions
+- [Amano, Deutsch](https://getamano.app/de/): what the app does, the one-time purchase, and common questions
+- [Amano, Italiano](https://getamano.app/it/): what the app does, the one-time purchase, and common questions
+- [Amano, Português](https://getamano.app/pt/): what the app does, the one-time purchase, and common questions
+- [Amano, Türkçe](https://getamano.app/tr/): what the app does, the one-time purchase, and common questions
+- [Support](https://getamano.app/support/): the purchase, Restore Purchases, finding documents, watermarks and signatures
 - [Sync between iPhone and iPad](https://getamano.app/support/sync-two-devices/): setting up iCloud sync, what happens when both devices have documents, and what to do when documents don't appear
 - [Privacy Policy](https://getamano.app/privacy/): what stays on the device and what Apple, PostHog and GitHub process
-- [Terms of Use](https://getamano.app/terms/): the trial, the one-time purchase, refunds and your responsibilities
+- [Terms of Use](https://getamano.app/terms/): the one-time purchase, refunds and your responsibilities
 
 ## Guides: Español (España)
 

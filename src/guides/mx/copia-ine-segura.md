@@ -52,7 +52,7 @@ Si no tienes Amano, [Marca de agua para la copia de tu INE](/mx/herramientas/mar
 
 ## Cuánto cuesta
 
-Amano no tiene cuenta ni suscripción: los primeros 7 días tienes todas las funciones, sin cobro automático, y después un solo pago lo deja desbloqueado. Las copias con marca de agua necesitan la prueba o el pago; sin ellos puedes seguir viendo tus documentos y compartir copias simples.
+Amano no tiene cuenta ni suscripción: lo compras la primera vez que lo abres, y ese solo pago desbloquea todas las funciones para siempre. El App Store te muestra el precio antes de comprar.
 
 ## Fuentes
 

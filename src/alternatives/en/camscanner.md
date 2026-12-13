@@ -17,7 +17,7 @@ If you need your scans as Word or TXT files, or want to send a fax, CamScanner d
 
 ## Prices on the App Store
 
-Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown:
+These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown:
 
 - **CamScanner:** CamScanner Premium(1 week) $9.99 · Premium Account(1 Month) $9.99 · Premium Account(1 year) $59.99 · CamScanner Premium $6.99, $49.99 and $69.99 · Premium Account $4.99 · One-page Fax $0.99
 - **Amano:** 7-Day Trial $0.00 · Amano Unlimited, a one-time purchase. The App Store shows its price in your currency before you buy.
@@ -34,8 +34,8 @@ Each developer declares its app's label to Apple, and the App Store shows it on 
 
 ## Where Amano is different
 
-- **One payment.** Every feature is included for 7 days, with no automatic charge. Then one purchase keeps Amano, with no subscription.
-- **No account.** Amano works the moment you open it.
+- **One payment.** You buy Amano the first time you open it, and one purchase unlocks every feature permanently, with no subscription.
+- **No account.** No email, no password, nothing to sign up for.
 - **Your documents stay yours.** They're encrypted on your iPhone, with an encrypted copy in your own iCloud unless you turn sync off. There are no Amano servers holding them.
 - **Made for documents you keep:** private folders, a reminder before an ID or a permit expires, and copies marked with who they're for while your original stays unchanged.
 - **What it doesn't do:** export Word or TXT files, or send faxes.
@@ -46,7 +46,7 @@ Share or export your scans from CamScanner as PDFs to the Files app. Then, in Am
 
 ## What it costs
 
-Amano has no account and no subscription: every feature is included for 7 days, with no automatic charge, and then one payment keeps it. Without that payment, your saved documents stay viewable and you can still share plain copies.
+Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 

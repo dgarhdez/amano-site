@@ -74,7 +74,7 @@ They work, but they receive your files to convert them. For an ID, a pay stub or
 
 ## What it costs
 
-Preview comes free with iPhone. Amano has no account and no subscription: every feature is included for 7 days, with no automatic charge, and then one payment keeps it. Without that payment, your saved documents stay viewable and you can still share plain copies, but adding new documents needs it.
+Preview comes free with iPhone. Amano has no account and no subscription: you buy it the first time you open it, and that one payment unlocks every feature permanently. The App Store shows your price before you buy.
 
 ## Sources
 
