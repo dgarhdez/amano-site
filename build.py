@@ -722,7 +722,29 @@ GUIDE_TEXT = {
     ),
 }
 
-GUIDE_STYLE = STYLE.split("  header.top")[0] + """
+# The same guide written for each language's readers. Every guide in a group
+# lists all of them as hreflang alternates, itself included, and the English
+# one is x-default.
+GUIDE_GROUPS = [
+    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion"},
+    {"en": "scan-documents-pdf-iphone", "mx": "escanear-documentos-iphone"},
+    {"en": "photos-to-pdf-iphone", "mx": "convertir-fotos-pdf-iphone", "es": "unir-fotos-pdf-iphone"},
+]
+
+def guide_alternates(lang, slug):
+    group = next((g for g in GUIDE_GROUPS if g.get(lang) == slug), None)
+    if not group:
+        return ""
+    lines = []
+    for key, other in group.items():
+        hreflangs = LOCALES[key][2]
+        for hreflang in (hreflangs if isinstance(hreflangs, tuple) else (hreflangs,)):
+            lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{GUIDE_TEXT[key]["folder"]}{other}/">')
+    if "en" in group:
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}{GUIDE_TEXT["en"]["folder"]}{group["en"]}/">')
+    return "\n".join(lines) + "\n"
+
+GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
     padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
   .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
@@ -824,7 +846,7 @@ def long_date(lang, iso):
     t = GUIDE_TEXT[lang]
     return t["date"].format(d=day.day, m=t["months"][day.month - 1], y=day.year)
 
-def guide_head(lang, title, desc, url, kind, jsonld):
+def guide_head(lang, title, desc, url, kind, jsonld, alternates=""):
     root = "../" * url[len(BASE):].count("/")
     return f"""<!doctype html>
 <html lang="{LOCALES[lang][1]}">
@@ -835,7 +857,7 @@ def guide_head(lang, title, desc, url, kind, jsonld):
 <meta name="description" content="{desc}">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="{kind}">
+{alternates}<meta property="og:type" content="{kind}">
 <meta property="og:site_name" content="Amano">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -902,7 +924,8 @@ def guide_page(lang, g, guides):
     related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
     if related:
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{t["related"]}</h2><ul>{related}</ul></nav>'
-    return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld]) + f"""  <main id="main">
+    return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
+                      guide_alternates(lang, g["slug"])) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{g['title']}</h1>
@@ -940,6 +963,11 @@ for key, (folder, _, _, _, _) in LOCALES.items():
     dest.write_text(page(key))
     urls.append(BASE + folder)
     print("wrote", dest.relative_to(ROOT))
+
+for group in GUIDE_GROUPS:
+    for lang, slug in group.items():
+        if not (ROOT / "src" / "guides" / lang / f"{slug}.md").exists():
+            sys.exit(f"GUIDE_GROUPS: no {lang} guide {slug}")
 
 # A guide's lastmod is its own "updated" date, the dateModified in its JSON-LD.
 modified = {}
