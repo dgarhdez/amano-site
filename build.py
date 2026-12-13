@@ -481,6 +481,8 @@ STYLE = """
   footer .langs { width: 100%; margin-top: 14px; }
   footer .langs a { margin: 0 12px 0 0; color: #8FA0B8; font-size: 13px; }
   footer .langs span { color: #F4F6F9; font-size: 13px; margin-right: 12px; }
+  footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
+  footer .also a { margin: 0; }
   section.shots { padding: 40px 0 30px; }
   .shots h2, .faq h2 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100;
     font-weight: 560; font-size: clamp(28px, 4vw, 38px); text-align: center; margin-bottom: 30px;
@@ -536,6 +538,25 @@ def hreflang_links():
             lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{folder}">')
     lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}">')
     return "\n".join(lines)
+
+# The owner's other app, in every footer (the owner, 13 Dec 2026). The line is
+# calpaper.app's own description; Calpaper has English and Spanish pages only,
+# so the other languages translate its English line and link to its home.
+CALPAPER = {
+    "en": ("https://calpaper.app/", "Also by the maker of Amano: {link}, which puts today’s events and reminders on your iPhone wallpaper."),
+    "es": ("https://calpaper.app/es/", "También de quien hace Amano: {link}, que pone los eventos de hoy y tus recordatorios en el fondo del iPhone."),
+    "mx": ("https://calpaper.app/es/", "También de quien hace Amano: {link}, que pone los eventos de hoy y tus recordatorios en el fondo del iPhone."),
+    "fr": ("https://calpaper.app/", "Aussi de la personne derrière Amano : {link}, qui met les événements et les rappels du jour sur le fond d’écran de ton iPhone."),
+    "de": ("https://calpaper.app/", "Auch von der Person hinter Amano: {link} bringt die Termine und Erinnerungen von heute auf das Hintergrundbild deines iPhone."),
+    "it": ("https://calpaper.app/", "Anche da chi ha creato Amano: {link}, che mette gli eventi e i promemoria di oggi sullo sfondo del tuo iPhone."),
+    "pt": ("https://calpaper.app/", "Também de quem faz o Amano: {link}, que põe os eventos e os lembretes de hoje na imagem de fundo do seu iPhone."),
+    "tr": ("https://calpaper.app/", "Amano’yu yapan kişiden: {link}, bugünün etkinliklerini ve hatırlatmalarını iPhone duvar kâğıdınıza getirir."),
+}
+
+def calpaper_line(key):
+    url, text = CALPAPER[key]
+    link = f'<a href="{url}">Calpaper</a>'
+    return f'<p class="also">{text.format(link=link)}</p>'
 
 def lang_switcher(current):
     parts = []
@@ -672,6 +693,7 @@ def page(key):
       <a href="{store}">{s['store']}</a>
     </span>
     {lang_switcher(key)}
+    {calpaper_line(key)}
   </div>
 </footer>
 </body>
@@ -701,7 +723,7 @@ GUIDE_TEXT = {
     "mx": dict(
         folder="mx/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: cuándo vence tu INE y cómo poner un aviso antes de que venza.",
+        desc="Guías prácticas para tus documentos en el iPhone: escanear y firmar PDF, convertir fotos a PDF y saber cuándo vence tu INE.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un lugar privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
@@ -722,7 +744,29 @@ GUIDE_TEXT = {
     ),
 }
 
-GUIDE_STYLE = STYLE.split("  header.top")[0] + """
+# The same guide written for each language's readers. Every guide in a group
+# lists all of them as hreflang alternates, itself included, and the English
+# one is x-default.
+GUIDE_GROUPS = [
+    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion"},
+    {"en": "scan-documents-pdf-iphone", "mx": "escanear-documentos-iphone"},
+    {"en": "photos-to-pdf-iphone", "mx": "convertir-fotos-pdf-iphone", "es": "unir-fotos-pdf-iphone"},
+]
+
+def guide_alternates(lang, slug):
+    group = next((g for g in GUIDE_GROUPS if g.get(lang) == slug), None)
+    if not group:
+        return ""
+    lines = []
+    for key, other in group.items():
+        hreflangs = LOCALES[key][2]
+        for hreflang in (hreflangs if isinstance(hreflangs, tuple) else (hreflangs,)):
+            lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{GUIDE_TEXT[key]["folder"]}{other}/">')
+    if "en" in group:
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}{GUIDE_TEXT["en"]["folder"]}{group["en"]}/">')
+    return "\n".join(lines) + "\n"
+
+GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
     padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
   .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
@@ -768,6 +812,8 @@ GUIDE_STYLE = STYLE.split("  header.top")[0] + """
   footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
   footer a.mail { margin-left: 0; color: #ABB7C8; }
   footer a:hover { text-decoration: underline; }
+  footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
+  footer .also a { margin: 0; }
   @media (max-width: 480px) { .app { grid-template-columns: 1fr; } .app img.icon { grid-row: auto; }
     footer a { margin: 0 14px 0 0; } }
 """
@@ -824,7 +870,7 @@ def long_date(lang, iso):
     t = GUIDE_TEXT[lang]
     return t["date"].format(d=day.day, m=t["months"][day.month - 1], y=day.year)
 
-def guide_head(lang, title, desc, url, kind, jsonld):
+def guide_head(lang, title, desc, url, kind, jsonld, alternates=""):
     root = "../" * url[len(BASE):].count("/")
     return f"""<!doctype html>
 <html lang="{LOCALES[lang][1]}">
@@ -835,7 +881,7 @@ def guide_head(lang, title, desc, url, kind, jsonld):
 <meta name="description" content="{desc}">
 <meta name="apple-itunes-app" content="app-id={APP_ID}">
 <link rel="canonical" href="{url}">
-<meta property="og:type" content="{kind}">
+{alternates}<meta property="og:type" content="{kind}">
 <meta property="og:site_name" content="Amano">
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
@@ -873,6 +919,7 @@ def guide_foot(lang):
       <a href="{BASE}support/">{s['support']}</a>{guides_link(lang)}
       <a href="{guide_store(lang)}">{s['store']}</a>
     </span>
+    {calpaper_line(lang)}
   </div>
 </footer>
 </body>
@@ -902,7 +949,8 @@ def guide_page(lang, g, guides):
     related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
     if related:
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{t["related"]}</h2><ul>{related}</ul></nav>'
-    return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld]) + f"""  <main id="main">
+    return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
+                      guide_alternates(lang, g["slug"])) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{g['title']}</h1>
@@ -940,6 +988,11 @@ for key, (folder, _, _, _, _) in LOCALES.items():
     dest.write_text(page(key))
     urls.append(BASE + folder)
     print("wrote", dest.relative_to(ROOT))
+
+for group in GUIDE_GROUPS:
+    for lang, slug in group.items():
+        if not (ROOT / "src" / "guides" / lang / f"{slug}.md").exists():
+            sys.exit(f"GUIDE_GROUPS: no {lang} guide {slug}")
 
 # A guide's lastmod is its own "updated" date, the dateModified in its JSON-LD.
 modified = {}
