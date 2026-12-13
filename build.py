@@ -1033,7 +1033,8 @@ def alt_alternates(slug):
 # Tools: small jobs that run entirely in the browser (the owner, 13 Dec 2026).
 # A source is src/tools/<lang>/<slug>.md, a guide's header plus "script" (the
 # file in assets/tools/ it runs), with a {{tool}} line where
-# src/tools/<lang>/<slug>.ui.html goes. Every tool page carries TOOL_CSP:
+# src/tools/<lang>/<slug>.ui.html goes. assets/tools/pdf.js, the shared PDF
+# writer, loads first. Every tool page carries TOOL_CSP:
 # connect-src 'none' blocks every request its script could make, so what
 # people pick stays on their device; check-site checks it's there.
 TOOL_CSP = ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; '
@@ -1120,6 +1121,7 @@ def tool_page(lang, tool):
     {app_card(lang, root)}
     {related}
   </main>
+  <script src="{root}assets/tools/pdf.js" defer></script>
   <script src="{root}assets/tools/{tool['script']}.js" defer></script>
 """ + guide_foot(lang)
 

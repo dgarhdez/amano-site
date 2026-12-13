@@ -1,7 +1,7 @@
 // Photos to PDF, entirely in the browser. Each photo is drawn on a canvas,
-// re-encoded as JPEG and embedded as one PDF page (DCTDecode), so no
-// library is needed. The page's Content-Security-Policy blocks every
-// connection: nothing here can upload what people pick.
+// re-encoded as JPEG and made into one PDF page by pdf.js. The page's
+// Content-Security-Policy blocks every connection: nothing here can upload
+// what people pick.
 (() => {
   "use strict";
   const $ = (id) => document.getElementById(id);
@@ -118,47 +118,6 @@
     return { ...image, pageW, pageH, drawW, drawH, x: (pageW - drawW) / 2, y: (pageH - drawH) / 2 };
   }
 
-  function pdf(pages) {
-    const encoder = new TextEncoder();
-    const chunks = [], offsets = [];
-    let length = 0;
-    const push = (data) => {
-      const bytes = typeof data === "string" ? encoder.encode(data) : data;
-      chunks.push(bytes);
-      length += bytes.length;
-    };
-    const object = (number, write) => {
-      offsets[number] = length;
-      push(`${number} 0 obj\n`);
-      write();
-      push("\nendobj\n");
-    };
-    const n = (value) => (Math.round(value * 100) / 100).toString();
-    push("%PDF-1.4\n");
-    push(new Uint8Array([0x25, 0xe2, 0xe3, 0xcf, 0xd3, 0x0a]));
-    object(1, () => push("<< /Type /Catalog /Pages 2 0 R >>"));
-    const kids = pages.map((_, i) => `${3 + 3 * i} 0 R`).join(" ");
-    object(2, () => push(`<< /Type /Pages /Kids [${kids}] /Count ${pages.length} >>`));
-    pages.forEach((page, i) => {
-      const content = `q ${n(page.drawW)} 0 0 ${n(page.drawH)} ${n(page.x)} ${n(page.y)} cm /Im${i} Do Q`;
-      object(3 + 3 * i, () => push(`<< /Type /Page /Parent 2 0 R /MediaBox [0 0 ${n(page.pageW)} ${n(page.pageH)}] ` +
-        `/Resources << /XObject << /Im${i} ${5 + 3 * i} 0 R >> >> /Contents ${4 + 3 * i} 0 R >>`));
-      object(4 + 3 * i, () => push(`<< /Length ${content.length} >>\nstream\n${content}\nendstream`));
-      object(5 + 3 * i, () => {
-        push(`<< /Type /XObject /Subtype /Image /Width ${page.w} /Height ${page.h} /ColorSpace /DeviceRGB ` +
-          `/BitsPerComponent 8 /Filter /DCTDecode /Length ${page.jpeg.length} >>\nstream\n`);
-        push(page.jpeg);
-        push("\nendstream");
-      });
-    });
-    const count = 3 + 3 * pages.length;
-    const xref = length;
-    push(`xref\n0 ${count}\n0000000000 65535 f \n`);
-    for (let i = 1; i < count; i++) push(`${String(offsets[i]).padStart(10, "0")} 00000 n \n`);
-    push(`trailer\n<< /Size ${count} /Root 1 0 R >>\nstartxref\n${xref}\n%%EOF\n`);
-    return new Blob(chunks, { type: "application/pdf" });
-  }
-
   function size(bytes) {
     return bytes < 1e6 ? `${Math.max(1, Math.round(bytes / 1e3))} KB` : `${(bytes / 1e6).toFixed(1)} MB`;
   }
@@ -178,7 +137,7 @@
         return say(fill(strings.unreadable, { name: file.name }));
       }
     }
-    const blob = pdf(pages);
+    const blob = window.amanoPdf(pages);
     const name = ($("tool-name").value.trim().replace(/[\\/:*?"<>|]+/g, "-") || strings.fallback)
       .replace(/\.pdf$/i, "") + ".pdf";
     pdfFile = new File([blob], name, { type: "application/pdf" });
