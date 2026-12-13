@@ -957,15 +957,19 @@ def guide_page(lang, g, guides):
       <p class="checked">{g['checked']} · {t['updated']} <time datetime="{g['updated']}">{long_date(lang, g['updated'])}</time></p>
 {g['body']}
     </article>
-    <aside class="app">
+    {app_card(lang, root)}
+    {related}
+  </main>
+""" + guide_foot(lang)
+
+def app_card(lang, root):
+    t = GUIDE_TEXT[lang]
+    return f"""<aside class="app">
       <img class="icon" src="{root}assets/apple-touch-icon.png" alt="" width="64" height="64">
       <h2>Amano</h2>
       <p>{t['card']} {t['trial']}</p>
       <a class="store" href="{guide_store(lang)}"><img src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="144" height="48"></a>
-    </aside>
-    {related}
-  </main>
-""" + guide_foot(lang)
+    </aside>"""
 
 def hub_page(lang, guides):
     t = GUIDE_TEXT[lang]
@@ -978,6 +982,7 @@ def hub_page(lang, guides):
     <h1>{t['h1']}</h1>
     <p class="lede">{t['desc']}</p>
     <ul>{items}</ul>
+    {app_card(lang, "../" * url[len(BASE):].count("/"))}
   </main>
 """ + guide_foot(lang)
 
