@@ -3,7 +3,7 @@ title: How to sign a PDF on your iPhone without a subscription
 description: Sign a PDF on iPhone for free with Apple's Preview app, or with Amano when you want a signed copy that says what it's for while your original stays unchanged. No account needed.
 query: sign pdf on iphone without subscription
 published: 2026-12-12
-updated: 2026-12-12
+updated: 2026-12-13
 checked: Amano steps checked on version 1.7 · Apple's steps checked on its iPhone User Guide for iOS 26 and iOS 27
 related: scan-documents-pdf-iphone
 ---
@@ -28,6 +28,14 @@ Preview saves your signature into the PDF you opened. To keep an unsigned copy, 
 
 Preview signs the file you open. Amano signs a copy: the document you saved never changes, and you can send only the pages needed, marked with who the copy is for.
 
+### Make your signature once
+
+You can make it ahead of time: on Amano's home screen, tap the **Settings** button, then **Add your signature** under **Signature**. Or make it the first time you sign a copy, when you tap **Add signature**. Either way, tap **Draw signature**, sign above the line and tap **Done**, or tap **Type** and enter your name. Then tap **Save**.
+
+Your signature stays on this iPhone. It isn't synced to iCloud or included in your iPhone's backup, so on another iPhone you make it again. Amano adds it only to copies you choose to share.
+
+To change it, tap **Replace signature** in Settings, or **Edit signature** while you're placing it on a copy. Copies you've already shared don't change. To delete it, tap **Remove signature** in Settings.
+
 ### Get the PDF into Amano
 
 - **From Mail or another app:** open the PDF, tap the share button and choose **Save to Amano**.
@@ -36,7 +44,7 @@ Preview signs the file you open. Amano signs a copy: the document you saved neve
 ### Sign it and send it
 
 1. Open the document and tap **Share**.
-2. Tap **Add signature**. The first time, tap **Draw signature**, sign above the line and tap **Done**, or tap **Type** and enter your name. Then tap **Save**. Your signature stays on this device and is only added to copies you choose to share.
+2. Tap **Add signature**. If you haven't made your signature yet, make it as above.
 3. Drag the signature where it goes and pinch to resize it. If the document has several pages or files, pick the **Page** or **File** first.
 4. If you want, tap **Add watermark** to write who the copy is for, such as "For client review only", or **Add share date** to stamp the day you send it.
 5. To leave pages out, tap **Files and pages to include**.
