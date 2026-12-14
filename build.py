@@ -140,7 +140,7 @@ S = {
 ),
 "fr": dict(
     title="Amano : Scanner et signer — Papiers privés, sans compte",
-    desc="Scanne, signe et partage tes papiers depuis un seul endroit privé. Chaque copie dit à quoi elle sert et l’original ne change pas. Sans compte ni abonnement.",
+    desc="Scanne, remplis et signe tes PDF sur iPhone, et partage des copies qui disent à quoi elles servent. Sans compte ni serveur Amano. Paie une fois, sans abonnement.",
     getapp="Obtenir l’app",
     h1="Scanne, signe, partage. <em>En privé.</em> Sans&nbsp;abonnement.",
     lede="Scanne, remplis et signe tes PDF sur ton iPhone, et partage des copies qui disent à quoi elles servent. Sans compte. Aucun serveur Amano.",
@@ -171,7 +171,7 @@ S = {
 ),
 "de": dict(
     title="Amano: PDF unterschreiben — Scannen, teilen, ohne Konto",
-    desc="Scannen, unterschreiben und teilen, alles an einem privaten Ort. Jede Kopie sagt, wofür sie ist. Das Original bleibt unverändert. Kein Konto, kein Abo.",
+    desc="Scanne, fülle und unterschreibe PDFs auf deinem iPhone und teile Kopien, die sagen, wofür sie sind. Kein Konto, keine Amano-Server. Einmal zahlen, kein Abo.",
     getapp="App laden",
     h1="Scannen, unterschreiben, teilen. <em>Privat.</em> Kein&nbsp;Abo.",
     lede="Scanne PDFs, fülle sie aus und unterschreibe sie auf deinem iPhone. Teile Kopien, die sagen, wofür sie sind. Kein Konto. Keine Amano-Server.",
@@ -202,7 +202,7 @@ S = {
 ),
 "it": dict(
     title="Amano: Firma documenti — Copie sicure, senza account",
-    desc="Scansiona, firma e condividi i tuoi documenti da un unico posto privato. Ogni copia dice a cosa serve e l’originale non cambia. Nessun account, nessun abbonamento.",
+    desc="Scansiona, compila e firma PDF sul tuo iPhone e condividi copie che dicono a cosa servono. Nessun account, nessun server Amano. Paga una volta, nessun abbonamento.",
     getapp="Scarica l’app",
     h1="Scansiona, firma, condividi. <em>In privato.</em> Nessun&nbsp;abbonamento.",
     lede="Scansiona, compila e firma PDF sul tuo iPhone e condividi copie che dicono a cosa servono. Nessun account. Nessun server Amano.",
@@ -233,7 +233,7 @@ S = {
 ),
 "pt": dict(
     title="Amano: Digitalizar e assinar — Documentos privados, sem conta",
-    desc="Digitalize, assine e partilhe os seus documentos num só lugar privado. Cada cópia diz para que serve e o original não muda. Sem conta nem subscrição: paga uma vez.",
+    desc="Digitalize, preencha e assine PDF no seu iPhone, e partilhe cópias que dizem para que servem. Sem conta, sem servidores Amano. Pague uma vez, sem subscrição.",
     getapp="Obter a app",
     h1="Digitalize, assine, partilhe. <em>Em privado.</em> Sem&nbsp;subscrição.",
     lede="Digitalize, preencha e assine PDF no seu iPhone, e partilhe cópias que dizem para que servem. Sem conta. Sem servidores Amano.",
@@ -264,7 +264,7 @@ S = {
 ),
 "tr": dict(
     title="Amano — Belgeleri tarayın, imzalayın, paylaşın",
-    desc="Belgelerinizi tek bir özel yerde tarayın, imzalayın ve paylaşın. Her kopya ne için olduğunu söyler, orijinal hiç değişmez. Hesap yok, abonelik yok: tek seferlik ödeme.",
+    desc="iPhone’unuzda PDF tarayın, doldurun ve imzalayın; ne için olduğunu yazan kopyalar paylaşın. Hesap yok, Amano sunucusu yok. Bir kez ödeyin, abonelik yok.",
     getapp="Uygulamayı edin",
     h1="Tarayın, imzalayın, paylaşın. <em>Tek bir özel yerde.</em> Abonelik&nbsp;yok.",
     lede="iPhone’unuzda PDF tarayın, doldurun ve imzalayın; ne için olduğunu yazan kopyalar paylaşın. Hesap yok. Amano sunucusu yok.",
