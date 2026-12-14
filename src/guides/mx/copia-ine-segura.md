@@ -48,6 +48,8 @@ Escribe quién recibe la copia y para qué trámite, de forma que no sirva para 
 
 Una marca de agua no impide que alguien copie o use la copia, ni la vuelve inútil para otros fines. Lo que hace es dejar escrito a quién se la diste y para qué.
 
+Si no tienes Amano, [Marca de agua para la copia de tu INE](/mx/herramientas/marca-de-agua-ine/) pone la nota sobre la foto en tu navegador, sin subir nada.
+
 ## Cuánto cuesta
 
 Amano no tiene cuenta ni suscripción: los primeros 7 días tienes todas las funciones, sin cobro automático, y después un solo pago lo deja desbloqueado. Las copias con marca de agua necesitan la prueba o el pago; sin ellos puedes seguir viendo tus documentos y compartir copias simples.

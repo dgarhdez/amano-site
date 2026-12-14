@@ -1,0 +1,24 @@
+<section class="tool">
+  <label class="name">Documento <select id="tool-kind" class="wide">
+    <option data-name="INE" data-year-only="true" selected>INE (credencial para votar)</option>
+    <option data-name="Pasaporte">Pasaporte</option>
+    <option data-name="Licencia de conducir">Licencia de conducir</option>
+    <option data-name="">Otro</option>
+  </select></label>
+  <label class="name">Nombre en tu calendario <input id="tool-docname" class="wide" maxlength="60" autocomplete="off"></label>
+  <label class="name" id="tool-date-row" hidden>Fecha de vencimiento, como viene impresa <input id="tool-expiry" type="date"></label>
+  <label class="name" id="tool-year-row">Año de vigencia que dice la credencial <input id="tool-year" type="number" inputmode="numeric" min="2000" max="2100" placeholder="2026"></label>
+  <fieldset class="opts">
+    <legend>Recordarme</legend>
+    <label><input type="checkbox" name="tool-when" value="6" checked> 6 meses antes</label>
+    <label><input type="checkbox" name="tool-when" value="3" checked> 3 meses antes</label>
+    <label><input type="checkbox" name="tool-when" value="1"> 1 mes antes</label>
+    <label><input type="checkbox" name="tool-when" value="0"> El día que vence</label>
+  </fieldset>
+  <button id="tool-make" class="make" type="button">Hacer los avisos</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <ul id="tool-plan" class="plan"></ul>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Agregar al calendario (.ics)</a> <button id="tool-share" type="button" hidden>Compartir</button></p>
+  <noscript><p class="note">Esta herramienta funciona en tu navegador, así que necesita JavaScript. Sin él, Amano guarda avisos de vencimiento en tu iPhone: mira <a href="/mx/guias/cuando-vence-ine/">¿Cuándo vence tu INE?</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"noDate": "Elige la fecha de vencimiento que viene en el documento.", "noYear": "Escribe el año que dice la credencial.", "noWhen": "Elige al menos un aviso.", "renewTitle": "Renovar {doc}: vence el {date}", "dayTitle": "{doc} vence hoy ({date})", "detail": "{doc} vence el {date}.", "made": "Tus {count} avisos están listos.", "made1": "Tu aviso está listo.", "expired": "{doc} venció el {date}: tramita la renovación cuanto antes.", "allPast": "Esas fechas de aviso ya pasaron: {doc} vence el {date}. Marca «El día que vence» o tramita la renovación ya.", "skipped": " {count} fechas de aviso ya habían pasado y no van en el archivo.", "skipped1": " 1 fecha de aviso ya había pasado y no va en el archivo.", "fallbackName": "Documento", "fileName": "avisos-vencimiento"}</script>
+</section>

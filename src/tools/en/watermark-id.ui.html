@@ -1,0 +1,14 @@
+<section class="tool">
+  <label class="pick"><input type="file" id="tool-files" accept="image/*" multiple> Choose photos of your ID</label>
+  <p class="hint">The front and the back, for example. Each photo becomes one page of the PDF.</p>
+  <ol class="thumbs" id="tool-list"></ol>
+  <label class="name">Who it's for and why <input id="tool-note" class="wide" maxlength="120" placeholder="For the lease application at 12 Oak St only" autocomplete="off"></label>
+  <label class="check"><input type="checkbox" id="tool-date"> Add today's date</label>
+  <canvas id="tool-preview" class="preview" hidden></canvas>
+  <button id="tool-make-pdf" class="make" type="button" disabled>Make the PDF</button>
+  <button id="tool-make-image" class="make" type="button" hidden>Make an image</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Save</a> <button id="tool-share" type="button" hidden>Share</button></p>
+  <noscript><p class="note">This tool works in your browser, so it needs JavaScript. Without it, Amano does the same on your iPhone: see <a href="/guides/watermark-id-copy-iphone/">How to watermark a PDF on iPhone and send a copy of your ID safely</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"up": "Move up", "down": "Move down", "remove": "Remove", "none": "Choose at least one photo.", "noNote": "Type who the copy is for and why.", "making": "Making the copy…", "madePdf": "Your copy is ready: a PDF of {pages} pages.", "madePdf1": "Your copy is ready: a PDF of 1 page.", "madeImage": "Your copy is ready: a JPEG image.", "unreadable": "This browser can't read {name}. If it's a HEIC photo, try Safari, or save it as a JPEG first.", "sent": "Sent {date}", "fallback": "id-copy"}</script>
+</section>

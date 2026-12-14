@@ -45,13 +45,25 @@
 - [How to turn photos into a PDF on iPhone (JPG to PDF)](https://getamano.app/guides/photos-to-pdf-iphone/): Combine photos, or photos and a PDF, into one PDF on iPhone with Apple’s Preview or Amano, without uploading anything to a website.
 - [Watermark your ID copy before you send it: iPhone steps](https://getamano.app/guides/watermark-id-copy-iphone/): Check who’s asking, send only the side they need, and mark the copy with who it’s for. The FTC’s advice, and the steps with Amano or Apple’s Markup.
 
+## Alternatives: English
+
+- [CamScanner alternative without a subscription](https://getamano.app/alternatives/camscanner/): CamScanner sells Premium by the week, month or year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.
+
+## Alternatives: Español (México)
+
+- [Alternativa a CamScanner sin suscripción](https://getamano.app/mx/alternativas/camscanner/): CamScanner vende Premium por semana, por mes o por año. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad de las dos apps en el App Store.
+
 ## Tools: English (they run in the browser and upload nothing)
 
+- [Add a watermark to a photo of your ID, without uploading it](https://getamano.app/tools/watermark-id/): Write who the copy is for, like “For the lease application only”, across a photo of your ID, in your browser. Nothing is uploaded. Save a PDF or an image.
 - [Free photo to PDF converter that never uploads your photos](https://getamano.app/tools/photos-to-pdf/): Combine photos into one PDF in your browser. Nothing is uploaded: the page can’t connect anywhere. Choose the order, the page size and the name.
+- [Passport and ID expiration reminder for your calendar](https://getamano.app/tools/expiration-reminder/): Type the expiration date on your passport, driver's license or ID, choose how early to hear about it, and get calendar reminders. Nothing is uploaded.
 
 ## Tools: Español (México) (they run in the browser and upload nothing)
 
+- [Aviso antes de que venza tu INE, en tu calendario](https://getamano.app/mx/herramientas/aviso-vencimiento-ine/): Pon el año de vigencia de tu INE, o la fecha de tu pasaporte o licencia, elige cuándo quieres el aviso y agrégalo a tu calendario. No se sube nada.
 - [Fotos a PDF en tu navegador, sin subirlas](https://getamano.app/mx/herramientas/fotos-a-pdf/): Convierte tus fotos en un solo PDF aquí mismo, en tu navegador. No se sube nada: esta página no puede conectarse a ningún lado. Elige el orden y el tamaño.
+- [Marca de agua para la copia de tu INE, sin subirla](https://getamano.app/mx/herramientas/marca-de-agua-ine/): Escribe para quién es la copia, como «Solo para el contrato de renta», sobre la foto de tu INE, en tu navegador. No se sube nada. Guárdala en PDF o imagen.
 
 ## App
 
