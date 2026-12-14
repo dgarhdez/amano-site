@@ -1078,6 +1078,11 @@ def breadcrumbs(lang, trail):
     links = " › ".join(f'<a href="{url}">{name}</a>' for name, url in trail[:-1])
     return jsonld, f'<nav class="crumbs" aria-label="{GUIDE_TEXT[lang]["crumbs"]}">{links}</nav>'
 
+def banner_campaign(lang, section=None):
+    # Safari's Smart App Banner on guides shares the guides' campaign; on the
+    # comparisons, one per language, so neither falls under the reporting floor.
+    return f"web-{lang}-alt" if section is ALT_TEXT else f"guide-{lang}"
+
 def guide_page(lang, g, guides, section=None):
     t, sec = GUIDE_TEXT[lang], (section or GUIDE_TEXT)[lang]
     hub = BASE + sec["folder"]
@@ -1096,7 +1101,7 @@ def guide_page(lang, g, guides, section=None):
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{sec.get("related", t["related"])}</h2><ul>{related}</ul></nav>'
     alternates = alt_alternates(g["slug"]) if section is ALT_TEXT else guide_alternates(lang, g["slug"])
     return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
-                      alternates) + f"""  <main id="main">
+                      alternates, banner=banner_campaign(lang, section)) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{g['title']}</h1>
@@ -1123,7 +1128,8 @@ def hub_page(lang, guides, section=None):
     crumbs_ld, crumbs = breadcrumbs(lang, [(GUIDE_TEXT[lang]["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
     items = "".join(f'<li><a href="{url}{g["slug"]}/">{g["title"]}<span>{g["description"]}</span></a></li>'
                     for g in guides)
-    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld]) + f"""  <main id="main" class="hub">
+    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld],
+                      banner=banner_campaign(lang, section)) + f"""  <main id="main" class="hub">
     {crumbs}
     <h1>{t['h1']}</h1>
     <p class="lede">{t['desc']}</p>

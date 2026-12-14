@@ -99,6 +99,10 @@ and `mx`, and the placements:
 So twelve per language, from `web-en-photos-line` to `web-mx-reminder-banner`.
 Nothing on the page reports back: the token rides in the App Store link.
 
+Safari's Smart App Banner carries a campaign too: the guides' shared
+`guide-<lang>` on guides and their hubs, `web-<lang>-alt` on the comparison
+pages and their hubs, and the tool's own `…-banner` on tool pages.
+
 The "write a review" link is deliberately **untagged**: it is aimed at people
 who already installed, and tagging it would count them as new installs.
 
