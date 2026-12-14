@@ -5,6 +5,7 @@ query: camscanner alternative
 published: 2026-12-13
 updated: 2026-12-13
 checked: CamScanner's and Amano's US App Store pages read on 13 December 2026 · Amano steps checked on version 1.7
+related: adobe-scan genius-scan
 ---
 
 If you want CamScanner's job, scanning paper into PDFs on your iPhone, without a subscription, Amano is a one-time purchase with no account. CamScanner is free to download and sells Premium by the week, the month or the year. Here's what the App Store showed for both on 13 December 2026.

@@ -964,7 +964,7 @@ def guide_page(lang, g, guides, section=None):
     crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (sec["nav"], hub), (g["title"], url)])
     related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
     if related:
-        related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{t["related"]}</h2><ul>{related}</ul></nav>'
+        related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{sec.get("related", t["related"])}</h2><ul>{related}</ul></nav>'
     alternates = alt_alternates(g["slug"]) if section is ALT_TEXT else guide_alternates(lang, g["slug"])
     return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
                       alternates) + f"""  <main id="main">
@@ -1011,10 +1011,12 @@ def hub_page(lang, guides, section=None):
 ALT_TEXT = {
     "en": dict(folder="alternatives/", nav="Alternatives", title="Alternatives to scanner and PDF apps",
                h1="Alternatives to scanner and PDF apps",
-               desc="How Amano compares with the scanner and PDF apps people search for: their App Store prices and privacy labels beside Amano's."),
+               desc="How Amano compares with the scanner and PDF apps people search for: their App Store prices and privacy labels beside Amano's.",
+               related="Other alternatives"),
     "mx": dict(folder="mx/alternativas/", nav="Alternativas", title="Alternativas a apps de escáner y PDF",
                h1="Alternativas a apps de escáner y PDF",
-               desc="Cómo se compara Amano con las apps de escáner y PDF que más se buscan: sus precios y etiquetas de privacidad en el App Store, junto a las de Amano."),
+               desc="Cómo se compara Amano con las apps de escáner y PDF que más se buscan: sus precios y etiquetas de privacidad en el App Store, junto a las de Amano.",
+               related="Otras alternativas"),
 }
 
 def alt_alternates(slug):

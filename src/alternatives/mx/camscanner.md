@@ -5,6 +5,7 @@ query: alternativa a camscanner
 published: 2026-12-13
 updated: 2026-12-13
 checked: Páginas de CamScanner y de Amano en el App Store de México consultadas el 13 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
+related: adobe-scan genius-scan
 ---
 
 Si quieres hacer lo que hace CamScanner, escanear papeles a PDF en tu iPhone, sin pagar una suscripción, Amano es un solo pago y no pide cuenta. CamScanner se descarga sin costo y vende Premium por semana, por mes o por año. Esto es lo que mostraba el App Store de México de las dos apps el 13 de diciembre de 2026.
