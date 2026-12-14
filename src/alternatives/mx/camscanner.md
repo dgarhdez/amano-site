@@ -5,6 +5,7 @@ query: alternativa a camscanner
 published: 2026-12-13
 updated: 2026-12-13
 checked: Páginas de CamScanner y de Amano en el App Store de México consultadas el 13 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
+related: adobe-scan genius-scan
 ---
 
 Si quieres hacer lo que hace CamScanner, escanear papeles a PDF en tu iPhone, sin pagar una suscripción, Amano es un solo pago y no pide cuenta. CamScanner se descarga sin costo y vende Premium por semana, por mes o por año. Esto es lo que mostraba el App Store de México de las dos apps el 13 de diciembre de 2026.
@@ -17,10 +18,20 @@ Si necesitas tus escaneos en Word o TXT, o mandar un fax, CamScanner lo hace y A
 
 ## Precios en el App Store
 
-Estas son las compras dentro de la app que mostraba cada página del App Store de México el 13 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos):
+Estas son las compras dentro de la app que mostraba cada página del App Store de México el 13 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos), agrupadas según cada cuánto se renueva cada plan, donde la página lo indica.
 
-- **CamScanner:** CamScanner Premium(1 week) $199.00 · Premium Account(1 Month) $229.00 · Premium Account (1 year) $969.00, $989.00 y $1,399.00 · CamScanner Cuenta Premium $899.00 y $989.00 · CamScanner Premium $149.00 y $699.00 · Cuenta Premium $99.00
-- **Amano:** 7-Day Trial $0.00 · Amano Unlimited $149.00, un solo pago.
+::: prices 13 de diciembre de 2026
+CamScanner
+week | CamScanner Premium(1 week) | $199.00
+month | Premium Account(1 Month) | $229.00
+year | Premium Account (1 year) | $969.00, $989.00, $1,399.00
+unknown | CamScanner Cuenta Premium | $899.00, $989.00
+unknown | CamScanner Premium | $149.00, $699.00
+unknown | Cuenta Premium | $99.00
+Amano
+once | Amano Unlimited | $149.00
+trial | 7-Day Trial | $0.00
+:::
 
 ## Etiquetas de privacidad en el App Store
 
