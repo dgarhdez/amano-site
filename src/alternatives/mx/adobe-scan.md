@@ -5,7 +5,7 @@ query: alternativa a adobe scan
 published: 2026-12-14
 updated: 2026-12-14
 checked: Páginas de Adobe Scan y de Amano en el App Store de México consultadas el 14 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
-related: camscanner genius-scan
+related: camscanner genius-scan smallpdf
 ---
 
 Si quieres hacer lo que hace Adobe Scan, escanear papeles a PDF en tu iPhone, sin pagar una suscripción, Amano es un solo pago y no pide cuenta. Adobe Scan se descarga sin costo, vende planes Plus y Premium, y su descripción del App Store dice: «Los escaneos se guardan automáticamente en Adobe Document Cloud». Esto es lo que mostraba el App Store de México de las dos apps el 14 de diciembre de 2026.

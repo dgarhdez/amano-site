@@ -812,7 +812,11 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
   .price-card li:first-child { border-top: 0; }
-  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-card li { flex-wrap: wrap; }
+  .price-card li > span:first-child { flex: 1 0 8.5em; }
+  .price span { white-space: nowrap; }
+  .price span:not(:last-child)::after { content: " · "; white-space: pre; }
   .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
   .price-year-row { display: grid; gap: 16px; }
   .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
@@ -916,7 +920,7 @@ def price_block(lines, lang):
             if not plans:
                 continue
             tag = f' <span class="renews">{t["renews"]}</span>' if kind in PRICE_YEAR else ""
-            items = "".join(f'<li><span>{inline(name)}</span>' + (f'<span class="price">{" · ".join(prices)}</span>' if prices
+            items = "".join(f'<li><span>{inline(name)}</span>' + (f'<span class="price">{"".join(f"<span>{price}</span>" for price in prices)}</span>' if prices
                             else f'<span class="price unlisted">{t["amano_price"]}</span>') + '</li>' for _, name, prices in plans)
             body += f'<p class="price-label">{t[kind]}{tag}</p><ul>{items}</ul>'
         if amano and any(not prices for _, _, prices in app["plans"]):

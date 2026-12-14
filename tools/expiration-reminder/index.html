@@ -92,7 +92,11 @@
   .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
   .price-card li:first-child { border-top: 0; }
-  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-card li { flex-wrap: wrap; }
+  .price-card li > span:first-child { flex: 1 0 8.5em; }
+  .price span { white-space: nowrap; }
+  .price span:not(:last-child)::after { content: " · "; white-space: pre; }
   .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
   .price-year-row { display: grid; gap: 16px; }
   .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }

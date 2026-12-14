@@ -87,7 +87,11 @@
   .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
   .price-card li:first-child { border-top: 0; }
-  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-card li { flex-wrap: wrap; }
+  .price-card li > span:first-child { flex: 1 0 8.5em; }
+  .price span { white-space: nowrap; }
+  .price span:not(:last-child)::after { content: " · "; white-space: pre; }
   .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
   .price-year-row { display: grid; gap: 16px; }
   .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
@@ -125,7 +129,7 @@
     <nav class="crumbs" aria-label="Ruta de navegación"><a href="https://getamano.app/mx/">Amano</a></nav>
     <h1>Alternativas a apps de escáner y PDF</h1>
     <p class="lede">Cómo se compara Amano con las apps de escáner y PDF que más se buscan: sus precios y etiquetas de privacidad en el App Store, junto a las de Amano.</p>
-    <ul><li><a href="https://getamano.app/mx/alternativas/camscanner/">Alternativa a CamScanner sin suscripción<span>CamScanner vende Premium por semana, por mes o por año. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad de las dos apps en el App Store.</span></a></li><li><a href="https://getamano.app/mx/alternativas/adobe-scan/">Alternativa a Adobe Scan sin suscripción<span>Adobe Scan guarda tus escaneos en Adobe Document Cloud y vende planes Plus y Premium. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad.</span></a></li><li><a href="https://getamano.app/mx/alternativas/genius-scan/">Alternativa a Genius Scan sin suscripción<span>Genius Scan es gratuito y vende planes Plus y Ultra con más funciones. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad en el App Store.</span></a></li></ul>
+    <ul><li><a href="https://getamano.app/mx/alternativas/camscanner/">Alternativa a CamScanner sin suscripción<span>CamScanner vende Premium por semana, por mes o por año. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad de las dos apps en el App Store.</span></a></li><li><a href="https://getamano.app/mx/alternativas/adobe-scan/">Alternativa a Adobe Scan sin suscripción<span>Adobe Scan guarda tus escaneos en Adobe Document Cloud y vende planes Plus y Premium. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad.</span></a></li><li><a href="https://getamano.app/mx/alternativas/genius-scan/">Alternativa a Genius Scan sin suscripción<span>Genius Scan es gratuito y vende planes Plus y Ultra con más funciones. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad en el App Store.</span></a></li><li><a href="https://getamano.app/mx/alternativas/smallpdf/">Alternativa a Smallpdf sin suscripción<span>Smallpdf vende planes mensuales y anuales para sus herramientas de PDF. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad en el App Store.</span></a></li></ul>
     <aside class="app">
       <img class="icon" src="../../assets/apple-touch-icon.png" alt="" width="64" height="64">
       <h2>Amano</h2>

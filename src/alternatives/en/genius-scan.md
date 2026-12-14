@@ -5,7 +5,7 @@ query: genius scan alternative
 published: 2026-12-14
 updated: 2026-12-14
 checked: Genius Scan's and Amano's US App Store pages read on 14 December 2026 · Amano steps checked on version 1.7
-related: camscanner adobe-scan
+related: camscanner adobe-scan smallpdf
 ---
 
 If you want Genius Scan's job, scanning paper into PDFs on your iPhone, without a subscription, Amano is a one-time purchase with no account. Genius Scan is free to use and sells Plus and Ultra subscriptions for more features. Here's what the App Store showed for both on 14 December 2026.
@@ -26,7 +26,7 @@ unknown | Genius Scan Plus | $1.99, $11.99
 unknown | Genius Scan Ultra | $4.99, $39.99, $49.99
 note | Its description says: "Subscriptions automatically renew unless auto-renew is turned off no later than 24 hours before the end of the current period."
 Amano
-once | Amano Unlimited |
+once | Amano Unlimited | $12.99
 trial | 7-Day Trial | $0.00
 :::
 

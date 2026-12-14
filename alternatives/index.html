@@ -87,7 +87,11 @@
   .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
     padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
   .price-card li:first-child { border-top: 0; }
-  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price { margin-left: auto; font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-card li { flex-wrap: wrap; }
+  .price-card li > span:first-child { flex: 1 0 8.5em; }
+  .price span { white-space: nowrap; }
+  .price span:not(:last-child)::after { content: " · "; white-space: pre; }
   .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
   .price-year-row { display: grid; gap: 16px; }
   .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
@@ -125,7 +129,7 @@
     <nav class="crumbs" aria-label="Breadcrumb"><a href="https://getamano.app/">Amano</a></nav>
     <h1>Alternatives to scanner and PDF apps</h1>
     <p class="lede">How Amano compares with the scanner and PDF apps people search for: their App Store prices and privacy labels beside Amano's.</p>
-    <ul><li><a href="https://getamano.app/alternatives/camscanner/">CamScanner alternative without a subscription<span>CamScanner sells Premium by the week, month or year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.</span></a></li><li><a href="https://getamano.app/alternatives/adobe-scan/">Adobe Scan alternative without a subscription<span>Adobe Scan saves scans to Adobe Document Cloud and sells Plus and Premium plans. Amano is one payment, with no account. App Store prices and privacy labels.</span></a></li><li><a href="https://getamano.app/alternatives/genius-scan/">Genius Scan alternative without a subscription<span>Genius Scan is free to use and sells Plus and Ultra plans for more features. Amano is one payment, with no account. App Store prices and privacy labels.</span></a></li></ul>
+    <ul><li><a href="https://getamano.app/alternatives/camscanner/">CamScanner alternative without a subscription<span>CamScanner sells Premium by the week, month or year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.</span></a></li><li><a href="https://getamano.app/alternatives/adobe-scan/">Adobe Scan alternative without a subscription<span>Adobe Scan saves scans to Adobe Document Cloud and sells Plus and Premium plans. Amano is one payment, with no account. App Store prices and privacy labels.</span></a></li><li><a href="https://getamano.app/alternatives/genius-scan/">Genius Scan alternative without a subscription<span>Genius Scan is free to use and sells Plus and Ultra plans for more features. Amano is one payment, with no account. App Store prices and privacy labels.</span></a></li><li><a href="https://getamano.app/alternatives/smallpdf/">Smallpdf alternative without a subscription<span>Smallpdf sells monthly and yearly plans for its PDF tools. Amano is one payment, with no account. App Store prices and privacy labels.</span></a></li></ul>
     <aside class="app">
       <img class="icon" src="../assets/apple-touch-icon.png" alt="" width="64" height="64">
       <h2>Amano</h2>
