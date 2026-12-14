@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://getamano.app/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://getamano.app/es/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://getamano.app/mx/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://getamano.app/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://getamano.app/es/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://getamano.app/mx/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://getamano.app/fr/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://getamano.app/de/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://getamano.app/it/</loc><lastmod>2026-12-14</lastmod></url>
@@ -39,6 +39,6 @@
   <url><loc>https://getamano.app/mx/herramientas/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://getamano.app/support/</loc><lastmod>2026-12-13</lastmod></url>
   <url><loc>https://getamano.app/support/sync-two-devices/</loc><lastmod>2026-12-13</lastmod></url>
-  <url><loc>https://getamano.app/privacy/</loc><lastmod>2026-12-13</lastmod></url>
+  <url><loc>https://getamano.app/privacy/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://getamano.app/terms/</loc><lastmod>2026-12-13</lastmod></url>
 </urlset>
