@@ -5,7 +5,7 @@ query: adobe scan alternative
 published: 2026-12-14
 updated: 2026-12-14
 checked: Adobe Scan's and Amano's US App Store pages read on 14 December 2026 · Amano steps checked on version 1.7
-related: camscanner genius-scan
+related: camscanner genius-scan smallpdf
 ---
 
 If you want Adobe Scan's job, scanning paper into PDFs on your iPhone, without a subscription, Amano is a one-time purchase with no account. Adobe Scan is free to download, sells Plus and Premium plans, and its App Store description says "Scans are automatically saved to Adobe Document Cloud". Here's what the App Store showed for both on 14 December 2026.
@@ -29,7 +29,7 @@ year | Adobe Scan Plus - Yearly | $19.99
 unknown | Adobe Scan Premium | $3.99, $9.99, $49.99, $69.99
 unknown | Adobe PDF Pack | $9.99
 Amano
-once | Amano Unlimited |
+once | Amano Unlimited | $6.99
 trial | 7-Day Trial | $0.00
 :::
 

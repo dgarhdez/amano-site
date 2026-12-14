@@ -3,39 +3,40 @@ title: CamScanner alternative without a subscription
 description: CamScanner sells Premium by the week, month or year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.
 query: camscanner alternative
 published: 2026-12-13
-updated: 2026-12-13
-checked: CamScanner's and Amano's US App Store pages read on 13 December 2026 · Amano steps checked on version 1.7
-related: adobe-scan genius-scan
+updated: 2026-12-14
+checked: CamScanner's and Amano's US App Store pages read on 14 December 2026 · Amano steps checked on version 1.7
+related: adobe-scan genius-scan smallpdf
 ---
 
-If you want CamScanner's job, scanning paper into PDFs on your iPhone, without a subscription, Amano is a one-time purchase with no account. CamScanner is free to download and sells Premium by the week, the month or the year. Here's what the App Store showed for both on 13 December 2026.
+If you want CamScanner's job, scanning paper into PDFs on your iPhone, without a subscription, Amano is a one-time purchase with no account. CamScanner is free to download and sells Premium by the week, the month or the year. Here's what the App Store showed for both on 14 December 2026.
 
 ## What CamScanner does well
 
-In its App Store description, CamScanner "recognizes text automatically (OCR)" and lets you "scan, save, and share any document in PDF, JPG, Word, or TXT formats". It's one of the most-rated scanners on the App Store: 4.8 stars from 2,012,829 ratings in the US store.
+In its App Store description, CamScanner "recognizes text automatically (OCR)" and lets you "scan, save, and share any document in PDF, JPG, Word, or TXT formats". It's one of the most-rated scanners on the App Store: 4.8 stars from 2,013,850 ratings in the US store.
 
 If you need your scans as Word or TXT files, or want to send a fax, CamScanner does that and Amano doesn't.
 
 ## Prices on the App Store
 
-Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
+Both apps are free to download. These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-::: prices 13 December 2026
+::: prices 14 December 2026
 CamScanner
 week | CamScanner Premium(1 week) | $9.99
 month | Premium Account(1 Month) | $9.99
 year | Premium Account(1 year) | $59.99
+year | Premium Account (1 year) | $59.99
 unknown | CamScanner Premium | $6.99, $49.99, $69.99
 unknown | Premium Account | $4.99
 once | One-page Fax | $0.99
 Amano
-once | Amano Unlimited |
+once | Amano Unlimited | $6.99
 trial | 7-Day Trial | $0.00
 :::
 
 ## Privacy labels on the App Store
 
-Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 13 December 2026:
+Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 14 December 2026:
 
 | Section of the label | CamScanner | Amano |
 | --- | --- | --- |
@@ -61,7 +62,7 @@ Amano has no account and no subscription: every feature is included for 7 days, 
 
 ## Sources
 
-Read on 13 December 2026, in the US App Store:
+Read on 14 December 2026, in the US App Store:
 
 - [CamScanner - PDF Scanner App](https://apps.apple.com/us/app/id388627783), by INTSIG Information Co., Ltd
 - [Amano](https://apps.apple.com/us/app/id6809212902?pt=128749840&ct=guide-en&mt=8)

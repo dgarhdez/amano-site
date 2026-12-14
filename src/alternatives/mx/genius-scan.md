@@ -5,7 +5,7 @@ query: alternativa a genius scan
 published: 2026-12-14
 updated: 2026-12-14
 checked: Páginas de Genius Scan y de Amano en el App Store de México consultadas el 14 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
-related: camscanner adobe-scan
+related: camscanner adobe-scan smallpdf
 ---
 
 Si quieres hacer lo que hace Genius Scan, escanear papeles a PDF en tu iPhone, sin pagar una suscripción, Amano es un solo pago y no pide cuenta. Genius Scan es gratuito y vende suscripciones Plus y Ultra con más funciones. Esto es lo que mostraba el App Store de México de las dos apps el 14 de diciembre de 2026.
