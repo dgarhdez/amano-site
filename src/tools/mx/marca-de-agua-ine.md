@@ -3,8 +3,8 @@ title: Marca de agua para la copia de tu INE, sin subirla
 description: Escribe para quién es la copia, como «Solo para el contrato de renta», sobre la foto de tu INE, en tu navegador. No se sube nada. Guárdala en PDF o imagen.
 query: marca de agua ine
 published: 2026-12-13
-updated: 2026-12-13
-checked: Probado en Chrome en una Mac el 13 de diciembre de 2026
+updated: 2026-12-14
+checked: Probado en Safari en un iPhone y en Chrome en una Mac el 14 de diciembre de 2026
 script: watermark-id
 related: copia-ine-segura escanear-documentos-iphone
 ---

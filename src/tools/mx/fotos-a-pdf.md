@@ -3,8 +3,8 @@ title: Fotos a PDF en tu navegador, sin subirlas
 description: Convierte tus fotos en un solo PDF aquí mismo, en tu navegador. No se sube nada: esta página no puede conectarse a ningún lado. Elige el orden y el tamaño.
 query: foto a pdf
 published: 2026-12-13
-updated: 2026-12-13
-checked: Probado en Chrome en una Mac el 13 de diciembre de 2026
+updated: 2026-12-14
+checked: Probado en Safari en un iPhone y en Chrome en una Mac el 14 de diciembre de 2026
 script: photos-to-pdf
 related: convertir-fotos-pdf-iphone escanear-documentos-iphone
 ---
