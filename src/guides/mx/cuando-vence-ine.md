@@ -34,7 +34,7 @@ El trámite no cuesta nada: “Recuerda que todos los trámites son GRATUITOS”
 
 ## Cómo no pasarte de fecha con Amano
 
-Amano no consulta los datos del INE: la fecha la pones tú.
+Amano no consulta los datos del INE: la fecha la pones tú. Si no usas Amano, [Aviso antes de que venza tu INE](/mx/herramientas/aviso-vencimiento-ine/) hace en tu navegador un archivo con los avisos para tu calendario.
 
 1. Guarda tu credencial: toca **Añadir documento**, luego **Escanear documento**, y escanea las dos caras.
 2. Al guardarla, toca **Añadir caducidad (opcional)** y elige el 31 de diciembre del año de vigencia que dice tu credencial. Si Amano te propone una fecha, compárala con la credencial antes de tocar **Usar esta fecha**; si no coincide, toca **Elegir otra**.

@@ -1,0 +1,14 @@
+<section class="tool">
+  <label class="pick"><input type="file" id="tool-files" accept="image/*" multiple> Elegir fotos de tu INE</label>
+  <p class="hint">El frente y el reverso, por ejemplo. Cada foto será una página del PDF.</p>
+  <ol class="thumbs" id="tool-list"></ol>
+  <label class="name">Para quién es y para qué <input id="tool-note" class="wide" maxlength="120" placeholder="Solo para el contrato de renta de Av. Juárez 120" autocomplete="off"></label>
+  <label class="check"><input type="checkbox" id="tool-date"> Agregar la fecha de hoy</label>
+  <canvas id="tool-preview" class="preview" hidden></canvas>
+  <button id="tool-make-pdf" class="make" type="button" disabled>Hacer el PDF</button>
+  <button id="tool-make-image" class="make" type="button" hidden>Hacer una imagen</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Guardar</a> <button id="tool-share" type="button" hidden>Compartir</button></p>
+  <noscript><p class="note">Esta herramienta funciona en tu navegador, así que necesita JavaScript. Sin él, Amano hace lo mismo en tu iPhone: mira <a href="/mx/guias/copia-ine-segura/">Cómo mandar una copia de tu INE de forma segura</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"up": "Subir", "down": "Bajar", "remove": "Quitar", "none": "Elige al menos una foto.", "noNote": "Escribe para quién es la copia y para qué.", "making": "Haciendo la copia…", "madePdf": "Tu copia está lista: un PDF de {pages} páginas.", "madePdf1": "Tu copia está lista: un PDF de 1 página.", "madeImage": "Tu copia está lista: una imagen JPEG.", "unreadable": "Este navegador no puede leer {name}. Si es una foto HEIC, prueba en Safari o guárdala antes como JPEG.", "sent": "Enviada el {date}", "fallback": "copia-ine"}</script>
+</section>

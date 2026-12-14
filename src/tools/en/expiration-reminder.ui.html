@@ -1,0 +1,24 @@
+<section class="tool">
+  <label class="name">Document <select id="tool-kind" class="wide">
+    <option data-name="Passport" selected>Passport</option>
+    <option data-name="Driver's license">Driver's license</option>
+    <option data-name="ID card">ID card</option>
+    <option data-name="">Something else</option>
+  </select></label>
+  <label class="name">Name in your calendar <input id="tool-docname" class="wide" maxlength="60" autocomplete="off"></label>
+  <label class="name" id="tool-date-row">Expiration date, as printed <input id="tool-expiry" type="date"></label>
+  <label class="name" id="tool-year-row" hidden>Year <input id="tool-year" type="number" inputmode="numeric" min="2000" max="2100"></label>
+  <fieldset class="opts">
+    <legend>Remind me</legend>
+    <label><input type="checkbox" name="tool-when" value="6" checked> 6 months before</label>
+    <label><input type="checkbox" name="tool-when" value="3" checked> 3 months before</label>
+    <label><input type="checkbox" name="tool-when" value="1"> 1 month before</label>
+    <label><input type="checkbox" name="tool-when" value="0"> On the expiration date</label>
+  </fieldset>
+  <button id="tool-make" class="make" type="button">Make the reminders</button>
+  <p id="tool-status" class="status" role="status" aria-live="polite"></p>
+  <ul id="tool-plan" class="plan"></ul>
+  <p id="tool-result" class="result" hidden><a id="tool-save" class="button">Add to calendar (.ics)</a> <button id="tool-share" type="button" hidden>Share</button></p>
+  <noscript><p class="note">This tool works in your browser, so it needs JavaScript. Without it, Amano keeps expiry reminders on your iPhone: see <a href="/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone</a>.</p></noscript>
+  <script type="application/json" id="tool-strings">{"noDate": "Choose the expiration date printed on the document.", "noYear": "Type the year printed on the card.", "noWhen": "Choose at least one reminder.", "renewTitle": "{doc} expires {date}: time to renew", "dayTitle": "{doc} expires today ({date})", "detail": "{doc} expires on {date}.", "made": "Your {count} reminders are ready.", "made1": "Your reminder is ready.", "expired": "{doc} expired on {date}. Renew it as soon as you can.", "allPast": "Those reminder dates have passed: {doc} expires on {date}. Tick “On the expiration date”, or renew it now.", "skipped": " {count} reminder dates had already passed, so they aren't in the file.", "skipped1": " 1 reminder date had already passed, so it isn't in the file.", "fallbackName": "Document", "fileName": "expiration-reminders"}</script>
+</section>

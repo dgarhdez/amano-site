@@ -76,6 +76,13 @@
   .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
   .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
   .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  .table { overflow-x: auto; margin: 0 0 18px; }
+  article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
+    border-radius: var(--radius); }
+  article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid rgba(16, 23, 34, 0.08); }
+  article th { font-weight: 600; }
+  article tr:last-child td { border-bottom: 0; }
   footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
   footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
@@ -107,6 +114,14 @@
   .tool .make, .tool .result .button { background: var(--navy); color: #fff; border-color: var(--navy);
     font-weight: 600; padding: 12px 18px; margin-top: 18px; display: inline-block; }
   .tool .result { margin: 6px 0 0; }
+  .tool .check { display: block; margin: 12px 0 0; }
+  .tool .name input.wide { max-width: 100%; }
+  .tool .name select { display: block; font: inherit; font-weight: 400; margin-top: 6px; padding: 8px 10px;
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 10px; background: #fff; color: var(--ink);
+    width: 100%; max-width: 320px; }
+  .tool .plan { margin: 10px 0 0; padding-left: 20px; font-size: 15px; }
+  .tool .preview { display: block; max-width: 100%; height: auto; margin: 16px 0 0; border-radius: 10px; }
+  .tool [hidden] { display: none !important; }
   article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
 </style>
 </head>
@@ -154,6 +169,7 @@
     </aside>
     <nav class="related" aria-labelledby="related"><h2 id="related">Related guides</h2><ul><li><a href="https://getamano.app/guides/photos-to-pdf-iphone/">How to turn photos into a PDF on iPhone (JPG to PDF)</a></li><li><a href="https://getamano.app/guides/scan-documents-pdf-iphone/">How to scan documents to PDF on iPhone, no app needed</a></li></ul></nav>
   </main>
+  <script src="../../assets/tools/pdf.js" defer></script>
   <script src="../../assets/tools/photos-to-pdf.js" defer></script>
 </div>
 <footer>

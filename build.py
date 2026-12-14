@@ -705,7 +705,7 @@ def page(key):
 # starts with a header between two --- lines: title, description, query (the
 # search it answers), published, updated, checked (shown under the title: what
 # was really checked) and related (slugs). The body takes ## and ### headings,
-# paragraphs, - and 1. lists, > notes, **bold**, `code` and [links](/path/). Blocks are
+# paragraphs, - and 1. lists, > notes, | tables |, **bold**, `code` and [links](/path/). Blocks are
 # separated by blank lines; the first paragraph answers the search. Every
 # guide lists at least one related guide once its language has two.
 GUIDE_TEXT = {
@@ -808,6 +808,13 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .related a:hover, .hub li a:hover { color: var(--navy); box-shadow: 0 6px 20px rgba(16, 23, 34, 0.08); }
   .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
   .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
+  .table { overflow-x: auto; margin: 0 0 18px; }
+  article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
+    border-radius: var(--radius); }
+  article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
+    border-bottom: 1px solid rgba(16, 23, 34, 0.08); }
+  article th { font-weight: 600; }
+  article tr:last-child td { border-bottom: 0; }
   footer { background: var(--deep); color: #ABB7C8; padding: 26px 0 46px; font-size: 14px; }
   footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: baseline; }
   footer a { color: #EEF2F8; text-decoration: none; margin-left: 18px; }
@@ -853,6 +860,13 @@ def markdown(source):
             blocks.append(f"<{tag}>" + "".join(f"<li>{inline(i)}</li>" for i in items) + f"</{tag}>")
         elif first.startswith("> "):
             blocks.append('<p class="note">' + inline(" ".join(line[2:] for line in lines)) + "</p>")
+        elif first.startswith("|"):
+            rows = [[cell.strip() for cell in line.strip().strip("|").split("|")] for line in lines]
+            if len(rows) < 3 or not all(re.fullmatch(r":?-+:?", cell) for cell in rows[1]):
+                sys.exit(f"a table needs a header row, a --- row and a body: {first}")
+            head = "".join(f'<th scope="col">{inline(cell)}</th>' for cell in rows[0])
+            body = "".join("<tr>" + "".join(f"<td>{inline(cell)}</td>" for cell in row) + "</tr>" for row in rows[2:])
+            blocks.append(f'<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
         else:
             blocks.append("<p>" + inline(" ".join(line.strip() for line in lines)) + "</p>")
     if blocks[0].startswith("<p>"):
@@ -935,9 +949,9 @@ def breadcrumbs(lang, trail):
     links = " › ".join(f'<a href="{url}">{name}</a>' for name, url in trail[:-1])
     return jsonld, f'<nav class="crumbs" aria-label="{GUIDE_TEXT[lang]["crumbs"]}">{links}</nav>'
 
-def guide_page(lang, g, guides):
-    t = GUIDE_TEXT[lang]
-    hub = BASE + t["folder"]
+def guide_page(lang, g, guides, section=None):
+    t, sec = GUIDE_TEXT[lang], (section or GUIDE_TEXT)[lang]
+    hub = BASE + sec["folder"]
     url = hub + g["slug"] + "/"
     root = "../" * url[len(BASE):].count("/")
     organization = {"@type": "Organization", "name": "Amano", "url": BASE,
@@ -947,12 +961,13 @@ def guide_page(lang, g, guides):
                "mainEntityOfPage": url, "image": BASE + "assets/og.png",
                "datePublished": g["published"], "dateModified": g["updated"],
                "author": organization, "publisher": organization}
-    crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (t["nav"], hub), (g["title"], url)])
+    crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (sec["nav"], hub), (g["title"], url)])
     related = "".join(f'<li><a href="{hub}{slug}/">{guides[slug]["title"]}</a></li>' for slug in g["related"])
     if related:
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{t["related"]}</h2><ul>{related}</ul></nav>'
+    alternates = alt_alternates(g["slug"]) if section is ALT_TEXT else guide_alternates(lang, g["slug"])
     return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
-                      guide_alternates(lang, g["slug"])) + f"""  <main id="main">
+                      alternates) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{g['title']}</h1>
@@ -973,10 +988,10 @@ def app_card(lang, root):
       <a class="store" href="{guide_store(lang)}"><img src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="144" height="48"></a>
     </aside>"""
 
-def hub_page(lang, guides):
-    t = GUIDE_TEXT[lang]
+def hub_page(lang, guides, section=None):
+    t = (section or GUIDE_TEXT)[lang]
     url = BASE + t["folder"]
-    crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
+    crumbs_ld, crumbs = breadcrumbs(lang, [(GUIDE_TEXT[lang]["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
     items = "".join(f'<li><a href="{url}{g["slug"]}/">{g["title"]}<span>{g["description"]}</span></a></li>'
                     for g in guides)
     return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld]) + f"""  <main id="main" class="hub">
@@ -988,10 +1003,38 @@ def hub_page(lang, guides):
   </main>
 """ + guide_foot(lang)
 
+# Alternatives: one page per app people search for by name (the owner, 13 Dec
+# 2026). Same source format as guides, in src/alternatives/<lang>/<slug>.md, and
+# the same slug in every language, which pairs the versions for hreflang. Their
+# prices and privacy labels come from the App Store page in that storefront,
+# dated, beside Amano's read the same day, and are re-read monthly.
+ALT_TEXT = {
+    "en": dict(folder="alternatives/", nav="Alternatives", title="Alternatives to scanner and PDF apps",
+               h1="Alternatives to scanner and PDF apps",
+               desc="How Amano compares with the scanner and PDF apps people search for: their App Store prices and privacy labels beside Amano's."),
+    "mx": dict(folder="mx/alternativas/", nav="Alternativas", title="Alternativas a apps de escáner y PDF",
+               h1="Alternativas a apps de escáner y PDF",
+               desc="Cómo se compara Amano con las apps de escáner y PDF que más se buscan: sus precios y etiquetas de privacidad en el App Store, junto a las de Amano."),
+}
+
+def alt_alternates(slug):
+    langs = [lang for lang in ALT_TEXT if (ROOT / "src" / "alternatives" / lang / f"{slug}.md").exists()]
+    if len(langs) < 2:
+        return ""
+    lines = []
+    for lang in langs:
+        hreflangs = LOCALES[lang][2]
+        for hreflang in (hreflangs if isinstance(hreflangs, tuple) else (hreflangs,)):
+            lines.append(f'<link rel="alternate" hreflang="{hreflang}" href="{BASE}{ALT_TEXT[lang]["folder"]}{slug}/">')
+    if "en" in langs:
+        lines.append(f'<link rel="alternate" hreflang="x-default" href="{BASE}{ALT_TEXT["en"]["folder"]}{slug}/">')
+    return "\n".join(lines) + "\n"
+
 # Tools: small jobs that run entirely in the browser (the owner, 13 Dec 2026).
 # A source is src/tools/<lang>/<slug>.md, a guide's header plus "script" (the
 # file in assets/tools/ it runs), with a {{tool}} line where
-# src/tools/<lang>/<slug>.ui.html goes. Every tool page carries TOOL_CSP:
+# src/tools/<lang>/<slug>.ui.html goes. assets/tools/pdf.js, the shared PDF
+# writer, loads first. Every tool page carries TOOL_CSP:
 # connect-src 'none' blocks every request its script could make, so what
 # people pick stays on their device; check-site checks it's there.
 TOOL_CSP = ('<meta http-equiv="Content-Security-Policy" content="default-src \'none\'; script-src \'self\'; '
@@ -1027,6 +1070,14 @@ TOOL_STYLE = """
   .tool .make, .tool .result .button { background: var(--navy); color: #fff; border-color: var(--navy);
     font-weight: 600; padding: 12px 18px; margin-top: 18px; display: inline-block; }
   .tool .result { margin: 6px 0 0; }
+  .tool .check { display: block; margin: 12px 0 0; }
+  .tool .name input.wide { max-width: 100%; }
+  .tool .name select { display: block; font: inherit; font-weight: 400; margin-top: 6px; padding: 8px 10px;
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 10px; background: #fff; color: var(--ink);
+    width: 100%; max-width: 320px; }
+  .tool .plan { margin: 10px 0 0; padding-left: 20px; font-size: 15px; }
+  .tool .preview { display: block; max-width: 100%; height: auto; margin: 16px 0 0; border-radius: 10px; }
+  .tool [hidden] { display: none !important; }
   article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
 """
 
@@ -1078,6 +1129,7 @@ def tool_page(lang, tool):
     {app_card(lang, root)}
     {related}
   </main>
+  <script src="{root}assets/tools/pdf.js" defer></script>
   <script src="{root}assets/tools/{tool['script']}.js" defer></script>
 """ + guide_foot(lang)
 
@@ -1134,6 +1186,26 @@ for lang, t in GUIDE_TEXT.items():
     urls.append(BASE + t["folder"])
     modified[urls[-1]] = max(g["updated"] for g in ordered)
     print("wrote", (ROOT / t["folder"] / "index.html").relative_to(ROOT))
+
+ALTS = {lang: {path.stem: read_guide(path) for path in sorted((ROOT / "src" / "alternatives" / lang).glob("*.md"))}
+        for lang in ALT_TEXT}
+for lang, t in ALT_TEXT.items():
+    alts = sorted(ALTS[lang].values(), key=lambda a: (a["published"], a["title"]))
+    for a in alts:
+        missing = [slug for slug in a["related"] if slug not in ALTS[lang]]
+        if missing or (not a["related"] and len(alts) > 1):
+            sys.exit(f"{a['slug']}: related alternatives missing: {missing or 'none listed'}")
+        dest = ROOT / t["folder"] / a["slug"] / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(guide_page(lang, a, ALTS[lang], ALT_TEXT))
+        urls.append(BASE + t["folder"] + a["slug"] + "/")
+        modified[urls[-1]] = a["updated"]
+        print("wrote", dest.relative_to(ROOT))
+    if alts:
+        (ROOT / t["folder"] / "index.html").write_text(hub_page(lang, alts, ALT_TEXT))
+        urls.append(BASE + t["folder"])
+        modified[urls[-1]] = max(a["updated"] for a in alts)
+        print("wrote", (ROOT / t["folder"] / "index.html").relative_to(ROOT))
 
 TOOLS = {lang: {path.stem: read_tool(path) for path in sorted((ROOT / "src" / "tools" / lang).glob("*.md"))}
          for lang in TOOL_TEXT}
@@ -1208,6 +1280,10 @@ llms = [
         "", f"## Guides: {LANG_NAMES[lang]}", "",
         *(f"- [{g['title']}]({BASE}{GUIDE_TEXT[lang]['folder']}{g['slug']}/): {g['description']}"
           for g in sorted(guides.values(), key=lambda g: (g["published"], g["title"])))]),
+    *(line for lang, alts in ALTS.items() if alts for line in [
+        "", f"## Alternatives: {LANG_NAMES[lang]}", "",
+        *(f"- [{a['title']}]({BASE}{ALT_TEXT[lang]['folder']}{a['slug']}/): {a['description']}"
+          for a in sorted(alts.values(), key=lambda a: (a["published"], a["title"])))]),
     *(line for lang, tools in TOOLS.items() if tools for line in [
         "", f"## Tools: {LANG_NAMES[lang]} (they run in the browser and upload nothing)", "",
         *(f"- [{tool['title']}]({BASE}{TOOL_TEXT[lang]['folder']}{tool['slug']}/): {tool['description']}"

@@ -5,7 +5,8 @@ Fails on: a page in the repo that isn't in the sitemap, or a sitemap URL with
 no page; a missing title, description or canonical; JSON-LD that doesn't
 parse; hreflang that isn't reciprocal; a broken internal link; an image
 without width, height or alt, or a guide image over 300 KB; a store link
-without its campaign, or a tagged review link; a script from another site, or a
+without its campaign, or a tagged review link (Amano's own; other apps' store
+pages carry no campaign); a script from another site, or a
 tool page whose Content-Security-Policy doesn't block connections (connect-src
 'none'). Guides also need their
 "checked" line, a related guide once their hub has two, no price words in
@@ -97,7 +98,7 @@ def main():
             href = attrs.get("href") if tag in ("a", "link") else attrs.get("src") if tag == "img" else None
             if not href:
                 continue
-            if "apps.apple.com" in href:
+            if "apps.apple.com" in href and "id6809212902" in href:
                 review = "action=write-review" in href
                 if review == ("ct=" in href):
                     errors.append(f"{where}: store link {'tagged' if review else 'without ct'}: {href}")
