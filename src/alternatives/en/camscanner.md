@@ -18,10 +18,20 @@ If you need your scans as Word or TXT files, or want to send a fax, CamScanner d
 
 ## Prices on the App Store
 
-Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown:
+Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-- **CamScanner:** CamScanner Premium(1 week) $9.99 · Premium Account(1 Month) $9.99 · Premium Account(1 year) $59.99 · CamScanner Premium $6.99, $49.99 and $69.99 · Premium Account $4.99 · One-page Fax $0.99
-- **Amano:** 7-Day Trial $0.00 · Amano Unlimited, a one-time purchase. The App Store shows its price in your currency before you buy.
+::: prices 13 December 2026
+CamScanner
+week | CamScanner Premium(1 week) | $9.99
+month | Premium Account(1 Month) | $9.99
+year | Premium Account(1 year) | $59.99
+unknown | CamScanner Premium | $6.99, $49.99, $69.99
+unknown | Premium Account | $4.99
+once | One-page Fax | $0.99
+Amano
+once | Amano Unlimited |
+trial | 7-Day Trial | $0.00
+:::
 
 ## Privacy labels on the App Store
 

@@ -76,6 +76,32 @@
   .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
   .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
   .table { overflow-x: auto; margin: 0 0 18px; }
+  .prices { display: grid; gap: 14px; margin: 0 0 22px; }
+  .price-card, .price-year { background: var(--card); border-radius: var(--radius); padding: 18px 20px; }
+  .price-card.amano { box-shadow: inset 0 0 0 2px var(--navy); }
+  .prices h3 { font-family: var(--display); font-weight: 600; font-size: 21px; margin: 0 0 6px; }
+  .price-claim { color: var(--navy); font-weight: 600; margin: 0 0 4px; }
+  .price-claim span { white-space: nowrap; }
+  .price.unlisted { font-weight: 400; color: var(--muted); }
+  .price-label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 4px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .renews { font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink);
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 999px; padding: 1px 8px; }
+  .price-card ul { list-style: none; padding: 0; margin: 0; }
+  .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
+  .price-card li:first-child { border-top: 0; }
+  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
+  .price-year-row { display: grid; gap: 16px; }
+  .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
+  .price-year .amano .price-big { color: var(--navy); }
+  .price-year-app { font-weight: 600; margin: 0; }
+  @media (min-width: 640px) {
+    .prices { grid-template-columns: 1fr 1fr; }
+    .price-year { grid-column: 1 / -1; }
+    .price-year-row { grid-template-columns: 1fr 1fr; }
+  }
   article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
     border-radius: var(--radius); }
   article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
@@ -109,8 +135,8 @@
 <p>En su descripción del App Store, Adobe Scan dice que su Goma de borrar mágica elimina «dedos, manchas y arrugas», que puedes buscar y editar palabras «en tus escaneos con la tecnología OCR» y que puedes exportar tus escaneos «a Word, Excel o PowerPoint». Tiene muchísimas calificaciones: 4.9 estrellas con 270,839 calificaciones en el App Store de México.</p>
 <p>Si necesitas tus escaneos en Word, Excel o PowerPoint, o quieres usarlos en Acrobat en la web, Adobe Scan lo hace y Amano no.</p>
 <h2 id="precios-en-el-app-store">Precios en el App Store</h2>
-<p>Las dos apps se descargan sin costo. Estas son las compras dentro de la app que mostraba cada página del App Store de México el 14 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos):</p>
-<ul><li><strong>Adobe Scan:</strong> Adobe PDF Pack $199.00 y $1,799.00 · Scan premium - mensual $229.00 y $299.00 · Adobe Scan Premium $99.00, $249.00, $739.00 y $1,749.00 · Adobe Scan Plus - Anual $399.00 · Adobe Scan Plus - Mensual $99.00</li><li><strong>Amano:</strong> 7-Day Trial $0.00 · Amano Unlimited $149.00, un solo pago.</li></ul>
+<p>Las dos apps se descargan sin costo. Estas son las compras dentro de la app que mostraba cada página del App Store de México el 14 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos), agrupadas según cada cuánto se renueva cada plan, donde la página lo indica.</p>
+<div class="prices"><section class="price-card" aria-labelledby="price-adobe-scan"><h3 id="price-adobe-scan">Adobe Scan</h3><p class="price-label">Cada mes <span class="renews">se renueva</span></p><ul><li><span>Adobe Scan Plus - Mensual</span><span class="price">$99.00</span></li><li><span>Scan premium - mensual</span><span class="price">$229.00 · $299.00</span></li></ul><p class="price-label">Cada año <span class="renews">se renueva</span></p><ul><li><span>Adobe Scan Plus - Anual</span><span class="price">$399.00</span></li></ul><p class="price-label">No indica cada cuánto se renueva</p><ul><li><span>Adobe Scan Premium</span><span class="price">$99.00 · $249.00 · $739.00 · $1,749.00</span></li><li><span>Adobe PDF Pack</span><span class="price">$199.00 · $1,799.00</span></li></ul></section><section class="price-card amano" aria-labelledby="price-amano"><h3 id="price-amano">Amano</h3><p class="price-claim"><span>Sin pagos mensuales</span> · <span>Sin suscripción</span></p><p class="price-label">Una vez</p><ul><li><span>Amano Unlimited</span><span class="price">$149.00</span></li></ul><p class="price-label">Prueba</p><ul><li><span>7-Day Trial</span><span class="price">$0.00</span></li></ul></section><section class="price-year" aria-labelledby="price-year"><h3 id="price-year">En un año</h3><div class="price-year-row"><div><p class="price-year-app">Adobe Scan</p><p class="price-big">$399.00</p><p class="price-basis">Adobe Scan Plus - Anual: el precio anual, tal como aparecía el 14 de diciembre de 2026; es el plan más barato de su página que indica cada cuánto se renueva.</p></div><div class="amano"><p class="price-year-app">Amano</p><p class="price-big">$149.00</p><p class="price-basis">Un solo pago. No se renueva.</p></div></div><p class="price-only">Esto compara solo los precios publicados, no lo que incluye cada plan.</p></section></div>
 <h2 id="etiquetas-de-privacidad-en-el-app-store">Etiquetas de privacidad en el App Store</h2>
 <p>Cada desarrollador declara a Apple la etiqueta de su app, y el App Store la muestra en la página de la app. Así aparecían en el App Store de México el 14 de diciembre de 2026:</p>
 <div class="table"><table><thead><tr><th scope="col">Sección de la etiqueta</th><th scope="col">Adobe Scan</th><th scope="col">Amano</th></tr></thead><tbody><tr><td>Datos usados para rastrearte</td><td>Identificadores</td><td>ninguno</td></tr><tr><td>Datos asociados con tu identidad</td><td>Compras, Información de contacto, Contenido de usuario, Historial de búsqueda, Identificadores, Datos de uso, Diagnóstico</td><td>ninguno</td></tr><tr><td>Datos no asociados con tu identidad</td><td>ninguno</td><td>Compras, Identificadores, Datos de uso</td></tr></tbody></table></div>

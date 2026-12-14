@@ -809,6 +809,32 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
   .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
   .table { overflow-x: auto; margin: 0 0 18px; }
+  .prices { display: grid; gap: 14px; margin: 0 0 22px; }
+  .price-card, .price-year { background: var(--card); border-radius: var(--radius); padding: 18px 20px; }
+  .price-card.amano { box-shadow: inset 0 0 0 2px var(--navy); }
+  .prices h3 { font-family: var(--display); font-weight: 600; font-size: 21px; margin: 0 0 6px; }
+  .price-claim { color: var(--navy); font-weight: 600; margin: 0 0 4px; }
+  .price-claim span { white-space: nowrap; }
+  .price.unlisted { font-weight: 400; color: var(--muted); }
+  .price-label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 4px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .renews { font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink);
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 999px; padding: 1px 8px; }
+  .price-card ul { list-style: none; padding: 0; margin: 0; }
+  .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
+  .price-card li:first-child { border-top: 0; }
+  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
+  .price-year-row { display: grid; gap: 16px; }
+  .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
+  .price-year .amano .price-big { color: var(--navy); }
+  .price-year-app { font-weight: 600; margin: 0; }
+  @media (min-width: 640px) {
+    .prices { grid-template-columns: 1fr 1fr; }
+    .price-year { grid-column: 1 / -1; }
+    .price-year-row { grid-template-columns: 1fr 1fr; }
+  }
   article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
     border-radius: var(--radius); }
   article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
@@ -839,12 +865,109 @@ def inline(text):
     text = re.sub(r"`([^`]+)`", r"<code>\1</code>", text)
     return re.sub(r"\[([^\]]+)\]\(([^)\s]+)\)", r'<a href="\2">\1</a>', text)
 
-def markdown(source):
+# The price comparison on alternative pages: a block in the Markdown,
+#   ::: prices <date the store pages were read>
+#   <app name>
+#   week|month|year|unknown|once|trial | <plan name as the store shows it> | <prices, comma-separated>
+#   note | <a sentence under that app's card>
+#   :::
+# One card per app (Amano's last), each plan in its renewal group, then a row
+# with each app's cheapest yearly cost among the plans whose period the store
+# shows (52 × a weekly price, 12 × a monthly one, or a yearly one) beside
+# Amano's one payment. Nothing is worked out for plans whose period isn't shown.
+PRICE_TEXT = {
+    "en": dict(week="Every week", month="Every month", year="Every year", unknown="Renewal period not shown",
+               once="Once", trial="Trial", renews="renews", claim="No monthly payment · No subscription",
+               currency="The App Store shows its price in your currency before you buy.",
+               over="Over a year", one="One payment", norenew="It doesn't renew.",
+               basis={"week": "52 × the weekly price", "month": "12 × the monthly price", "year": "the yearly price"},
+               listed="{plan}: {basis} as listed on {date}, the cheapest plan on its page whose renewal period is shown.",
+               none="Its App Store page doesn't show how often its plans renew, so there's no yearly figure here.",
+               only="This compares listed prices only, not what each plan includes.", amano_price="shown in your currency"),
+    "mx": dict(week="Cada semana", month="Cada mes", year="Cada año", unknown="No indica cada cuánto se renueva",
+               once="Una vez", trial="Prueba", renews="se renueva", claim="Sin pagos mensuales · Sin suscripción",
+               currency="El App Store te muestra su precio en tu moneda antes de comprar.",
+               over="En un año", one="Un solo pago", norenew="No se renueva.",
+               basis={"week": "52 × el precio semanal", "month": "12 × el precio mensual", "year": "el precio anual"},
+               listed="{plan}: {basis}, tal como aparecía el {date}; es el plan más barato de su página que indica cada cuánto se renueva.",
+               none="Su página del App Store no indica cada cuánto se renuevan sus planes, así que aquí no hay una cifra anual.",
+               only="Esto compara solo los precios publicados, no lo que incluye cada plan.", amano_price="en tu moneda"),
+}
+PRICE_ORDER = ("week", "month", "year", "unknown", "once", "trial")
+PRICE_YEAR = {"week": 52, "month": 12, "year": 1}
+
+def money(text):
+    return float(text.replace("$", "").replace(",", ""))
+
+def price_block(lines, lang):
+    t = PRICE_TEXT[lang]
+    date = lines[0].split("prices", 1)[1].strip()
+    apps = []
+    for line in lines[1:-1]:
+        parts = [part.strip() for part in line.split("|")]
+        if len(parts) == 1:
+            apps.append(dict(name=parts[0], plans=[], note=""))
+        elif parts[0] == "note":
+            apps[-1]["note"] = parts[1]
+        elif parts[0] in PRICE_ORDER and len(parts) == 3:
+            # a comma before "$" separates prices; one inside a price ("$1,399.00") doesn't
+            prices = sorted((p.strip() for p in re.split(r",\s*(?=\$)", parts[2]) if p.strip()), key=money)
+            apps[-1]["plans"].append((parts[0], parts[1], prices))
+        else:
+            sys.exit(f"a prices line needs kind | plan | prices: {line}")
+    if not apps or apps[-1]["name"] != "Amano":
+        sys.exit("a prices block lists Amano last")
+    cards, year_cells = [], []
+    for app in apps:
+        amano = app["name"] == "Amano"
+        anchor = "price-" + slugify(app["name"])
+        claim = " · ".join(f'<span>{half}</span>' for half in t["claim"].split(" · "))
+        body = f'<p class="price-claim">{claim}</p>' if amano else ""
+        for kind in PRICE_ORDER:
+            plans = [plan for plan in app["plans"] if plan[0] == kind]
+            if not plans:
+                continue
+            tag = f' <span class="renews">{t["renews"]}</span>' if kind in PRICE_YEAR else ""
+            items = "".join(f'<li><span>{inline(name)}</span>' + (f'<span class="price">{" · ".join(prices)}</span>' if prices
+                            else f'<span class="price unlisted">{t["amano_price"]}</span>') + '</li>' for _, name, prices in plans)
+            body += f'<p class="price-label">{t[kind]}{tag}</p><ul>{items}</ul>'
+        if amano and any(not prices for _, _, prices in app["plans"]):
+            body += f'<p class="price-note">{t["currency"]}</p>'
+        if app["note"]:
+            body += f'<p class="price-note">{inline(app["note"])}</p>'
+        cards.append(f'<section class="price-card{" amano" if amano else ""}" aria-labelledby="{anchor}">'
+                     f'<h3 id="{anchor}">{html.escape(app["name"])}</h3>{body}</section>')
+        if amano:
+            once = next((prices for kind, _, prices in app["plans"] if kind == "once"), [])
+            figure, basis = (once[0], f'{t["one"]}. {t["norenew"]}') if once else (t["one"], f'{t["currency"]} {t["norenew"]}')
+            year_cells.append(f'<div class="amano"><p class="price-year-app">Amano</p><p class="price-big">{figure}</p>'
+                              f'<p class="price-basis">{basis}</p></div>')
+        else:
+            costs = [(money(price) * PRICE_YEAR[kind], kind, name) for kind, name, prices in app["plans"]
+                     if kind in PRICE_YEAR for price in prices]
+            if costs:
+                cost, kind, name = min(costs)
+                basis = t["listed"].format(plan=inline(name), basis=t["basis"][kind], date=date)
+                year_cells.append(f'<div><p class="price-year-app">{html.escape(app["name"])}</p>'
+                                  f'<p class="price-big">${cost:,.2f}</p><p class="price-basis">{basis}</p></div>')
+            else:
+                year_cells.append(f'<div><p class="price-year-app">{html.escape(app["name"])}</p>'
+                                  f'<p class="price-basis">{t["none"]}</p></div>')
+    year = (f'<section class="price-year" aria-labelledby="price-year"><h3 id="price-year">{t["over"]}</h3>'
+            f'<div class="price-year-row">{"".join(year_cells)}</div><p class="price-only">{t["only"]}</p></section>')
+    return f'<div class="prices">{"".join(cards)}{year}</div>'
+
+def markdown(source, lang="en"):
     blocks = []
     for block in re.split(r"\n\s*\n", source.strip()):
         lines = block.splitlines()
         first = lines[0]
-        if first.startswith("#"):
+        if first.startswith("::: prices"):
+            if lines[-1].strip() != ":::":
+                sys.exit(f"a prices block ends with ::: on its own line: {first}")
+            blocks.append(price_block(lines, lang))
+            continue
+        elif first.startswith("#"):
             if len(lines) > 1 or not re.match(r"#{2,3} ", first):
                 sys.exit(f"heading needs ## or ### and a blank line after it: {first}")
             level, text = first.split(" ", 1)
@@ -878,7 +1001,7 @@ def read_guide(path):
     meta = dict(line.split(": ", 1) for line in head.strip().splitlines())
     meta["slug"] = path.stem
     meta["related"] = meta.get("related", "").split()
-    meta["body"] = markdown(body)
+    meta["body"] = markdown(body, path.parent.name)
     return meta
 
 def long_date(lang, iso):

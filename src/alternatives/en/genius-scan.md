@@ -18,10 +18,17 @@ If you only scan now and then, Genius Scan's free plan does it without paying an
 
 ## Prices on the App Store
 
-Both apps are free to download. These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown:
+Both apps are free to download. These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-- **Genius Scan:** Genius Scan Ultra $4.99, $39.99 and $49.99 · Genius Scan Plus $1.99 and $11.99
-- **Amano:** 7-Day Trial $0.00 · Amano Unlimited, a one-time purchase. The App Store shows its price in your currency before you buy.
+::: prices 14 December 2026
+Genius Scan
+unknown | Genius Scan Plus | $1.99, $11.99
+unknown | Genius Scan Ultra | $4.99, $39.99, $49.99
+note | Its description says: "Subscriptions automatically renew unless auto-renew is turned off no later than 24 hours before the end of the current period."
+Amano
+once | Amano Unlimited |
+trial | 7-Day Trial | $0.00
+:::
 
 ## Privacy labels on the App Store
 

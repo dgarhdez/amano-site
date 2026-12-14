@@ -76,6 +76,32 @@
   .hub li a span { display: block; font-weight: 400; color: var(--muted); font-size: 16px; margin-top: 4px; }
   .hub .lede { font-size: 19px; color: var(--muted); margin-bottom: 30px; max-width: 34em; }
   .table { overflow-x: auto; margin: 0 0 18px; }
+  .prices { display: grid; gap: 14px; margin: 0 0 22px; }
+  .price-card, .price-year { background: var(--card); border-radius: var(--radius); padding: 18px 20px; }
+  .price-card.amano { box-shadow: inset 0 0 0 2px var(--navy); }
+  .prices h3 { font-family: var(--display); font-weight: 600; font-size: 21px; margin: 0 0 6px; }
+  .price-claim { color: var(--navy); font-weight: 600; margin: 0 0 4px; }
+  .price-claim span { white-space: nowrap; }
+  .price.unlisted { font-weight: 400; color: var(--muted); }
+  .price-label { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 14px 0 4px;
+    font-size: 12px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); }
+  .renews { font-size: 12px; font-weight: 500; letter-spacing: 0; text-transform: none; color: var(--ink);
+    border: 1px solid rgba(16, 23, 34, 0.18); border-radius: 999px; padding: 1px 8px; }
+  .price-card ul { list-style: none; padding: 0; margin: 0; }
+  .price-card li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px;
+    padding: 7px 0; border-top: 1px solid rgba(16, 23, 34, 0.07); font-size: 15px; }
+  .price-card li:first-child { border-top: 0; }
+  .price { font-weight: 600; font-variant-numeric: tabular-nums; text-align: right; }
+  .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
+  .price-year-row { display: grid; gap: 16px; }
+  .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
+  .price-year .amano .price-big { color: var(--navy); }
+  .price-year-app { font-weight: 600; margin: 0; }
+  @media (min-width: 640px) {
+    .prices { grid-template-columns: 1fr 1fr; }
+    .price-year { grid-column: 1 / -1; }
+    .price-year-row { grid-template-columns: 1fr 1fr; }
+  }
   article table { border-collapse: collapse; width: 100%; font-size: 15px; background: var(--card);
     border-radius: var(--radius); }
   article th, article td { text-align: left; vertical-align: top; padding: 10px 12px;
@@ -109,8 +135,8 @@
 <p>In its App Store description, CamScanner "recognizes text automatically (OCR)" and lets you "scan, save, and share any document in PDF, JPG, Word, or TXT formats". It's one of the most-rated scanners on the App Store: 4.8 stars from 2,012,829 ratings in the US store.</p>
 <p>If you need your scans as Word or TXT files, or want to send a fax, CamScanner does that and Amano doesn't.</p>
 <h2 id="prices-on-the-app-store">Prices on the App Store</h2>
-<p>Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown:</p>
-<ul><li><strong>CamScanner:</strong> CamScanner Premium(1 week) $9.99 · Premium Account(1 Month) $9.99 · Premium Account(1 year) $59.99 · CamScanner Premium $6.99, $49.99 and $69.99 · Premium Account $4.99 · One-page Fax $0.99</li><li><strong>Amano:</strong> 7-Day Trial $0.00 · Amano Unlimited, a one-time purchase. The App Store shows its price in your currency before you buy.</li></ul>
+<p>Both apps are free to download. These are the in-app purchases each US App Store page listed on 13 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.</p>
+<div class="prices"><section class="price-card" aria-labelledby="price-camscanner"><h3 id="price-camscanner">CamScanner</h3><p class="price-label">Every week <span class="renews">renews</span></p><ul><li><span>CamScanner Premium(1 week)</span><span class="price">$9.99</span></li></ul><p class="price-label">Every month <span class="renews">renews</span></p><ul><li><span>Premium Account(1 Month)</span><span class="price">$9.99</span></li></ul><p class="price-label">Every year <span class="renews">renews</span></p><ul><li><span>Premium Account(1 year)</span><span class="price">$59.99</span></li></ul><p class="price-label">Renewal period not shown</p><ul><li><span>CamScanner Premium</span><span class="price">$6.99 · $49.99 · $69.99</span></li><li><span>Premium Account</span><span class="price">$4.99</span></li></ul><p class="price-label">Once</p><ul><li><span>One-page Fax</span><span class="price">$0.99</span></li></ul></section><section class="price-card amano" aria-labelledby="price-amano"><h3 id="price-amano">Amano</h3><p class="price-claim"><span>No monthly payment</span> · <span>No subscription</span></p><p class="price-label">Once</p><ul><li><span>Amano Unlimited</span><span class="price unlisted">shown in your currency</span></li></ul><p class="price-label">Trial</p><ul><li><span>7-Day Trial</span><span class="price">$0.00</span></li></ul><p class="price-note">The App Store shows its price in your currency before you buy.</p></section><section class="price-year" aria-labelledby="price-year"><h3 id="price-year">Over a year</h3><div class="price-year-row"><div><p class="price-year-app">CamScanner</p><p class="price-big">$59.99</p><p class="price-basis">Premium Account(1 year): the yearly price as listed on 13 December 2026, the cheapest plan on its page whose renewal period is shown.</p></div><div class="amano"><p class="price-year-app">Amano</p><p class="price-big">One payment</p><p class="price-basis">The App Store shows its price in your currency before you buy. It doesn't renew.</p></div></div><p class="price-only">This compares listed prices only, not what each plan includes.</p></section></div>
 <h2 id="privacy-labels-on-the-app-store">Privacy labels on the App Store</h2>
 <p>Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 13 December 2026:</p>
 <div class="table"><table><thead><tr><th scope="col">Section of the label</th><th scope="col">CamScanner</th><th scope="col">Amano</th></tr></thead><tbody><tr><td>Data Used to Track You</td><td>Identifiers, Usage Data</td><td>none listed</td></tr><tr><td>Data Linked to You</td><td>none listed</td><td>none listed</td></tr><tr><td>Data Not Linked to You</td><td>Contact Info, User Content, Identifiers, Usage Data, Diagnostics</td><td>Purchases, Identifiers, Usage Data</td></tr></tbody></table></div>

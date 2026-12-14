@@ -18,10 +18,19 @@ Si necesitas tus escaneos en Word, Excel o PowerPoint, o quieres usarlos en Acro
 
 ## Precios en el App Store
 
-Las dos apps se descargan sin costo. Estas son las compras dentro de la app que mostraba cada página del App Store de México el 14 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos):
+Las dos apps se descargan sin costo. Estas son las compras dentro de la app que mostraba cada página del App Store de México el 14 de diciembre de 2026, con los nombres y precios tal como aparecían (en pesos), agrupadas según cada cuánto se renueva cada plan, donde la página lo indica.
 
-- **Adobe Scan:** Adobe PDF Pack $199.00 y $1,799.00 · Scan premium - mensual $229.00 y $299.00 · Adobe Scan Premium $99.00, $249.00, $739.00 y $1,749.00 · Adobe Scan Plus - Anual $399.00 · Adobe Scan Plus - Mensual $99.00
-- **Amano:** 7-Day Trial $0.00 · Amano Unlimited $149.00, un solo pago.
+::: prices 14 de diciembre de 2026
+Adobe Scan
+month | Adobe Scan Plus - Mensual | $99.00
+month | Scan premium - mensual | $229.00, $299.00
+year | Adobe Scan Plus - Anual | $399.00
+unknown | Adobe Scan Premium | $99.00, $249.00, $739.00, $1,749.00
+unknown | Adobe PDF Pack | $199.00, $1,799.00
+Amano
+once | Amano Unlimited | $149.00
+trial | 7-Day Trial | $0.00
+:::
 
 ## Etiquetas de privacidad en el App Store
 

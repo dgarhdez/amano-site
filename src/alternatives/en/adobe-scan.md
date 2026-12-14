@@ -18,10 +18,20 @@ If you need your scans as Word, Excel or PowerPoint files, or want them in Acrob
 
 ## Prices on the App Store
 
-Both apps are free to download. These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown:
+Both apps are free to download. These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-- **Adobe Scan:** Adobe Scan Premium - Monthly $9.99 · Adobe Scan Premium $3.99, $9.99, $49.99 and $69.99 · Adobe PDF Pack $9.99 · Adobe Scan Plus - Monthly $4.99 · Adobe Scan Plus - Yearly $19.99 · Scan premium - monthly $14.99
-- **Amano:** 7-Day Trial $0.00 · Amano Unlimited, a one-time purchase. The App Store shows its price in your currency before you buy.
+::: prices 14 December 2026
+Adobe Scan
+month | Adobe Scan Plus - Monthly | $4.99
+month | Adobe Scan Premium - Monthly | $9.99
+month | Scan premium - monthly | $14.99
+year | Adobe Scan Plus - Yearly | $19.99
+unknown | Adobe Scan Premium | $3.99, $9.99, $49.99, $69.99
+unknown | Adobe PDF Pack | $9.99
+Amano
+once | Amano Unlimited |
+trial | 7-Day Trial | $0.00
+:::
 
 ## Privacy labels on the App Store
 
