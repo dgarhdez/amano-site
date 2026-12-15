@@ -244,7 +244,7 @@ STORY = {
         ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como “Solo para revisión del cliente”, y revísala antes de enviarla. El original no cambia."),
         ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud (la sincronización está activada a menos que la desactives). Una copia sale solo cuando tú la compartes. Puedes bloquear Amano con Face&nbsp;ID."),
         ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
-        ("renewals", "Renueva con meses de anticipación.", "Pon un aviso meses antes de que venzan tu INE, tu pasaporte o tu licencia, cuando todavía estás a tiempo."),
+        ("renewals", "Renueva con meses de anticipación.", "Pon un aviso meses antes de que venzan tu pasaporte, tu licencia o tu INE, cuando todavía estás a tiempo."),
     ],
     "fr": [
         ("signature", "Signe sur ton iPhone. Et renvoie-le.", "Dessine ou tape ta signature une fois, place-la sur la page et partage une copie signée. Ta signature reste sur ton appareil et l’original ne change pas."),
@@ -624,7 +624,7 @@ GUIDE_TEXT = {
     "es": dict(
         folder="es/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: un solo PDF a partir de fotos, copias del DNI con marca de agua y cuándo caduca cada documento.",
+        desc="Guías prácticas para tus documentos en el iPhone: firmar un PDF sin suscripción, un solo PDF a partir de fotos, copias del DNI con marca de agua y cuándo caduca cada documento.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un sitio privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
@@ -660,7 +660,7 @@ GUIDE_TEXT = {
 # lists all of them as hreflang alternates, itself included, and the English
 # one is x-default.
 GUIDE_GROUPS = [
-    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion"},
+    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion", "es": "firmar-pdf-iphone-sin-suscripcion"},
     {"en": "scan-documents-pdf-iphone", "mx": "escanear-documentos-iphone"},
     {"en": "photos-to-pdf-iphone", "mx": "convertir-fotos-pdf-iphone", "es": "unir-fotos-pdf-iphone"},
     {"en": "watermark-id-copy-iphone", "mx": "copia-ine-segura", "es": "copia-dni-alquiler"},
@@ -1325,7 +1325,7 @@ for lang, t in ALT_TEXT.items():
 TOOLS = {lang: {path.stem: read_tool(path) for path in sorted((ROOT / "src" / "tools" / lang).glob("*.md"))}
          for lang in TOOL_TEXT}
 for lang, t in TOOL_TEXT.items():
-    tools = sorted(TOOLS[lang].values(), key=lambda tool: (tool["published"], tool["title"]))
+    tools = sorted(TOOLS[lang].values(), key=lambda tool: (int(tool.get("order", 99)), tool["published"], tool["title"]))
     for tool in tools:
         missing = [slug for slug in tool["related"] if slug not in GUIDES[lang]]
         if missing or not (ROOT / "assets" / "tools" / f"{tool['script']}.js").exists():
@@ -1402,7 +1402,7 @@ llms = [
     *(line for lang, tools in TOOLS.items() if tools for line in [
         "", f"## Tools: {LANG_NAMES[lang]} (they run in the browser and upload nothing)", "",
         *(f"- [{tool['title']}]({BASE}{TOOL_TEXT[lang]['folder']}{tool['slug']}/): {tool['description']}"
-          for tool in sorted(tools.values(), key=lambda tool: (tool["published"], tool["title"])))]),
+          for tool in sorted(tools.values(), key=lambda tool: (int(tool.get("order", 99)), tool["published"], tool["title"])))]),
     "",
     "## App",
     "",

@@ -6,6 +6,7 @@ published: 2026-12-13
 updated: 2026-12-13
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27 · Páginas oficiales consultadas el 13 de diciembre de 2026
 related: cuando-vence-ine
+order: 2
 ---
 
 El iPhone ya trae un escáner de documentos: en la app **Vista Previa** o en **Notas**, toca **Escanear documentos**, apunta la cámara a la hoja y el iPhone la captura solo y la guarda en PDF. Si el papel tiene versión digital oficial, como la CURP, el acta de nacimiento o la constancia de situación fiscal, consigue esa en lugar de escanear una impresión. Con Amano, el escaneo queda cifrado en tu iPhone, con un aviso antes de que venza y listo para mandar una copia con marca de agua.

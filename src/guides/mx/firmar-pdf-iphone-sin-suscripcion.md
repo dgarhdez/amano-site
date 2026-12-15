@@ -6,6 +6,7 @@ published: 2026-12-13
 updated: 2026-12-13
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27 · Código Fiscal y páginas del SAT consultados el 13 de diciembre de 2026
 related: convertir-fotos-pdf-iphone escanear-documentos-iphone
+order: 1
 ---
 
 No necesitas una suscripción para firmar un PDF en el iPhone. La app **Vista Previa** de Apple y **Marcado** agregan una firma hecha con el dedo, sin costo. Amano firma una copia: haces tu firma una vez, la colocas en la página y compartes un PDF firmado, mientras tu original no cambia.

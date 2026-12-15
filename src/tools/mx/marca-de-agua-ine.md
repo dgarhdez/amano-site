@@ -7,6 +7,7 @@ updated: 2026-12-14
 checked: Probado en Safari en un iPhone y en Chrome en una Mac el 14 de diciembre de 2026
 script: watermark-id
 related: copia-ine-segura escanear-documentos-iphone
+order: 2
 ---
 
 Escribe para quién es la copia y para qué, y esta página lo pone sobre la foto de tu INE, repetido en diagonal, y te deja guardar un PDF o una imagen. Funciona en tu navegador: tu foto no se sube, y la política de seguridad de la página le impide conectarse a cualquier lado.
