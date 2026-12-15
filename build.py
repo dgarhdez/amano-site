@@ -780,6 +780,7 @@ def inline(text):
 #   <app name>
 #   week|month|year|unknown|once|trial | <plan name as the store shows it> | <prices, comma-separated>
 #   note | <a sentence under that app's card>
+#   noyear | <why a yearly figure doesn't apply to this app>
 #   :::
 # One card per app (Amano's last), each plan in its renewal group, then a row
 # with each app's cheapest yearly cost among the plans whose period the store
@@ -816,9 +817,9 @@ def price_block(lines, lang):
     for line in lines[1:-1]:
         parts = [part.strip() for part in line.split("|")]
         if len(parts) == 1:
-            apps.append(dict(name=parts[0], plans=[], note=""))
-        elif parts[0] == "note":
-            apps[-1]["note"] = parts[1]
+            apps.append(dict(name=parts[0], plans=[], note="", noyear=""))
+        elif parts[0] in ("note", "noyear"):
+            apps[-1][parts[0]] = parts[1]
         elif parts[0] in PRICE_ORDER and len(parts) == 3:
             # a comma before "$" separates prices; one inside a price ("$1,399.00") doesn't
             prices = sorted((p.strip() for p in re.split(r",\s*(?=\$)", parts[2]) if p.strip()), key=money)
@@ -855,7 +856,10 @@ def price_block(lines, lang):
         else:
             costs = [(money(price) * PRICE_YEAR[kind], kind, name) for kind, name, prices in app["plans"]
                      if kind in PRICE_YEAR for price in prices]
-            if costs:
+            if app["noyear"]:
+                year_cells.append(f'<div><p class="price-year-app">{html.escape(app["name"])}</p>'
+                                  f'<p class="price-basis">{inline(app["noyear"])}</p></div>')
+            elif costs:
                 cost, kind, name = min(costs)
                 basis = t["listed"].format(plan=inline(name), basis=t["basis"][kind], date=date)
                 year_cells.append(f'<div><p class="price-year-app">{html.escape(app["name"])}</p>'
