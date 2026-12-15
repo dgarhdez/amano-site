@@ -624,7 +624,7 @@ GUIDE_TEXT = {
     "es": dict(
         folder="es/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: un solo PDF a partir de fotos, copias del DNI con marca de agua y cuándo caduca cada documento.",
+        desc="Guías prácticas para tus documentos en el iPhone: firmar un PDF sin suscripción, un solo PDF a partir de fotos, copias del DNI con marca de agua y cuándo caduca cada documento.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un sitio privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
@@ -660,7 +660,7 @@ GUIDE_TEXT = {
 # lists all of them as hreflang alternates, itself included, and the English
 # one is x-default.
 GUIDE_GROUPS = [
-    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion"},
+    {"en": "sign-pdf-iphone-without-subscription", "mx": "firmar-pdf-iphone-sin-suscripcion", "es": "firmar-pdf-iphone-sin-suscripcion"},
     {"en": "scan-documents-pdf-iphone", "mx": "escanear-documentos-iphone"},
     {"en": "photos-to-pdf-iphone", "mx": "convertir-fotos-pdf-iphone", "es": "unir-fotos-pdf-iphone"},
     {"en": "watermark-id-copy-iphone", "mx": "copia-ine-segura", "es": "copia-dni-alquiler"},
