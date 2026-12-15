@@ -5,8 +5,8 @@ query: unir fotos en un PDF iPhone
 published: 2026-12-12
 updated: 2026-12-12
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27
-related: copia-dni-alquiler cuando-caduca-dni-pasaporte-carnet
-order: 1
+related: firmar-pdf-iphone-sin-suscripcion copia-dni-alquiler cuando-caduca-dni-pasaporte-carnet
+order: 3
 ---
 
 Puedes juntar fotos y PDF en un solo PDF en el propio iPhone, sin subirlos a ninguna web. En Amano, elige las fotos, activa **Guardar archivos en un documento** y elige **Crear un único PDF**. En la app **Vista Previa** de Apple, abre un PDF e inserta otras páginas.
