@@ -16,6 +16,8 @@ import subprocess
 import sys
 import unicodedata
 
+import qr
+
 ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://getamano.app/"
 APP_ID = "6809212902"
@@ -1013,7 +1015,7 @@ def long_date(lang, iso):
     t = GUIDE_TEXT[lang]
     return t["date"].format(d=day.day, m=t["months"][day.month - 1], y=day.year)
 
-def guide_head(lang, title, desc, url, kind, jsonld, alternates="", tool=False):
+def guide_head(lang, title, desc, url, kind, jsonld, alternates="", tool=False, banner=""):
     root = "../" * url[len(BASE):].count("/")
     return f"""<!doctype html>
 <html lang="{LOCALES[lang][1]}">
@@ -1022,7 +1024,7 @@ def guide_head(lang, title, desc, url, kind, jsonld, alternates="", tool=False):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 {TOOL_CSP if tool else ""}<title>{title} · Amano</title>
 <meta name="description" content="{desc}">
-<meta name="apple-itunes-app" content="app-id={APP_ID}">
+<meta name="apple-itunes-app" content="app-id={APP_ID}{f", affiliate-data=pt={PROVIDER_TOKEN}&amp;ct={banner}" if banner else ""}">
 <link rel="canonical" href="{url}">
 {alternates}<meta property="og:type" content="{kind}">
 <meta property="og:site_name" content="Amano">
@@ -1076,6 +1078,11 @@ def breadcrumbs(lang, trail):
     links = " › ".join(f'<a href="{url}">{name}</a>' for name, url in trail[:-1])
     return jsonld, f'<nav class="crumbs" aria-label="{GUIDE_TEXT[lang]["crumbs"]}">{links}</nav>'
 
+def banner_campaign(lang, section=None):
+    # Safari's Smart App Banner on guides shares the guides' campaign; on the
+    # comparisons, one per language, so neither falls under the reporting floor.
+    return f"web-{lang}-alt" if section is ALT_TEXT else f"guide-{lang}"
+
 def guide_page(lang, g, guides, section=None):
     t, sec = GUIDE_TEXT[lang], (section or GUIDE_TEXT)[lang]
     hub = BASE + sec["folder"]
@@ -1094,7 +1101,7 @@ def guide_page(lang, g, guides, section=None):
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{sec.get("related", t["related"])}</h2><ul>{related}</ul></nav>'
     alternates = alt_alternates(g["slug"]) if section is ALT_TEXT else guide_alternates(lang, g["slug"])
     return guide_head(lang, g["title"], g["description"], url, "article", [article, crumbs_ld],
-                      alternates) + f"""  <main id="main">
+                      alternates, banner=banner_campaign(lang, section)) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{g['title']}</h1>
@@ -1121,7 +1128,8 @@ def hub_page(lang, guides, section=None):
     crumbs_ld, crumbs = breadcrumbs(lang, [(GUIDE_TEXT[lang]["home"], BASE + LOCALES[lang][0]), (t["nav"], url)])
     items = "".join(f'<li><a href="{url}{g["slug"]}/">{g["title"]}<span>{g["description"]}</span></a></li>'
                     for g in guides)
-    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld]) + f"""  <main id="main" class="hub">
+    return guide_head(lang, t["title"], t["desc"], url, "website", [crumbs_ld],
+                      banner=banner_campaign(lang, section)) + f"""  <main id="main" class="hub">
     {crumbs}
     <h1>{t['h1']}</h1>
     <p class="lede">{t['desc']}</p>
@@ -1207,14 +1215,82 @@ TOOL_STYLE = """
   .tool .plan { margin: 10px 0 0; padding-left: 20px; font-size: 15px; }
   .tool .preview { display: block; max-width: 100%; height: auto; margin: 16px 0 0; border-radius: 10px; }
   .tool [hidden] { display: none !important; }
+  .nudge { font-size: 15px; color: var(--muted); margin: 0 0 12px; }
+  .nudge a { color: var(--link); }
+  .tool .done { display: none; gap: 18px; align-items: center; margin: 20px 0 0; padding: 18px 20px;
+    border-radius: 14px; background: var(--paper); box-shadow: inset 0 0 0 2px var(--navy); }
+  .tool #tool-result:not([hidden]) ~ .done { display: flex; flex-wrap: wrap; }
+  .tool .done-text { flex: 1 1 240px; }
+  .tool .done-text p { margin: 0 0 10px; }
+  .tool .done-title { font-family: var(--display); font-weight: 600; font-size: 21px; color: var(--navy); }
+  .tool .done .store img { display: block; }
+  .tool .done-qr { display: none; margin: 0; text-align: center; font-size: 13px; color: var(--muted); max-width: 160px; }
+  .tool .done-qr .qr { display: block; margin: 0 auto 6px; border-radius: 6px; }
+  @media (hover: hover) and (pointer: fine) { .tool .done-qr { display: block; } }
   article code { font-size: 0.9em; background: rgba(16, 23, 34, 0.06); border-radius: 6px; padding: 1px 6px; }
 """
+
+# What each tool says about doing the same on an iPhone: one quiet line above
+# it, and a "Done" card that appears with the result (CSS shows it once
+# #tool-result is visible), with the App Store badge and, on a computer, a QR
+# code drawn at build time. Every link carries its own campaign,
+# web-<lang>-<tool>-<placement>, so App Store Connect counts downloads per tool
+# and place without anything on the page reporting back. True of the version
+# on the App Store today.
+TOOL_NUDGE = {
+    "watermark-id": dict(campaign="watermark",
+        en=dict(line="Doing this often? {amano} does it on your iPhone and keeps the original safe.",
+                done="On your iPhone, Amano keeps your ID encrypted and marks each copy you share with who it’s for. No account, no Amano servers."),
+        mx=dict(line="¿Lo haces seguido? {amano} lo hace en tu iPhone y mantiene el original a salvo.",
+                done="En tu iPhone, Amano guarda tu INE cifrada y marca cada copia que compartes con para quién es. Sin cuenta ni servidores de Amano.")),
+    "photos-to-pdf": dict(campaign="photos",
+        en=dict(line="Doing this often? {amano} does it on your iPhone and keeps the PDF encrypted.",
+                done="Next time, scan the paper straight into a PDF with Amano and your iPhone’s camera."),
+        mx=dict(line="¿Lo haces seguido? {amano} lo hace en tu iPhone y guarda el PDF cifrado.",
+                done="La próxima vez, escanea el papel directo a PDF con Amano y la cámara de tu iPhone.")),
+    "expiry-reminder": dict(campaign="reminder",
+        en=dict(line="Keeping track of several dates? {amano} reminds you on your iPhone and keeps each document with its date.",
+                done="On your iPhone, Amano reminds you itself, 6, 3 and 1 months before, without a calendar file."),
+        mx=dict(line="¿Llevas varias fechas? {amano} te avisa en tu iPhone y guarda cada documento con su fecha.",
+                done="En tu iPhone, Amano te avisa solo, 6, 3 y 1 mes antes, sin archivo de calendario.")),
+}
+NUDGE_TEXT = {
+    "en": dict(done="Done.", qr="Scan with your iPhone to get Amano"),
+    "mx": dict(done="Listo.", qr="Escanéalo con tu iPhone para descargar Amano"),
+}
+
+def tool_campaign(lang, script, placement):
+    return f"web-{lang}-{TOOL_NUDGE[script]['campaign']}-{placement}"
+
+def tool_store(lang, script, placement, attribute=True):
+    amp = "&amp;" if attribute else "&"
+    return (f"https://apps.apple.com/{LOCALES[lang][3]}app/id{APP_ID}?pt={PROVIDER_TOKEN}{amp}"
+            f"ct={tool_campaign(lang, script, placement)}{amp}mt=8")
+
+def tool_nudges(lang, script, root):
+    words, t = TOOL_NUDGE[script][lang], NUDGE_TEXT[lang]
+    line = words["line"].format(amano=f'<a href="{tool_store(lang, script, "line")}">Amano</a>')
+    code = qr.svg(tool_store(lang, script, "qr", attribute=False), t["qr"])
+    done = f"""<div class="done">
+    <div class="done-text">
+      <p class="done-title">{t['done']}</p>
+      <p>{words['done']}</p>
+      <a class="store" href="{tool_store(lang, script, "done")}"><img src="{root}assets/badges/{lang}.svg" alt="{LOCALES[lang][4]}" width="144" height="48"></a>
+    </div>
+    <figure class="done-qr">{code}<figcaption>{t['qr']}</figcaption></figure>
+  </div>
+"""
+    return f'<p class="nudge">{line}</p>', done
 
 def read_tool(path):
     meta = read_guide(path)
     ui = path.with_suffix(".ui.html").read_text().strip()
     if meta["body"].count("<p>{{tool}}</p>") != 1:
         sys.exit(f"{path.name}: needs one {{{{tool}}}} line")
+    line, done = tool_nudges(path.parent.name, meta["script"], "../../" if path.parent.name == "en" else "../../../")
+    if not ui.endswith("</section>"):
+        sys.exit(f"{path.name}: the tool's markup ends with </section>")
+    ui = line + "\n" + ui[:-len("</section>")] + "  " + done + "</section>"
     meta["body"] = meta["body"].replace("<p>{{tool}}</p>", ui)
     return meta
 
@@ -1248,7 +1324,7 @@ def tool_page(lang, tool):
     if related:
         related = f'<nav class="related" aria-labelledby="related"><h2 id="related">{g["related"]}</h2><ul>{related}</ul></nav>'
     return guide_head(lang, tool["title"], tool["description"], url, "website", [app, crumbs_ld],
-                      tool_alternates(tool), tool=True) + f"""  <main id="main">
+                      tool_alternates(tool), tool=True, banner=tool_campaign(lang, tool["script"], "banner")) + f"""  <main id="main">
     {crumbs}
     <article>
       <h1>{tool['title']}</h1>

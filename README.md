@@ -84,6 +84,25 @@ so App Store Connect reports each language page separately. Guides share one
 `ct` per language (`guide-es`): a token per guide would fall under App Store
 Connect's reporting floor. `llms.txt` uses `web-llms`.
 
+Each tool page has its own tokens, `web-<lang>-<tool>-<placement>` (`TOOL_NUDGE`
+in `build.py`), so App Store Connect counts downloads per tool and per place on
+the page, and the token tells an es-MX page from an English one even in the US
+store. The tools are `photos`, `watermark` and `reminder`, the languages `en`
+and `mx`, and the placements:
+
+- `line`: the quiet line above the tool;
+- `done`: the App Store badge in the "Done" card that appears with the result;
+- `qr`: the QR code beside it on a computer, drawn at build time by `qr.py`;
+- `banner`: Safari's Smart App Banner on iPhone (`affiliate-data` in the
+  `apple-itunes-app` meta tag).
+
+So twelve per language, from `web-en-photos-line` to `web-mx-reminder-banner`.
+Nothing on the page reports back: the token rides in the App Store link.
+
+Safari's Smart App Banner carries a campaign too: the guides' shared
+`guide-<lang>` on guides and their hubs, `web-<lang>-alt` on the comparison
+pages and their hubs, and the tool's own `…-banner` on tool pages.
+
 The "write a review" link is deliberately **untagged**: it is aimed at people
 who already installed, and tagging it would count them as new installs.
 
