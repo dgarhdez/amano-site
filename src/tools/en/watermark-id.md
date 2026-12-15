@@ -7,6 +7,7 @@ updated: 2026-12-13
 checked: Checked in Chrome on a Mac on 13 December 2026
 script: watermark-id
 related: watermark-id-copy-iphone scan-documents-pdf-iphone
+order: 2
 ---
 
 Type who the copy is for and why, and this page writes it across the photo of your ID, repeated at an angle, then saves a PDF or an image. It runs in your browser: your photo isn't uploaded, and the page's security policy stops it from connecting anywhere.

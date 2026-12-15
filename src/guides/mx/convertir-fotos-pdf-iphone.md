@@ -6,6 +6,7 @@ published: 2026-12-13
 updated: 2026-12-13
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27
 related: escanear-documentos-iphone cuando-vence-ine
+order: 3
 ---
 
 Puedes convertir fotos en un solo PDF en el propio iPhone, sin subirlas a ninguna página web. En Amano, elige las fotos, activa **Guardar archivos en un documento** y elige **Crear un único PDF**. En la app **Vista Previa** de Apple, abre una foto guardada en Archivos, toca el botón **Menú de acciones**, luego **Exportar**, y elige **PDF**.

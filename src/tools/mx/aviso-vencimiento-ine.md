@@ -7,6 +7,7 @@ updated: 2026-12-13
 checked: Probado en Chrome en una Mac el 13 de diciembre de 2026 · Ley y páginas del INE consultadas el 13 de diciembre de 2026
 script: expiry-reminder
 related: cuando-vence-ine copia-ine-segura
+order: 3
 ---
 
 Pon el año de vigencia que dice tu credencial para votar, elige con cuánta anticipación quieres el aviso y descarga un archivo para tu calendario. Ábrelo para agregar los avisos a Calendario, Google Calendar u Outlook. Todo pasa en tu navegador: la página no puede conectarse a ningún lado.

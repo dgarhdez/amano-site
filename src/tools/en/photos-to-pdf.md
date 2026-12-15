@@ -7,6 +7,7 @@ updated: 2026-12-13
 checked: Checked in Chrome on a Mac on 13 December 2026
 script: photos-to-pdf
 related: photos-to-pdf-iphone scan-documents-pdf-iphone
+order: 1
 ---
 
 Choose your photos, put them in order and make one PDF, right here in your browser. Your photos aren't uploaded: this page turns each one into a PDF page on your device, and its security policy stops it from connecting anywhere.

@@ -7,6 +7,7 @@ updated: 2026-12-13
 checked: Checked in Chrome on a Mac on 13 December 2026
 script: expiry-reminder
 related: scan-documents-pdf-iphone watermark-id-copy-iphone
+order: 3
 ---
 
 Type the expiration date printed on your passport, driver's license or ID, choose how early you want to hear about it, and download a calendar file with those reminders. Open it to add them to Calendar, Google Calendar or Outlook. It all happens in your browser: the page can't connect anywhere.

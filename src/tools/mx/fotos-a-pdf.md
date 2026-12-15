@@ -7,6 +7,7 @@ updated: 2026-12-13
 checked: Probado en Chrome en una Mac el 13 de diciembre de 2026
 script: photos-to-pdf
 related: convertir-fotos-pdf-iphone escanear-documentos-iphone
+order: 1
 ---
 
 Elige tus fotos, ponlas en orden y haz un solo PDF, aquí mismo en tu navegador. Tus fotos no se suben: esta página convierte cada una en una página del PDF en tu dispositivo, y su política de seguridad le impide conectarse a cualquier lado.
