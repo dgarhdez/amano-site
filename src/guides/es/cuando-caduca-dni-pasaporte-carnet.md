@@ -5,7 +5,7 @@ query: cuándo caduca el DNI
 published: 2026-12-12
 updated: 2026-12-13
 checked: Normas y páginas oficiales consultadas el 12 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
-related: copia-dni-alquiler unir-fotos-pdf-iphone
+related: unir-fotos-pdf-iphone copia-dni-alquiler
 ---
 
 El DNI dura 2, 5 o 10 años según la edad, y desde los 70, más de diez. El pasaporte, 2, 5 o 10. El carnet B, 10 años, y 5 desde los 65. La tarjeta sanitaria depende de la comunidad: en varias no caduca.
