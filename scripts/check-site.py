@@ -145,6 +145,10 @@ def main():
     if errors:
         sys.exit(1)
     print(f"check-site: {len(parsed)} pages OK")
+    # A draft held for a release says so in a comment; the build names it until it's taken out.
+    for url, path in pages.items():
+        if path.exists() and "<!-- PROVISIONAL" in path.read_text():
+            print(f"check-site: {url} is a provisional draft, not ready to publish")
 
 
 if __name__ == "__main__":
