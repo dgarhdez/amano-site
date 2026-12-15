@@ -62,11 +62,11 @@ S = {
     ],
 ),
 "es": dict(
-    title="Amano: DNI y documentos — Carnet, tarjeta sanitaria, PDF",
-    desc="DNI, carnet, tarjeta sanitaria y papeles de casa en una app privada. Escanéalos, fírmalos y comparte copias seguras. Sin cuenta ni suscripción: pagas una vez.",
+    title="Amano: Escáner PDF y firma para iPhone, sin suscripción",
+    desc="Escanea, firma y comparte documentos en el iPhone. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
     getapp="Descargar la app",
-    h1="Lo importante, <em>a mano.</em> Sin&nbsp;suscripción.",
-    lede="Tu DNI, el carnet de conducir, la tarjeta sanitaria, el pasaporte, los seguros y los papeles del colegio en una app privada. Encuéntralos en segundos cuando te los pidan y pon un aviso meses antes de cada renovación.",
+    h1="Escanea, firma y comparte. <em>En privado.</em> Sin&nbsp;suscripción.",
+    lede="Escanea papel a un PDF limpio, firma la copia que envías y comparte solo las páginas necesarias, con una marca que dice para qué son. El original no cambia.",
     ctanote="Prueba todas las funciones gratis durante 7 días. Después, desbloquea Amano para siempre con un pago de <strong>7,99 €</strong> (el precio puede variar según el país). Consulta tu precio en la app. Sin suscripción ni cobro automático.",
     f1p="Sin cuenta de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud salvo que desactives la sincronización. Puedes bloquear Amano con Face&nbsp;ID.",
     ph2="Tus documentos siguen siendo tuyos.",
@@ -231,12 +231,12 @@ STORY = {
         ("renewals", "Renew with months to spare.", "Set a reminder months before a passport, ID or policy expires, while there is still time to act."),
     ],
     "es": [
-        ("renewals", "Renueva con meses de margen.", "Pon un aviso meses antes de que caduquen el DNI, el carnet o el pasaporte, cuando todavía estás a tiempo."),
-        ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como «Solo para el banco», y revísala antes de enviarla. El original no cambia."),
         ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Haz tu firma, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
         ("scan-review", "Del papel a un PDF limpio.", "Escanea un documento o impórtalo desde Archivos y Fotos. Amano sugiere un nombre y la fecha de caducidad; tú los confirmas antes de guardar."),
-        ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
+        ("share", "Comparte una copia que dice para qué es.", "Márcala con para quién es, como «Solo para el banco», y revísala antes de enviarla. El original no cambia."),
         ("private", "Cifrado en tu iPhone. Sin cuenta.", "Sin servidores de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud (la sincronización está activada a menos que la desactives). Una copia sale solo cuando tú la compartes. Puedes bloquear Amano con Face&nbsp;ID."),
+        ("extraction", "Encuentra el dato sin buscar entre papeles.", "Copia la información sin volver a escribirla. Compruébala con el original. Requiere un iPhone compatible con Apple Intelligence listo para usar."),
+        ("renewals", "Renueva con meses de margen.", "Pon un aviso meses antes de que caduque un pasaporte, un DNI o una póliza, cuando todavía estás a tiempo."),
     ],
     "mx": [
         ("signature", "Fírmalo en tu iPhone. Y envíalo.", "Haz tu firma, colócala en la página y comparte una copia firmada. Tu firma se queda en tu dispositivo y el original no cambia."),
@@ -615,7 +615,8 @@ def page(key):
 # with the standard library. robots.txt keeps crawlers out of src/. A source
 # starts with a header between two --- lines: title, description, query (the
 # search it answers), published, updated, checked (shown under the title: what
-# was really checked) and related (slugs). The body takes ## and ### headings,
+# was really checked), related (slugs) and, optionally, order (a number that
+# puts the guide first in its hub; the rest follow by date). The body takes ## and ### headings,
 # paragraphs, - and 1. lists, > notes, | tables |, **bold**, `code` and [links](/path/). Blocks are
 # separated by blank lines; the first paragraph answers the search. Every
 # guide lists at least one related guide once its language has two.
@@ -623,7 +624,7 @@ GUIDE_TEXT = {
     "es": dict(
         folder="es/guias/", nav="Guías", title="Guías para tus documentos",
         h1="Guías para tus documentos",
-        desc="Guías prácticas para tus documentos en el iPhone: copias del DNI con marca de agua y un solo PDF a partir de fotos.",
+        desc="Guías prácticas para tus documentos en el iPhone: un solo PDF a partir de fotos, copias del DNI con marca de agua y cuándo caduca cada documento.",
         updated="Actualizado el", related="Guías relacionadas", home="Amano", crumbs="Ruta de navegación",
         card="Escanea, firma y comparte tus documentos desde un sitio privado. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
         trial="Los primeros 7 días tienes todas las funciones, sin cobro automático.",
@@ -1284,7 +1285,7 @@ GUIDES = {}
 for lang, t in GUIDE_TEXT.items():
     guides = {path.stem: read_guide(path) for path in sorted((ROOT / "src" / "guides" / lang).glob("*.md"))}
     GUIDES[lang] = guides
-    ordered = sorted(guides.values(), key=lambda g: (g["published"], g["title"]))
+    ordered = sorted(guides.values(), key=lambda g: (int(g.get("order", 99)), g["published"], g["title"]))
     for g in ordered:
         missing = [slug for slug in g["related"] if slug not in guides]
         # A language's only guide has nothing to relate to yet.
@@ -1393,7 +1394,7 @@ llms = [
     *(line for lang, guides in GUIDES.items() for line in [
         "", f"## Guides: {LANG_NAMES[lang]}", "",
         *(f"- [{g['title']}]({BASE}{GUIDE_TEXT[lang]['folder']}{g['slug']}/): {g['description']}"
-          for g in sorted(guides.values(), key=lambda g: (g["published"], g["title"])))]),
+          for g in sorted(guides.values(), key=lambda g: (int(g.get("order", 99)), g["published"], g["title"])))]),
     *(line for lang, alts in ALTS.items() if alts for line in [
         "", f"## Alternatives: {LANG_NAMES[lang]}", "",
         *(f"- [{a['title']}]({BASE}{ALT_TEXT[lang]['folder']}{a['slug']}/): {a['description']}"
