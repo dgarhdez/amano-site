@@ -64,6 +64,10 @@
     .hero .cta-note { text-align: left; }
     .hero h1, .hero p.lede { margin-left: 0; }
     .hero-visual { max-width: 460px; margin: 0 0 0 auto; }
+    /* French and Italian run longer: smaller here so the closing phrase keeps to one line (the owner, 21 Dec) */
+    :lang(fr) .hero h1 { font-size: min(58px, 5.6vw); }
+    :lang(it) .hero h1 { font-size: min(48px, 4.6vw); }
+    .hero h1 span { white-space: nowrap; }
   }
   .hero h1 { font-family: var(--display);
     font-weight: 700; font-size: clamp(min(42px, 11.6vw), 7vw, 74px); line-height: 1.06;

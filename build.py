@@ -113,7 +113,7 @@ S = {
     title="Amano : Scanner et signer — Papiers privés, sans compte",
     desc="Scanne, signe et partage tes papiers depuis un seul endroit privé. Chaque copie dit à quoi elle sert et l’original ne change pas. Sans compte ni abonnement.",
     getapp="Obtenir l’app",
-    h1="Scanne, signe, partage. <em>En&nbsp;privé.</em> Sans abonnement.",
+    h1="Scanne, signe, partage. <em>En&nbsp;privé.</em> <span>Sans abonnement.</span>",
     lede="Scanne le papier en un PDF net, signe la copie que tu envoies et partage seulement les pages utiles, avec une mention qui dit à quoi elles servent. L’original ne change pas.",
     ctanote="Essaie toutes les fonctions gratuitement pendant 7 jours. Ensuite, débloque tout à vie avec un seul paiement de <strong>7,99 €</strong> (le prix peut varier selon le pays). Vérifie ton prix dans l’app. Aucun abonnement ni prélèvement automatique.",
     f1p="Pas de compte Amano. Tes documents restent sur ton appareil, avec une copie chiffrée dans ton propre iCloud, sauf si tu désactives la synchronisation. Tu peux verrouiller Amano avec Face&nbsp;ID.",
@@ -155,7 +155,7 @@ S = {
     title="Amano: Firma documenti — Copie sicure, senza account",
     desc="Scansiona, firma e condividi i tuoi documenti da un unico posto privato. Ogni copia dice a cosa serve e l’originale non cambia. Nessun account, nessun abbonamento.",
     getapp="Scarica l’app",
-    h1="Scansiona, firma, condividi. <em>In&nbsp;privato.</em> Nessun abbonamento.",
+    h1="Scansiona, firma, condividi. <em>In&nbsp;privato.</em> <span>Nessun abbonamento.</span>",
     lede="Scansiona la carta in un PDF pulito, firma la copia che invii e condividi solo le pagine che servono, con una dicitura che dice a cosa servono. L’originale non cambia.",
     ctanote="Prova tutte le funzioni gratis per 7 giorni. Poi sblocca tutto per sempre con un unico pagamento di <strong>7,99 €</strong> (il prezzo può variare in base al Paese). Controlla il tuo prezzo nell’app. Nessun abbonamento né addebito automatico.",
     f1p="Nessun account Amano. I documenti restano sul dispositivo, con una copia cifrata nel tuo iCloud, a meno che tu non disattivi la sincronizzazione. Puoi bloccare Amano con Face&nbsp;ID.",
@@ -324,6 +324,10 @@ STYLE = """
     .hero .cta-note { text-align: left; }
     .hero h1, .hero p.lede { margin-left: 0; }
     .hero-visual { max-width: 460px; margin: 0 0 0 auto; }
+    /* French and Italian run longer: smaller here so the closing phrase keeps to one line (the owner, 21 Dec) */
+    :lang(fr) .hero h1 { font-size: min(58px, 5.6vw); }
+    :lang(it) .hero h1 { font-size: min(48px, 4.6vw); }
+    .hero h1 span { white-space: nowrap; }
   }
   .hero h1 { font-family: var(--display);
     font-weight: 700; font-size: clamp(min(42px, 11.6vw), 7vw, 74px); line-height: 1.06;
