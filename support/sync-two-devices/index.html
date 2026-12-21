@@ -20,64 +20,62 @@
   <main id="main">
     <p><a href="../">Back to Support</a></p>
     <article>
-      <!-- PROVISIONAL, 1.8 draft (15 Dec 2026). Not ready to publish until the orchestrator confirms three things
-           have landed: amano-design's tier-3 visuals and words (the "not on this iPhone yet" placeholder, download
-           progress, where the "another device needs an update" notice sits), the two-device check on real devices,
-           and the owner's CloudKit schema deploy with a TestFlight build that has the switch on. Every label and
-           behaviour below is from the release-1.8 branch of the app (strings and code read 15 Dec 2026); re-read
-           them against the shipped build, set the date, then remove this comment. -->
+      <!-- PROVISIONAL, 1.8 draft (rewritten 21 Dec 2026). Goes live only on 1.8's release day, on the owner's word,
+           after a single-device read of every label and quoted message in the shipped build (the orchestrator, 21 Dec).
+           No two-device or TestFlight test happened, so the page claims nothing about syncing between devices beyond
+           the app's own wording: its labels, its on-screen messages (quoted) and the A3 sentence. Every quote and label
+           is from the release-1.8 branch (ba8cbfc9). Set the date, then remove this comment. -->
       <h1>Sync Amano between your iPhone and iPad</h1>
-      <p class="intro">Keep your documents on both devices through your own iCloud, encrypted so Apple can’t read them. There are no Amano servers holding them.</p>
-      <p class="meta">Updated 15 December 2026 · Amano 1.8 · Button names below are in English.</p>
+      <p class="intro">Your documents never leave your iPhone unless you share them. With iCloud sync on, they go only to your own iCloud, encrypted so Apple can’t read them. There are no Amano servers.</p>
+      <p class="meta">Updated 21 December 2026 · Amano 1.8 · Button names below are in English.</p>
 
       <h2>Before you start</h2>
       <ul>
-        <li>Update Amano on both devices and connect them to the internet. If one of them stays on an older version, read <a href="#older-version">If one device has an older version</a>.</li>
-        <li>Use the same Apple Account for iCloud on both devices. Sync keeps your own documents on your own devices; it isn’t a way to share them with someone else’s account.</li>
-        <li>Unlock Amano on both devices. On a device where you’ve already bought it, tap <strong>Restore Purchases</strong> when Amano asks, or later in <strong>Settings → Your plan</strong>, with the Apple Account that bought it.</li>
-        <li>Turn on iCloud Passwords &amp; Keychain on both devices. Your documents are locked with a key that travels between your devices through iCloud Keychain. In system Settings, tap your name, then <strong>iCloud → Passwords &amp; Keychain</strong>, and turn on sync. See <a href="https://support.apple.com/109016">Apple’s Keychain setup instructions</a> if the labels differ.</li>
+        <li>Update Amano on both devices and connect them to the internet.</li>
+        <li>Use the same Apple Account for iCloud on both devices. Sync is for your own devices; it isn’t a way to share documents with someone else’s account.</li>
+        <li>Unlock Amano on both devices. On a device where you’ve already bought it, tap <strong>Restore</strong> on Amano’s first screen, or <strong>Restore Purchases</strong> in <strong>Settings → Your plan</strong>.</li>
+        <li>Turn on iCloud Passwords &amp; Keychain on both devices. As Amano puts it: “Your documents are locked with a key that travels between your devices through iCloud Keychain.” In system Settings, tap your name, then <strong>iCloud → Passwords &amp; Keychain</strong>. See <a href="https://support.apple.com/109016">Apple’s Keychain setup instructions</a> if the labels differ.</li>
         <li>Keep enough free space on the device and in iCloud, and keep your own copies of important originals.</li>
       </ul>
 
       <h2>1. Turn on sync on the device with your documents</h2>
-      <p>iCloud sync is off until you turn it on.</p>
       <ol>
         <li>Open Amano on the device that has your documents, then open <strong>Settings</strong>.</li>
-        <li>In the iCloud section, turn on <strong>Sync with iCloud</strong>. If Amano shows a card asking whether to keep an encrypted copy in your own iCloud, <strong>Turn on iCloud copy</strong> does the same.</li>
+        <li>In the iCloud section, turn on <strong>Sync with iCloud</strong>. Amano may also ask: “Keep an encrypted copy in your own iCloud? If you lose this iPhone, your documents come back on the next one. Only you can open them.” <strong>Turn on iCloud copy</strong> turns sync on.</li>
         <li>Tap <strong>Sync now</strong> and wait for <strong>iCloud (up to date)</strong>. If a message appears, resolve it before moving to the second device.</li>
       </ol>
-      <p>If there are no documents yet, Amano asks you to add one before sync can start.</p>
+      <p>With no documents yet, Amano says “Add a document to start iCloud sync.”</p>
 
       <h2>2. Turn on sync on the second device</h2>
       <ol>
-        <li>Open Amano on the second device and unlock it with <strong>Restore Purchases</strong>.</li>
-        <li>In <strong>Settings</strong>, turn on <strong>Sync with iCloud</strong> and tap <strong>Sync now</strong>.</li>
-        <li>Your documents appear straight away, with their titles and details. Each file downloads when you open it, or in the background on Wi-Fi.</li>
+        <li>Open Amano on the second device and tap <strong>Restore</strong> on its first screen. Amano says: “Already using Amano? Your Unlimited purchase can be restored. If iCloud sync was enabled, use the same Apple Account to bring your documents to this device.”</li>
+        <li>Amano checks your purchase (“Unlimited is active on this device.”), then shows “Downloading your iCloud vault…” and, when it’s finished, “Your documents are ready.”</li>
+        <li>Open Documents and check that your folders and documents are there.</li>
       </ol>
-      <p>Background downloads don’t use mobile data, a personal hotspot or Low Data Mode; they wait for Wi-Fi. Opening a document downloads it on any connection. Without a connection, a document that hasn’t downloaded yet says “Not on this iPhone yet. It downloads when you’re online.”</p>
-      <p><strong>Restore Purchases unlocks Amano; it doesn’t bring documents.</strong> Your documents come through iCloud sync, which needs the same Apple Account and iCloud Keychain on both devices.</p>
+      <p>If Amano is already set up on that device, open <strong>Settings</strong> instead: tap <strong>Restore Purchases</strong> under <strong>Your plan</strong> if Amano isn’t unlocked, turn on <strong>Sync with iCloud</strong> and tap <strong>Sync now</strong>.</p>
+      <p>A document that isn’t on this device yet says “Not on this iPhone yet. It downloads when you’re online.”</p>
 
       <h2 id="different-copies">When both devices have documents</h2>
-      <p>If the second device already has documents of its own, turning on sync keeps them: Amano adds them to the ones in iCloud, and both devices end up with both sets.</p>
-      <p>After that, sync combines the changes made on each device, document by document. If the same document was changed on both, Amano keeps the newer change, without asking. Anything a sync would otherwise lose is kept: open <strong>Settings → Recover documents from before the last sync</strong> to add missing documents back, or tap <strong>Restore earlier versions</strong> to bring an earlier version back beside the current one, as a new document named “(before sync)”. Nothing is replaced.</p>
+      <p>Before you turn on sync on a device that already has documents of its own, share or export a copy of anything that exists only there.</p>
+      <p>If a sync removed or changed something you wanted, open <strong>Settings → Recover documents from before the last sync</strong>. Amano describes these as “Copies of your vault from before a sync removed or changed something on this iPhone. Recovering adds the missing documents back; nothing is replaced.” <strong>Restore earlier versions</strong> adds an earlier version beside the current one, as a new document named “(before sync)”.</p>
 
       <h2 id="older-version">If one device has an older version</h2>
-      <p>Amano 1.8 keeps documents in iCloud in a new way. A device still on an older version keeps syncing with the updated one for at least 30 days, and for as long as you keep changing documents on it. It doesn’t get changes instantly: the updated device sends them for older versions at most once an hour while Amano is open, and when you leave Amano. Once 30 days pass without a change there, it stops receiving the updated device’s changes (its own still arrive), and the updated device says once: “Amano on another of your devices needs an update to see your newest documents.” Update Amano on the older device to see everything again.</p>
+      <p>Update Amano on both devices. If one of them still has an older version, the updated one may say: “Amano on another of your devices needs an update to see your newest documents.”</p>
 
       <h2>If documents do not appear</h2>
       <ul>
-        <li><strong>Amano isn’t unlocked:</strong> tap <strong>Restore Purchases</strong> in <strong>Settings → Your plan</strong>. If it still fails, check your internet connection and the App Store account used for the purchase.</li>
-        <li><strong>This device can’t unlock your iCloud copy:</strong> turn on iCloud Keychain on both devices (Amano’s <strong>How to turn on iCloud Keychain</strong> shows how), complete any Apple approval prompts, sync again on your other device first, then tap <strong>Sync now</strong> here. The key can take a little while to arrive.</li>
-        <li><strong>iCloud (not connected) or sync fails:</strong> check that you’re signed in to iCloud, your iCloud storage and your internet connection, and that Amano is allowed to use iCloud in system Settings. Then return to Amano and tap <strong>Sync now</strong>.</li>
-        <li><strong>A document is listed but won’t open:</strong> it hasn’t downloaded yet. Connect to the internet and open it again.</li>
+        <li><strong>“No unlimited purchase was found for this Apple Account.”</strong> Check that you’re signed in to the App Store with the account that bought Amano, then tap <strong>Restore Purchases</strong> in <strong>Settings → Your plan</strong>. If a family member bought it: “Make sure purchase sharing is turned on in your Apple Family settings, then try again.”</li>
+        <li><strong>“This device can’t unlock your iCloud copy yet.”</strong> Amano continues: “Turn on iCloud Keychain on both devices (Settings → your name → iCloud → Passwords &amp; Keychain), then sync again on your other device first.” <strong>How to turn on iCloud Keychain</strong> shows the steps. Then tap <strong>Sync now</strong> here.</li>
+        <li><strong>iCloud (not connected):</strong> “Your vault is stored on this device. To sync, sign in to iCloud in Settings, then try again.” Also check that Amano is allowed to use iCloud in system Settings.</li>
+        <li><strong>Sync fails:</strong> “Your saved files remain on this device. Check your connection and try syncing again. If this continues, keep both copies and contact support.”</li>
         <li><strong>Some documents are missing:</strong> check <strong>Recently deleted</strong>, then <strong>Settings → Recover documents from before the last sync</strong>. “Last checked” records an attempt, not proof that everything transferred.</li>
       </ul>
-      <p>Keep Amano installed and keep both devices’ documents while troubleshooting. <strong>Delete my iCloud copy</strong> removes your documents from iCloud and turns sync off; it isn’t a repair step.</p>
+      <p>Keep Amano installed and keep both devices’ documents while troubleshooting. <strong>Delete my iCloud copy</strong> isn’t a repair step: “Your documents stay on this device, and sync turns off. Turning sync on again uploads a fresh copy.”</p>
 
       <h2>Using Amano after setup</h2>
-      <p>Saving doesn’t wait for iCloud: Amano syncs each document in the background. Amano keeps an encrypted copy on each device, so documents you’ve opened or downloaded work offline; changes made offline reach the other device when you reconnect.</p>
-      <p>My details, the name, address and numbers Amano fills into forms, stays on each device, even with iCloud sync on.</p>
-      <p>This guide covers your own documents. To send someone a document, share a copy from Amano. iCloud sync doesn’t share your documents with another Apple Account.</p>
+      <p>“Your encrypted vault syncs only through your iCloud account. Amano keeps a local encrypted copy for offline access and does not use its own server.”</p>
+      <p>My details, the name, address and numbers Amano fills into forms, doesn’t sync: “My details stays on this iPhone, even with iCloud sync on.”</p>
+      <p>This guide covers your own documents. To send someone a document, share a copy from Amano.</p>
 
       <h2>Still need help?</h2>
       <p>Email <a href="mailto:dani@getamano.app?subject=Amano%20iCloud%20sync">dani@getamano.app</a> with both device models, their iOS or iPadOS versions, Amano versions and the exact sync message. You can check <strong>Settings → Sync history</strong> for recent results.</p>
