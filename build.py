@@ -22,6 +22,8 @@ ROOT = pathlib.Path(__file__).resolve().parent
 BASE = "https://getamano.app/"
 APP_ID = "6809212902"
 PROVIDER_TOKEN = "128749840"
+# The link-preview image. A new picture takes a new name: link previews cache images by URL.
+OG_IMAGE = "assets/og-2.png"
 
 # locale key -> (folder, html lang, hreflang, storefront path, App Store link label).
 # hreflang may be a tuple: Mexico also takes the generic "es", so Spanish
@@ -545,7 +547,7 @@ def page(key):
 <meta property="og:title" content="{s['title']}">
 <meta property="og:description" content="{s['desc']}">
 <meta property="og:url" content="{canon}">
-<meta property="og:image" content="{BASE}assets/og.png">
+<meta property="og:image" content="{BASE}{OG_IMAGE}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/mark.png">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
@@ -946,7 +948,7 @@ def guide_head(lang, title, desc, url, kind, jsonld, alternates="", tool=False, 
 <meta property="og:title" content="{title}">
 <meta property="og:description" content="{desc}">
 <meta property="og:url" content="{url}">
-<meta property="og:image" content="{BASE}assets/og.png">
+<meta property="og:image" content="{BASE}{OG_IMAGE}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{root}assets/mark.png">
 <link rel="apple-touch-icon" href="{root}assets/apple-touch-icon.png">
@@ -1007,7 +1009,7 @@ def guide_page(lang, g, guides, section=None):
                     "logo": {"@type": "ImageObject", "url": BASE + "assets/mark.png"}}
     article = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"],
                "description": g["description"], "inLanguage": LOCALES[lang][1], "url": url,
-               "mainEntityOfPage": url, "image": BASE + "assets/og.png",
+               "mainEntityOfPage": url, "image": BASE + OG_IMAGE,
                "datePublished": g["published"], "dateModified": g["updated"],
                "author": organization, "publisher": organization}
     crumbs_ld, crumbs = breadcrumbs(lang, [(t["home"], BASE + LOCALES[lang][0]), (sec["nav"], hub), (g["title"], url)])
