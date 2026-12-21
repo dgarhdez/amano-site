@@ -65,7 +65,7 @@ S = {
     title="Amano: Escáner PDF y firma para iPhone, sin suscripción",
     desc="Escanea, firma y comparte documentos en el iPhone. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: pagas una vez.",
     getapp="Descargar la app",
-    h1="Escanea, firma y comparte. <em>En privado.</em> Sin&nbsp;suscripción.",
+    h1="Escanea, firma y comparte. <em>En&nbsp;privado.</em> Sin&nbsp;suscripción.",
     lede="Escanea papel a un PDF limpio, firma la copia que envías y comparte solo las páginas necesarias, con una marca que dice para qué son. El original no cambia.",
     ctanote="Prueba todas las funciones gratis durante 7 días. Después, desbloquea Amano para siempre con un pago de <strong>7,99 €</strong> (el precio puede variar según el país). Consulta tu precio en la app. Sin suscripción ni cobro automático.",
     f1p="Sin cuenta de Amano. Tus documentos se quedan en tu dispositivo, con una copia cifrada en tu propio iCloud salvo que desactives la sincronización. Puedes bloquear Amano con Face&nbsp;ID.",
@@ -90,7 +90,7 @@ S = {
     title="Amano: Escáner PDF y firma para iPhone, sin suscripción",
     desc="Escanea, firma y comparte tus documentos en el iPhone. Cada copia dice para qué es y el original no cambia. Sin cuenta ni suscripción: un pago de $149 MXN.",
     getapp="Descargar la app",
-    h1="Escanea, firma y comparte. <em>En privado.</em> Sin&nbsp;suscripción.",
+    h1="Escanea, firma y comparte. <em>En&nbsp;privado.</em> Sin&nbsp;suscripción.",
     lede="Todos tus documentos en una app privada. Escanea papeles y conviértelos en un PDF limpio, firma la copia que envías y comparte solo las páginas necesarias, con una marca que dice para qué son. El original no cambia.",
     ctanote="Prueba todas las funciones gratis durante 7 días. Después, pagas una sola vez <strong>$149 MXN</strong> para usar Amano para siempre. Consulta tu precio en la app. Sin suscripción ni cobro automático.",
     heroalt="Los documentos de Amano en un iPhone",
@@ -113,7 +113,7 @@ S = {
     title="Amano : Scanner et signer — Papiers privés, sans compte",
     desc="Scanne, signe et partage tes papiers depuis un seul endroit privé. Chaque copie dit à quoi elle sert et l’original ne change pas. Sans compte ni abonnement.",
     getapp="Obtenir l’app",
-    h1="Scanne, signe, partage. <em>En privé.</em> Sans&nbsp;abonnement.",
+    h1="Scanne, signe, partage. <em>En&nbsp;privé.</em> Sans abonnement.",
     lede="Scanne le papier en un PDF net, signe la copie que tu envoies et partage seulement les pages utiles, avec une mention qui dit à quoi elles servent. L’original ne change pas.",
     ctanote="Essaie toutes les fonctions gratuitement pendant 7 jours. Ensuite, débloque tout à vie avec un seul paiement de <strong>7,99 €</strong> (le prix peut varier selon le pays). Vérifie ton prix dans l’app. Aucun abonnement ni prélèvement automatique.",
     f1p="Pas de compte Amano. Tes documents restent sur ton appareil, avec une copie chiffrée dans ton propre iCloud, sauf si tu désactives la synchronisation. Tu peux verrouiller Amano avec Face&nbsp;ID.",
@@ -155,7 +155,7 @@ S = {
     title="Amano: Firma documenti — Copie sicure, senza account",
     desc="Scansiona, firma e condividi i tuoi documenti da un unico posto privato. Ogni copia dice a cosa serve e l’originale non cambia. Nessun account, nessun abbonamento.",
     getapp="Scarica l’app",
-    h1="Scansiona, firma, condividi. <em>In privato.</em> Nessun&nbsp;abbonamento.",
+    h1="Scansiona, firma, condividi. <em>In&nbsp;privato.</em> Nessun abbonamento.",
     lede="Scansiona la carta in un PDF pulito, firma la copia che invii e condividi solo le pagine che servono, con una dicitura che dice a cosa servono. L’originale non cambia.",
     ctanote="Prova tutte le funzioni gratis per 7 giorni. Poi sblocca tutto per sempre con un unico pagamento di <strong>7,99 €</strong> (il prezzo può variare in base al Paese). Controlla il tuo prezzo nell’app. Nessun abbonamento né addebito automatico.",
     f1p="Nessun account Amano. I documenti restano sul dispositivo, con una copia cifrata nel tuo iCloud, a meno che tu non disattivi la sincronizzazione. Puoi bloccare Amano con Face&nbsp;ID.",
@@ -176,7 +176,7 @@ S = {
     title="Amano: Digitalizar e assinar — Documentos privados, sem conta",
     desc="Digitalize, assine e partilhe os seus documentos num só lugar privado. Cada cópia diz para que serve e o original não muda. Sem conta nem subscrição: paga uma vez.",
     getapp="Obter a app",
-    h1="Digitalize, assine, partilhe. <em>Em privado.</em> Sem&nbsp;subscrição.",
+    h1="Digitalize, assine, partilhe. <em>Em&nbsp;privado.</em> Sem&nbsp;subscrição.",
     lede="Digitalize papel para um PDF limpo, assine a cópia que envia e partilhe só as páginas necessárias, com uma marca que diz para que servem. O original não muda.",
     ctanote="Experimente todas as funcionalidades gratuitamente durante 7 dias. Depois, desbloqueie tudo para sempre com um único pagamento de <strong>7,99 €</strong> (o preço pode variar consoante o país). Consulte o seu preço na app. Sem subscrição nem cobrança automática.",
     f1p="Sem conta Amano. Os documentos ficam no dispositivo, com uma cópia encriptada no seu próprio iCloud, a menos que desative a sincronização. Pode bloquear o Amano com o Face&nbsp;ID.",
@@ -292,7 +292,8 @@ STYLE = """
   :root {
     --paper: #F4F6F9; --card: #FFFFFF; --navy: #193B70; --deep: #101722;
     --ink: #1D2939; --muted: #637084; --link: #275CA5; --radius: 16px;
-    --display: "Fraunces", "Iowan Old Style", Georgia, serif;
+    --display: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --wordmark: "Fraunces", "Iowan Old Style", Georgia, serif;
     --body: "Instrument Sans", -apple-system, "Helvetica Neue", sans-serif;
   }
   * { margin: 0; box-sizing: border-box; }
@@ -307,7 +308,7 @@ STYLE = """
   .badge-hero { height: 58px; }
   .shots figure { margin: 0; }
   .shots figcaption { font-size: 14px; color: var(--muted); padding: 10px 4px 0; text-wrap: pretty; }
-  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+  .wordmark { font-family: var(--wordmark); font-weight: 600; font-size: 30px; color: var(--navy);
     font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
   .top a.store-mini { font-weight: 600; font-size: 15px; color: var(--link);
     text-decoration: none; padding: 10px 16px; border-radius: 999px; }
@@ -324,9 +325,9 @@ STYLE = """
     .hero h1, .hero p.lede { margin-left: 0; }
     .hero-visual { max-width: 460px; margin: 0 0 0 auto; }
   }
-  .hero h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100;
-    font-weight: 560; font-size: clamp(42px, 7vw, 74px); line-height: 1.06;
-    color: var(--ink); text-wrap: balance; letter-spacing: -0.01em; }
+  .hero h1 { font-family: var(--display);
+    font-weight: 700; font-size: clamp(min(42px, 11.6vw), 7vw, 74px); line-height: 1.06;
+    color: var(--ink); text-wrap: balance; letter-spacing: -0.03em; }
   .hero h1 em { font-style: normal; color: var(--navy); }
   .hero p.lede { max-width: 34em; margin: 26px auto 0;
     font-size: clamp(17px, 2.2vw, 20px); color: var(--muted); text-wrap: pretty; }
@@ -350,8 +351,8 @@ STYLE = """
   .chapter { display: grid; gap: 40px; align-items: center; margin: 0 0 64px; }
   .chapter .art { max-width: 300px; margin: 0 auto; }
   .chapter .art img { width: 100%; height: auto; display: block; }
-  .chapter h2 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100;
-    font-weight: 560; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.12;
+  .chapter h2 { font-family: var(--display); letter-spacing: -0.03em;
+    font-weight: 700; font-size: clamp(28px, 4.4vw, 40px); line-height: 1.12;
     text-wrap: balance; margin: 12px 0 14px; }
   .chapter p { color: var(--muted); font-size: 17px; max-width: 30em; text-wrap: pretty; }
   .chip { display: inline-block; font-size: 13px; font-weight: 600; letter-spacing: 0.02em;
@@ -365,21 +366,21 @@ STYLE = """
     .chapter:nth-child(odd) .art { margin-right: auto; }
   }
   section.also { padding: 40px 0 10px; }
-  .also h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100;
-    font-weight: 600; font-size: 22px; text-align: center; margin-bottom: 26px; color: var(--muted); }
+  .also h2 { font-family: var(--display); letter-spacing: -0.02em;
+    font-weight: 700; font-size: 22px; text-align: center; margin-bottom: 26px; color: var(--muted); }
   .also .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
   section.features { padding: 84px 0 30px; }
   .features .grid { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
   .feature { background: var(--card); border-radius: var(--radius); padding: 30px 28px 32px; }
   .feature .glyph { width: 44px; height: 44px; border-radius: 12px; background: rgba(25, 59, 112, 0.08);
     display: grid; place-items: center; margin-bottom: 18px; color: var(--navy); }
-  .feature h3 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100;
-    font-weight: 600; font-size: 23px; color: var(--ink); margin-bottom: 8px; }
+  .feature h3 { font-family: var(--display); letter-spacing: -0.02em;
+    font-weight: 700; font-size: 23px; color: var(--ink); margin-bottom: 8px; }
   .feature p { color: var(--muted); font-size: 16px; text-wrap: pretty; }
   section.promise { margin: 84px 0 0; background: var(--deep); color: #EEF2F8; }
   .promise .inner { padding: 88px 24px; text-align: center; max-width: 760px; margin: 0 auto; }
-  .promise h2 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100;
-    font-weight: 560; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; text-wrap: balance; color: #F4F6F9; }
+  .promise h2 { font-family: var(--display); letter-spacing: -0.03em;
+    font-weight: 700; font-size: clamp(30px, 4.6vw, 46px); line-height: 1.15; text-wrap: balance; color: #F4F6F9; }
   .promise p { margin-top: 20px; color: #ABB7C8; font-size: 18px; max-width: 36em; margin-left: auto; margin-right: auto; }
   .promise .price { margin-top: 34px; display: inline-block; border: 1px solid rgba(244, 246, 249, 0.25);
     border-radius: 999px; padding: 10px 22px; font-size: 15px; font-weight: 500; color: #F4F6F9; }
@@ -395,8 +396,8 @@ STYLE = """
   footer .also { width: 100%; margin: 14px 0 0; font-size: 13px; color: #8FA0B8; }
   footer .also a { margin: 0; }
   section.shots { padding: 40px 0 30px; }
-  .shots h2, .faq h2 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100;
-    font-weight: 560; font-size: clamp(28px, 4vw, 38px); text-align: center; margin-bottom: 30px;
+  .shots h2, .faq h2 { font-family: var(--display); letter-spacing: -0.03em;
+    font-weight: 700; font-size: clamp(28px, 4vw, 38px); text-align: center; margin-bottom: 30px;
     color: var(--ink); text-wrap: balance; }
   .shots .strip { display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px; max-width: 760px; margin: 0 auto; }
   .shots img { width: 100%; height: auto; display: block; }
@@ -410,17 +411,17 @@ STYLE = """
 
   /* Pain cards + explicit pricing (PoC: rendered only when a locale defines them) */
   .pains { padding: 26px 0 8px; }
-  .pains h2, .pricing h2 { font-family: Fraunces, Georgia, serif; font-weight: 550; font-size: 30px; margin: 0 0 18px; }
+  .pains h2, .pricing h2 { font-family: var(--display); font-weight: 700; letter-spacing: -0.03em; font-size: 30px; margin: 0 0 18px; }
   .pains .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
   .pain { background: var(--card); border-radius: 16px; padding: 20px 22px; box-shadow: 0 1px 2px rgba(16,23,34,.06); }
-  .pain h3 { font-family: Fraunces, Georgia, serif; font-weight: 550; font-size: 20px; margin: 0 0 8px; color: var(--deep); }
+  .pain h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 20px; margin: 0 0 8px; color: var(--deep); }
   .pain p { margin: 0; color: var(--muted); font-size: 15.5px; }
   .pricing { padding: 34px 0 10px; }
   .pricing .cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 16px; align-items: stretch; }
   .pricing .col { background: var(--card); border-radius: 16px; padding: 22px 24px; }
   .pricing .col.main { border: 2px solid var(--navy); }
   .pricing h3 { margin: 0 0 6px; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
-  .pricing .num { font-family: Fraunces, Georgia, serif; font-weight: 650; font-size: 52px; color: var(--deep); line-height: 1; }
+  .pricing .num { font-family: var(--display); font-weight: 700; letter-spacing: -0.03em; font-size: 52px; color: var(--deep); line-height: 1; }
   .pricing .once { color: var(--navy); font-weight: 600; margin: 4px 0 12px; }
   .pricing ul { margin: 10px 0 0; padding-left: 20px; color: var(--muted); }
   .pricing li { margin: 6px 0; }
@@ -682,7 +683,7 @@ def guide_alternates(lang, slug):
 GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   header.top { display: flex; align-items: center; justify-content: space-between; gap: 16px;
     padding: 14px 0; border-bottom: 1px solid rgba(16, 23, 34, 0.06); }
-  .wordmark { font-family: var(--display); font-weight: 600; font-size: 30px; color: var(--navy);
+  .wordmark { font-family: var(--wordmark); font-weight: 600; font-size: 30px; color: var(--navy);
     font-variation-settings: "opsz" 72, "SOFT" 100; letter-spacing: 0.01em; text-decoration: none; }
   .badge { display: block; height: 40px; width: auto; }
   a:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
@@ -690,13 +691,13 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .crumbs { font-size: 14px; color: var(--muted); }
   .crumbs a { color: var(--link); text-decoration: none; }
   .crumbs a:hover { text-decoration: underline; }
-  h1 { font-family: var(--display); font-variation-settings: "opsz" 72, "SOFT" 100; font-weight: 560;
-    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.01em; text-wrap: balance;
+  h1 { font-family: var(--display); font-weight: 700;
+    font-size: clamp(34px, 6vw, 52px); line-height: 1.1; letter-spacing: -0.03em; text-wrap: balance;
     margin: 14px 0 12px; }
   .checked { font-size: 14px; color: var(--muted); margin-bottom: 28px; }
   .answer { font-size: 20px; line-height: 1.55; background: var(--card); border-radius: var(--radius);
     padding: 22px 24px; margin: 0 0 30px; text-wrap: pretty; }
-  article h2 { font-family: var(--display); font-variation-settings: "opsz" 40, "SOFT" 100; font-weight: 600;
+  article h2 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em;
     font-size: clamp(24px, 3.6vw, 30px); line-height: 1.2; text-wrap: balance; margin: 44px 0 12px; }
   article h3 { font-size: 18px; font-weight: 600; margin: 28px 0 8px; }
   article p, article ul, article ol { margin: 0 0 16px; text-wrap: pretty; }
@@ -708,12 +709,12 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .app { display: grid; grid-template-columns: auto 1fr; gap: 6px 18px; align-items: center; background: var(--deep);
     color: #EEF2F8; border-radius: 22px; padding: 26px; margin: 52px 0 0; }
   .app img.icon { width: 64px; height: 64px; border-radius: 15px; grid-row: span 2; }
-  .app h2 { font-family: var(--display); font-weight: 600; font-size: 24px; color: #F4F6F9; margin: 0; }
+  .app h2 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 24px; color: #F4F6F9; margin: 0; }
   .app p { color: #ABB7C8; font-size: 16px; margin: 0; }
   .app .store { grid-column: 1 / -1; margin-top: 14px; }
   .app .store img { height: 48px; width: auto; display: block; }
   .related { margin-top: 44px; }
-  .related h2, .hub h2 { font-family: var(--display); font-weight: 600; font-size: 22px; margin: 0 0 14px; }
+  .related h2, .hub h2 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 22px; margin: 0 0 14px; }
   .related ul, .hub ul { list-style: none; padding: 0; display: grid; gap: 12px; }
   .related a, .hub li a { display: block; background: var(--card); border-radius: var(--radius); padding: 18px 22px;
     font-weight: 600; color: var(--ink); text-decoration: none; }
@@ -724,7 +725,7 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .prices { display: grid; gap: 14px; margin: 0 0 22px; }
   .price-card, .price-year { background: var(--card); border-radius: var(--radius); padding: 18px 20px; }
   .price-card.amano { box-shadow: inset 0 0 0 2px var(--navy); }
-  .prices h3 { font-family: var(--display); font-weight: 600; font-size: 21px; margin: 0 0 6px; }
+  .prices h3 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 21px; margin: 0 0 6px; }
   .price-claim { color: var(--navy); font-weight: 600; margin: 0 0 4px; }
   .price-claim span { white-space: nowrap; }
   .price.unlisted { font-weight: 400; color: var(--muted); }
@@ -743,7 +744,7 @@ GUIDE_STYLE =STYLE.split("  header.top")[0] + """
   .price span:not(:last-child)::after { content: " · "; white-space: pre; }
   .price-note, .price-basis, .price-only { font-size: 14px; line-height: 1.5; color: var(--muted); margin: 8px 0 0; }
   .price-year-row { display: grid; gap: 16px; }
-  .price-big { font-family: var(--display); font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
+  .price-big { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 30px; line-height: 1.15; margin: 2px 0 0; color: var(--ink); }
   .price-year .amano .price-big { color: var(--navy); }
   .price-year-app { font-weight: 600; margin: 0; }
   @media (min-width: 640px) {
@@ -1132,7 +1133,7 @@ TOOL_STYLE = """
   .tool #tool-result:not([hidden]) ~ .done { display: flex; flex-wrap: wrap; }
   .tool .done-text { flex: 1 1 240px; }
   .tool .done-text p { margin: 0 0 10px; }
-  .tool .done-title { font-family: var(--display); font-weight: 600; font-size: 21px; color: var(--navy); }
+  .tool .done-title { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; font-size: 21px; color: var(--navy); }
   .tool .done .store img { display: block; }
   .tool .done-qr { display: none; margin: 0; text-align: center; font-size: 13px; color: var(--muted); max-width: 160px; }
   .tool .done-qr .qr { display: block; margin: 0 auto 6px; border-radius: 6px; }
