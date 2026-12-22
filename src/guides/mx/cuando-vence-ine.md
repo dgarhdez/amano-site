@@ -3,7 +3,7 @@ title: ¿Tu INE dice 2026? Deja de valer el 1 de enero de 2027
 description: Las credenciales con vigencia 2026 se renuevan a más tardar el 31 de diciembre. Cómo sacar cita, qué llevar (el trámite es gratuito) y cómo poner un aviso.
 query: vigencia ine 2026
 published: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-22
 checked: Ley y páginas del INE consultadas el 13 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
 related: escanear-documentos-iphone
 ---

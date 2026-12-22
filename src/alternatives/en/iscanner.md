@@ -2,7 +2,7 @@
 title: iScanner alternative without a subscription
 description: iScanner sells Pro and Premium plans and syncs files through AWS cloud storage. Amano is one payment, with no account. App Store prices and privacy labels.
 query: iscanner alternative
-published: 2026-12-15
+published: 2026-12-22
 updated: 2026-12-22
 checked: iScanner's and Amano's US App Store pages read on 22 December 2026 · Amano steps checked on version 1.8
 related: camscanner adobe-scan genius-scan

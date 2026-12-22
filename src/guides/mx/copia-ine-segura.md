@@ -3,7 +3,7 @@ title: Cómo mandar una copia de tu INE de forma segura
 description: Antes de mandar una copia de tu credencial para votar, pregunta si la necesitan. Si sí, manda solo la cara que piden y márcala con para quién es y para qué.
 query: mandar copia de ine
 published: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-22
 checked: Recomendaciones del INAI y el INE, página del INE y LGIPE consultadas el 13 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
 related: escanear-documentos-iphone cuando-vence-ine
 ---

@@ -3,7 +3,7 @@ title: Watermark your ID copy before you send it: iPhone steps
 description: Check who’s asking, send only the side they need, and mark the copy with who it’s for. The FTC’s advice, and the steps with Amano or Apple’s Markup.
 query: watermark id copy
 published: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-22
 checked: FTC pages read on 13 December 2026 · Amano steps checked on version 1.7 · Apple's steps checked on its iPhone User Guide for iOS 27
 related: scan-documents-pdf-iphone photos-to-pdf-iphone
 ---

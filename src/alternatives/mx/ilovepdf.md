@@ -2,7 +2,7 @@
 title: Alternativa a iLovePDF sin suscripción
 description: iLovePDF vende Premium por mes o por año. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad de las dos apps en el App Store.
 query: alternativa a ilovepdf
-published: 2026-12-15
+published: 2026-12-22
 updated: 2026-12-22
 checked: Páginas de iLovePDF y de Amano en el App Store de México consultadas el 22 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.8
 related: smallpdf docusign adobe-scan

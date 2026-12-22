@@ -2,7 +2,7 @@
 title: Alternativa a iScanner sin suscripción
 description: iScanner vende planes Pro y Premium y guarda documentos en una nube AWS. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad.
 query: alternativa a iscanner
-published: 2026-12-15
+published: 2026-12-22
 updated: 2026-12-22
 checked: Páginas de iScanner y de Amano en el App Store de México consultadas el 22 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.8
 related: camscanner adobe-scan genius-scan

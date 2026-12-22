@@ -3,7 +3,7 @@ title: How to sign a PDF on iPhone without a subscription
 description: Sign a PDF on iPhone with Apple’s free Preview app, or sign a copy with Amano and keep your original unchanged. No account, no subscription.
 query: sign pdf on iphone without subscription
 published: 2026-12-12
-updated: 2026-12-13
+updated: 2026-12-22
 checked: Amano steps checked on version 1.7 · Apple's steps checked on its iPhone User Guide for iOS 26 and iOS 27
 related: fill-and-sign-pdf-iphone scan-documents-pdf-iphone
 ---

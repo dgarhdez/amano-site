@@ -3,7 +3,7 @@ title: Escanear documentos a PDF con el iPhone, sin descargar apps
 description: Tu iPhone ya trae escáner: Vista Previa y Notas pasan el papel a PDF. Los pasos, cómo escanear tu INE y dónde bajar tu CURP, acta y constancia oficiales.
 query: escanear documentos con el iphone
 published: 2026-12-13
-updated: 2026-12-13
+updated: 2026-12-22
 checked: Pasos de Amano comprobados en la versión 1.7 y los de Apple en su manual de iOS 26 y iOS 27 · Páginas oficiales consultadas el 13 de diciembre de 2026
 related: cuando-vence-ine
 order: 2

@@ -3,7 +3,7 @@ title: Aviso antes de que venza tu INE, en tu calendario
 description: Pon el año de vigencia de tu INE, o la fecha de tu pasaporte o licencia, elige cuándo quieres el aviso y agrégalo a tu calendario. No se sube nada.
 query: vigencia ine
 published: 2026-12-13
-updated: 2026-12-14
+updated: 2026-12-22
 checked: Probado en Safari en un iPhone y en Chrome en una Mac el 14 de diciembre de 2026 · Ley y páginas del INE consultadas el 13 de diciembre de 2026
 script: expiry-reminder
 related: cuando-vence-ine copia-ine-segura

@@ -3,7 +3,7 @@ title: ¿Cuándo caduca? DNI, pasaporte, carnet de conducir y tarjeta sanitaria
 description: Cuánto dura el DNI, el pasaporte, el carnet de conducir y la tarjeta sanitaria según tu edad, con cuánta antelación se renuevan y cómo poner un aviso para no pasarte de fecha.
 query: cuándo caduca el DNI
 published: 2026-12-12
-updated: 2026-12-13
+updated: 2026-12-22
 checked: Normas y páginas oficiales consultadas el 12 de diciembre de 2026 · Pasos de Amano comprobados en la versión 1.7
 related: unir-fotos-pdf-iphone copia-dni-alquiler
 ---

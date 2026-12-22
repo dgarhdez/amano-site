@@ -38,17 +38,17 @@
 - [Cómo firmar un PDF en el iPhone sin suscripción](https://getamano.app/mx/guias/firmar-pdf-iphone-sin-suscripcion/): Firma un PDF en el iPhone con Vista Previa de Apple, que viene con el iPhone, o firma una copia con Amano sin tocar el original. Y ojo: no es tu e.firma.
 - [Escanear documentos a PDF con el iPhone, sin descargar apps](https://getamano.app/mx/guias/escanear-documentos-iphone/): Tu iPhone ya trae escáner: Vista Previa y Notas pasan el papel a PDF. Los pasos, cómo escanear tu INE y dónde bajar tu CURP, acta y constancia oficiales.
 - [Convertir fotos a PDF en el iPhone, sin subirlas a la web](https://getamano.app/mx/guias/convertir-fotos-pdf-iphone/): Junta una foto o varias en un solo PDF en el iPhone, con Vista Previa de Apple o con Amano, y súmale un PDF que ya tienes. No subes nada a una página web.
-- [Cómo llenar y firmar un PDF en el iPhone](https://getamano.app/mx/guias/llenar-firmar-pdf-iphone/): Llena un formulario PDF en el iPhone con Vista Previa de Apple, o llena y firma una copia con Amano sin tocar el original. Sin cuenta ni suscripción.
 - [Cómo mandar una copia de tu INE de forma segura](https://getamano.app/mx/guias/copia-ine-segura/): Antes de mandar una copia de tu credencial para votar, pregunta si la necesitan. Si sí, manda solo la cara que piden y márcala con para quién es y para qué.
 - [¿Tu INE dice 2026? Deja de valer el 1 de enero de 2027](https://getamano.app/mx/guias/cuando-vence-ine/): Las credenciales con vigencia 2026 se renuevan a más tardar el 31 de diciembre. Cómo sacar cita, qué llevar (el trámite es gratuito) y cómo poner un aviso.
+- [Cómo llenar y firmar un PDF en el iPhone](https://getamano.app/mx/guias/llenar-firmar-pdf-iphone/): Llena un formulario PDF en el iPhone con Vista Previa de Apple, o llena y firma una copia con Amano sin tocar el original. Sin cuenta ni suscripción.
 
 ## Guides: English
 
 - [How to sign a PDF on iPhone without a subscription](https://getamano.app/guides/sign-pdf-iphone-without-subscription/): Sign a PDF on iPhone with Apple’s free Preview app, or sign a copy with Amano and keep your original unchanged. No account, no subscription.
-- [How to fill and sign a PDF on iPhone](https://getamano.app/guides/fill-and-sign-pdf-iphone/): Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.
 - [How to scan documents to PDF on iPhone, no app needed](https://getamano.app/guides/scan-documents-pdf-iphone/): Your iPhone already has a document scanner: Preview and Notes turn paper into a PDF. Steps for iOS 26 and 27, and how to scan both sides of an ID.
 - [How to turn photos into a PDF on iPhone (JPG to PDF)](https://getamano.app/guides/photos-to-pdf-iphone/): Combine photos, or photos and a PDF, into one PDF on iPhone with Apple’s Preview or Amano, without uploading anything to a website.
 - [Watermark your ID copy before you send it: iPhone steps](https://getamano.app/guides/watermark-id-copy-iphone/): Check who’s asking, send only the side they need, and mark the copy with who it’s for. The FTC’s advice, and the steps with Amano or Apple’s Markup.
+- [How to fill and sign a PDF on iPhone](https://getamano.app/guides/fill-and-sign-pdf-iphone/): Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.
 
 ## Alternatives: English
 

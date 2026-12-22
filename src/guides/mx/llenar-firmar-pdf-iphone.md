@@ -2,8 +2,8 @@
 title: Cómo llenar y firmar un PDF en el iPhone
 description: Llena un formulario PDF en el iPhone con Vista Previa de Apple, o llena y firma una copia con Amano sin tocar el original. Sin cuenta ni suscripción.
 query: llenar pdf en iphone
-published: 2026-12-13
-updated: 2026-12-13
+published: 2026-12-22
+updated: 2026-12-22
 checked: Pasos de Amano comprobados en la versión 1.8 y los de Apple en su manual de iOS 26 y iOS 27
 related: firmar-pdf-iphone-sin-suscripcion escanear-documentos-iphone
 ---

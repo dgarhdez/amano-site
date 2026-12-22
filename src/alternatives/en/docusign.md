@@ -2,7 +2,7 @@
 title: Docusign alternative without a subscription
 description: Signing in Docusign's app is free; its plans are for sending documents out for signature. Amano signs your own copies: one payment, no account.
 query: docusign alternative
-published: 2026-12-15
+published: 2026-12-22
 updated: 2026-12-22
 checked: Docusign's and Amano's US App Store pages read on 22 December 2026 · Amano steps checked on version 1.8
 related: smallpdf ilovepdf camscanner

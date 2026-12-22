@@ -2,8 +2,8 @@
 title: How to fill and sign a PDF on iPhone
 description: Fill in a PDF form on iPhone with Apple’s free Preview app, or fill and sign a copy in Amano and keep your original unchanged. No account, no subscription.
 query: fill and sign pdf iphone
-published: 2026-12-13
-updated: 2026-12-13
+published: 2026-12-22
+updated: 2026-12-22
 checked: Amano steps checked on version 1.8 · Apple's steps checked on its iPhone User Guide for iOS 26 and iOS 27
 related: sign-pdf-iphone-without-subscription scan-documents-pdf-iphone
 ---
