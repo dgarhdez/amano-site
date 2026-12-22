@@ -56,9 +56,6 @@
 - [Adobe Scan alternative without a subscription](https://getamano.app/alternatives/adobe-scan/): Adobe Scan saves scans to Adobe Document Cloud and sells Plus and Premium plans. Amano is one payment, with no account. App Store prices and privacy labels.
 - [Genius Scan alternative without a subscription](https://getamano.app/alternatives/genius-scan/): Genius Scan is free to use and sells Plus and Ultra plans for more features. Amano is one payment, with no account. App Store prices and privacy labels.
 - [Smallpdf alternative without a subscription](https://getamano.app/alternatives/smallpdf/): Smallpdf sells monthly and yearly plans for its PDF tools. Amano is one payment, with no account. App Store prices and privacy labels.
-- [Docusign alternative without a subscription](https://getamano.app/alternatives/docusign/): Signing in Docusign's app is free; its plans are for sending documents out for signature. Amano signs your own copies: one payment, no account.
-- [iLovePDF alternative without a subscription](https://getamano.app/alternatives/ilovepdf/): iLovePDF sells Premium by the month or the year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.
-- [iScanner alternative without a subscription](https://getamano.app/alternatives/iscanner/): iScanner sells Pro and Premium plans and syncs files through AWS cloud storage. Amano is one payment, with no account. App Store prices and privacy labels.
 
 ## Alternatives: Español (México)
 
@@ -66,9 +63,6 @@
 - [Alternativa a Adobe Scan sin suscripción](https://getamano.app/mx/alternativas/adobe-scan/): Adobe Scan guarda tus escaneos en Adobe Document Cloud y vende planes Plus y Premium. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad.
 - [Alternativa a Genius Scan sin suscripción](https://getamano.app/mx/alternativas/genius-scan/): Genius Scan es gratuito y vende planes Plus y Ultra con más funciones. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad en el App Store.
 - [Alternativa a Smallpdf sin suscripción](https://getamano.app/mx/alternativas/smallpdf/): Smallpdf vende planes mensuales y anuales para sus herramientas de PDF. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad en el App Store.
-- [Alternativa a Docusign sin suscripción](https://getamano.app/mx/alternativas/docusign/): Firmar en la app de Docusign no cuesta; sus planes son para enviar documentos a firmar. Amano firma tus propias copias: un solo pago, sin cuenta.
-- [Alternativa a iLovePDF sin suscripción](https://getamano.app/mx/alternativas/ilovepdf/): iLovePDF vende Premium por mes o por año. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad de las dos apps en el App Store.
-- [Alternativa a iScanner sin suscripción](https://getamano.app/mx/alternativas/iscanner/): iScanner vende planes Pro y Premium y guarda documentos en una nube AWS. Amano es un solo pago, sin cuenta. Precios y etiquetas de privacidad.
 
 ## Tools: English (they run in the browser and upload nothing)
 
