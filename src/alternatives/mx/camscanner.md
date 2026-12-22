@@ -31,8 +31,6 @@ unknown | CamScanner Premium | $149.00, $699.00
 unknown | Cuenta Premium | $99.00
 Amano
 once | Amano Unlimited | $149.00
-trial | 7-Day Trial | $0.00
-note | Desde la versión 1.8, una instalación nueva no tiene prueba.
 :::
 
 ## Etiquetas de privacidad en el App Store

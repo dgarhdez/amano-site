@@ -108,7 +108,7 @@ who already installed, and tagging it would count them as new installs.
 
 ## Claims that must match the app
 
-The 7-day trial and one-time lifetime price must match the app's StoreKit
+The one-time lifetime price must match the app's StoreKit
 configuration and App Store Connect listing. €7.99 is the Spain price; the app
 shows each customer's local price before purchase. The phone scenes follow
 the current listing metadata in the app repository at

@@ -30,8 +30,6 @@ unknown | Adobe Scan Premium | $3.99, $9.99, $29.99, $69.99
 unknown | Adobe PDF Pack | $9.99, $89.99
 Amano
 once | Amano Unlimited | $12.99
-trial | 7-Day Trial | $0.00
-note | From version 1.8, a new installation has no trial.
 :::
 
 ## Privacy labels on the App Store

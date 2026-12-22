@@ -27,8 +27,6 @@ unknown | Genius Scan Ultra | $99.00, $899.00, $999.00
 note | Su descripción dice: «Las suscripciones se renuevan automáticamente a menos que la renovación automática se desactive a más tardar 24 horas antes del final del período actual».
 Amano
 once | Amano Unlimited | $149.00
-trial | 7-Day Trial | $0.00
-note | Desde la versión 1.8, una instalación nueva no tiene prueba.
 :::
 
 ## Etiquetas de privacidad en el App Store

@@ -31,8 +31,6 @@ unknown | Business Pro | $1,100.00
 noyear | Sus planes son para enviar documentos a firmar, algo que Amano no hace, y firmar en su app no cuesta, así que una cifra anual no compararía lo mismo.
 Amano
 once | Amano Unlimited | $149.00
-trial | 7-Day Trial | $0.00
-note | Desde la versión 1.8, una instalación nueva no tiene prueba.
 :::
 
 ## Etiquetas de privacidad en el App Store

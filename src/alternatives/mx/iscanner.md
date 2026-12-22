@@ -28,8 +28,6 @@ unknown | Premium | $79.00, $99.00, $199.00, $499.00
 unknown | Escáner premium y editor PDF | $195.00
 Amano
 once | Amano Unlimited | $149.00
-trial | 7-Day Trial | $0.00
-note | Desde la versión 1.8, una instalación nueva no tiene prueba.
 :::
 
 ## Etiquetas de privacidad en el App Store

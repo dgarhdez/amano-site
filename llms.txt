@@ -6,7 +6,7 @@
 - Documents are encrypted on the device and never leave it unless the person shares them. iCloud sync is off
   by default from version 1.8 (earlier installs keep their setting); with it on, documents go only to the
   person's own iCloud, encrypted so Apple can't read them. There is no Amano account and no Amano server.
-- Amano is a one-time purchase, made in the app after a few questions about how the person will use it; there is no trial and no subscription.
+- Amano is a one-time purchase, made in the app after a few questions about how the person will use it; there is no subscription.
   People who installed it before version 1.8 keep the access they had.
 - Developer: Daniel Garcia, Madrid. Contact: dani@getamano.app
 
