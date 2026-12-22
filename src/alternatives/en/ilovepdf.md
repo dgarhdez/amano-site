@@ -26,7 +26,7 @@ month | iLovePDF Premium Monthly | $5.49
 year | iLovePDF Premium Yearly | $44.99
 unknown | iLovePDF Premium | $44.99
 Amano
-once | Amano Unlimited | $6.99
+once | Amano Unlimited | $12.99
 trial | 7-Day Trial | $0.00
 note | From version 1.8, a new installation has no trial.
 :::

@@ -31,7 +31,7 @@ unknown | Real Estate Edition | $39.99
 unknown | Business Pro | $59.99
 noyear | Its plans are for sending documents out for signature, which Amano doesn't do, and signing in its app is free, so a yearly figure wouldn't compare like with like.
 Amano
-once | Amano Unlimited | $6.99
+once | Amano Unlimited | $12.99
 trial | 7-Day Trial | $0.00
 note | From version 1.8, a new installation has no trial.
 :::

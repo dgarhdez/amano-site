@@ -27,7 +27,7 @@ week | 1 week Pro 100Gb storage | $4.99
 unknown | Premium | $4.99, $5.99, $9.99, $27.99
 unknown | Premium Scanner & PDF editor | $12.99
 Amano
-once | Amano Unlimited | $6.99
+once | Amano Unlimited | $12.99
 trial | 7-Day Trial | $0.00
 note | From version 1.8, a new installation has no trial.
 :::

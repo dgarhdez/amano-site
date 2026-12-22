@@ -30,7 +30,7 @@ unknown | CamScanner Premium | $6.99, $49.99, $69.99
 unknown | Premium Account | $4.99
 once | One-page Fax | $0.99
 Amano
-once | Amano Unlimited | $6.99
+once | Amano Unlimited | $12.99
 trial | 7-Day Trial | $0.00
 note | From version 1.8, a new installation has no trial.
 :::
