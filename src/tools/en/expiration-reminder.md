@@ -3,8 +3,8 @@ title: Passport and ID expiration reminder for your calendar
 description: Type the expiration date on your passport, driver's license or ID, choose how early to hear about it, and get calendar reminders. Nothing is uploaded.
 query: expiration reminder
 published: 2026-12-13
-updated: 2026-12-13
-checked: Checked in Chrome on a Mac on 13 December 2026
+updated: 2026-12-14
+checked: Checked in Safari on an iPhone and in Chrome on a Mac on 14 December 2026
 script: expiry-reminder
 related: scan-documents-pdf-iphone watermark-id-copy-iphone
 order: 3

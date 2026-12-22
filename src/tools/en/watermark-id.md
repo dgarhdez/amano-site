@@ -3,8 +3,8 @@ title: Add a watermark to a photo of your ID, without uploading it
 description: Write who the copy is for, like “For the lease application only”, across a photo of your ID, in your browser. Nothing is uploaded. Save a PDF or an image.
 query: watermark id
 published: 2026-12-13
-updated: 2026-12-13
-checked: Checked in Chrome on a Mac on 13 December 2026
+updated: 2026-12-14
+checked: Checked in Safari on an iPhone and in Chrome on a Mac on 14 December 2026
 script: watermark-id
 related: watermark-id-copy-iphone scan-documents-pdf-iphone
 order: 2

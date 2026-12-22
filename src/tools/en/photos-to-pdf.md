@@ -3,8 +3,8 @@ title: Free photo to PDF converter that never uploads your photos
 description: Combine photos into one PDF in your browser. Nothing is uploaded: the page can’t connect anywhere. Choose the order, the page size and the name.
 query: photo to pdf
 published: 2026-12-13
-updated: 2026-12-13
-checked: Checked in Chrome on a Mac on 13 December 2026
+updated: 2026-12-14
+checked: Checked in Safari on an iPhone and in Chrome on a Mac on 14 December 2026
 script: photos-to-pdf
 related: photos-to-pdf-iphone scan-documents-pdf-iphone
 order: 1
