@@ -3,41 +3,42 @@ title: Smallpdf alternative without a subscription
 description: Smallpdf sells monthly and yearly plans for its PDF tools. Amano is one payment, with no account. App Store prices and privacy labels.
 query: smallpdf alternative
 published: 2026-12-14
-updated: 2026-12-14
-checked: Smallpdf's and Amano's US App Store pages read on 14 December 2026 · Amano steps checked on version 1.7
+updated: 2026-12-22
+checked: Smallpdf's and Amano's US App Store pages read on 22 December 2026 · Amano steps checked on version 1.8
 related: camscanner adobe-scan genius-scan
 ---
 
-If you use Smallpdf on your iPhone to scan, sign or combine PDFs and want to do it without a subscription, Amano is a one-time purchase with no account. Smallpdf "is free within a daily task limit" and sells monthly and yearly plans. Here's what the App Store showed for both on 14 December 2026.
+If you use Smallpdf on your iPhone to scan, sign or combine PDFs and want to do it without a subscription, Amano is a one-time purchase with no account. Smallpdf "is free within a daily task limit" and sells monthly and yearly plans. Here's what the App Store showed for both on 22 December 2026.
 
 ## What Smallpdf does well
 
-In its App Store description, Smallpdf lets you "convert, compress, edit, sign, merge, or scan PDFs", including "PDF to Word doc", "PDF to Excel" and "PDF to PPT", on "All major operating systems". It has 4.8 stars from 6,906 ratings in the US store.
+In its App Store description, Smallpdf lets you "convert, compress, edit, sign, merge, or scan PDFs", including "PDF to Word doc", "PDF to Excel" and "PDF to PPT", on "All major operating systems". It has 4.8 stars from 6,901 ratings in the US store.
 
 If you need PDFs converted to Word, Excel or PowerPoint, made smaller, or the same tools on your computer, Smallpdf does that and Amano doesn't. If a few tasks a day are enough, Smallpdf's free tier covers them, and Amano has no free plan.
 
 ## Prices on the App Store
 
-These are the in-app purchases each US App Store page listed on 14 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
+These are the in-app purchases each US App Store page listed on 22 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-::: prices 14 December 2026
+::: prices 22 December 2026
 Smallpdf
 month | Monthly Plan | $7.99, $11.99, $14.99
 year | Yearly Plan | $49.99, $59.99, $107.99, $119.99
 Amano
-once | Amano Unlimited | $12.99
+once | Amano Unlimited | $6.99
 trial | 7-Day Trial | $0.00
+note | From version 1.8, a new installation has no trial.
 :::
 
 ## Privacy labels on the App Store
 
-Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 14 December 2026:
+Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 22 December 2026:
 
 | Section of the label | Smallpdf | Amano |
 | --- | --- | --- |
 | Data Used to Track You | Identifiers | none listed |
 | Data Linked to You | Identifiers | none listed |
-| Data Not Linked to You | User Content, Usage Data, Diagnostics | Purchases, Identifiers, Usage Data |
+| Data Not Linked to You | User Content, Usage Data, Diagnostics | Purchases, Location, Identifiers, Usage Data, Diagnostics |
 
 ## Where Amano is different
 
@@ -57,7 +58,7 @@ Amano has no account and no subscription: you buy it in the app after a few ques
 
 ## Sources
 
-Read on 14 December 2026, in the US App Store:
+Read on 22 December 2026, in the US App Store:
 
 - [Smallpdf: Scanner & PDF Editor](https://apps.apple.com/us/app/id1485259500), by Smallpdf GmbH
 - [Amano](https://apps.apple.com/us/app/id6809212902?pt=128749840&ct=guide-en&mt=8)

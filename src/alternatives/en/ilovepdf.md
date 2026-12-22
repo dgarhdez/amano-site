@@ -3,42 +3,43 @@ title: iLovePDF alternative without a subscription
 description: iLovePDF sells Premium by the month or the year. Amano is one payment, with no account. Both apps' App Store prices and privacy labels, side by side.
 query: ilovepdf alternative
 published: 2026-12-15
-updated: 2026-12-15
-checked: iLovePDF's and Amano's US App Store pages read on 15 December 2026 · Amano steps checked on version 1.7
+updated: 2026-12-22
+checked: iLovePDF's and Amano's US App Store pages read on 22 December 2026 · Amano steps checked on version 1.8
 related: smallpdf docusign adobe-scan
 ---
 
-If you use iLovePDF on your iPhone to scan, sign or combine PDFs and want to do it without a subscription, Amano is a one-time purchase with no account. iLovePDF sells Premium as "an auto-renewable subscription", with an "Annual or Monthly subscription available". Here's what the App Store showed for both on 15 December 2026.
+If you use iLovePDF on your iPhone to scan, sign or combine PDFs and want to do it without a subscription, Amano is a one-time purchase with no account. iLovePDF sells Premium as "an auto-renewable subscription", with an "Annual or Monthly subscription available". Here's what the App Store showed for both on 22 December 2026.
 
 ## What iLovePDF does well
 
-In its App Store description, iLovePDF lets you "Quickly fill out a PDF form typing text and e-sign it using your finger", turn your PDFs into "editable Office formats such as Word, Excel, Powerpoint", and compress or watermark them, "from your iPhone, iPad and MacBook". It has 4.8 stars from 53,039 ratings in the US store.
+In its App Store description, iLovePDF lets you "Quickly fill out a PDF form typing text and e-sign it using your finger", turn your PDFs into "editable Office formats such as Word, Excel, Powerpoint", and compress or watermark them. It has 4.8 stars from 53,116 ratings in the US store.
 
 If you need to convert PDFs to Office formats, make them smaller or work on a Mac, iLovePDF does that and Amano doesn't.
 
 ## Prices on the App Store
 
-These are the in-app purchases each US App Store page listed on 15 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
+These are the in-app purchases each US App Store page listed on 22 December 2026, with the names and prices as shown, grouped by how often each plan renews where the page says so.
 
-::: prices 15 December 2026
+::: prices 22 December 2026
 iLovePDF
 month | iLovePDF Premium Monthly | $5.49
 year | iLovePDF Premium Yearly | $44.99
 unknown | iLovePDF Premium | $44.99
 Amano
-once | Amano Unlimited | $12.99
+once | Amano Unlimited | $6.99
 trial | 7-Day Trial | $0.00
+note | From version 1.8, a new installation has no trial.
 :::
 
 ## Privacy labels on the App Store
 
-Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 15 December 2026:
+Each developer declares its app's label to Apple, and the App Store shows it on the app's page. As the US App Store showed them on 22 December 2026:
 
 | Section of the label | iLovePDF | Amano |
 | --- | --- | --- |
 | Data Used to Track You | none listed | none listed |
 | Data Linked to You | Contact Info, Identifiers | none listed |
-| Data Not Linked to You | Contact Info, Identifiers, Usage Data, Diagnostics | Purchases, Identifiers, Usage Data |
+| Data Not Linked to You | Contact Info, Identifiers, Usage Data, Diagnostics | Purchases, Location, Identifiers, Usage Data, Diagnostics |
 
 ## Where Amano is different
 
@@ -58,7 +59,7 @@ Amano has no account and no subscription: you buy it in the app after a few ques
 
 ## Sources
 
-Read on 15 December 2026, in the US App Store:
+Read on 22 December 2026, in the US App Store:
 
 - [iLovePDF - PDF Editor & Scan](https://apps.apple.com/us/app/id1207332399), by ILOVEPDF S.L.
 - [Amano](https://apps.apple.com/us/app/id6809212902?pt=128749840&ct=guide-en&mt=8)
